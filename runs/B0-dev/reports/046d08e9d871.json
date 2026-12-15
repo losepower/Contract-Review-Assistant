@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "046d08e9d871",
+  "source_pdf": "046d08e9d871.pdf",
+  "document_sha256": "c2170f45b67f338eabfac2818fc49c4d5118795ee08aa109a13a55b1ff2d9dfa",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "046d08e9d871:p16:c39",
+          "page": 16,
+          "section": "10.4 Arbitration and Governing Law",
+          "quote": "10.4 Arbitration and Governing Law All disputes arising out of or in connection with this contract, or in respect of any defined legal relationship associated therewith or derived therefrom, shall be referred to and finally resolved by administered by the Hong Kong International Arbitration Centre (HKIAC) under the UNCITRAL Arbitration Rules in force when the Notice of Arbitration is submitted, as modified by the HKIAC Procedures for the Administration of International Arbitration.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "ambiguous",
+      "attributes": {
+        "duration_value": null,
+        "duration_unit": null,
+        "automatic_renewal": true
+      },
+      "evidence": [
+        {
+          "chunk_id": "046d08e9d871:p13:c30",
+          "page": 13,
+          "section": "8. TERMINATION",
+          "quote": "TERMINATION 8.1 Term This Agreement shall have a term of four (4) years from the effective date first set forth above, and shall automatically renew for additional one year terms unless earlier terminated by either party.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "A single unambiguous duration was not extracted."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.13988770000287332,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

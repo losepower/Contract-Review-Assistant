@@ -1,0 +1,81 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "05215f08be84",
+  "source_pdf": "05215f08be84.pdf",
+  "document_sha256": "020d229861103c9005f5d42d6fe452cfea26b19f09767411769acde1703167df",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "05215f08be84:p33:c87",
+          "page": 33,
+          "section": null,
+          "quote": "or any replacement or successor law, rule or regulation thereof, and (k) the term “or” shall be interpreted in the inclusive sense commonly associated with the term “and/or.” 11.9 Governing Law.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "ambiguous",
+      "attributes": {
+        "duration_value": null,
+        "duration_unit": null,
+        "automatic_renewal": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "05215f08be84:p28:c73",
+          "page": 28,
+          "section": null,
+          "quote": "ding any extension thereto made in accordance with the preceding sentence), the Agreement may be extended on a yearly basis up to ten (10) years at Vericel’s sole discretion, with renewal notice to be provided to MediWound no later than twelve (12) months prior to the expiry of any yearly extension (the “Renewal Term”, and the Initial Term, together with the Renewal Term, if any, the “Term”); provided that unless otherwise agreed by the Parties, the Term of this Agreement (including the Initial Term, any extension of the Initial Term and any Renewal Terms) shall be no more than fifteen (15) years in total.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "A single unambiguous duration was not extracted."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "ambiguous",
+      "attributes": {
+        "duration_value": null,
+        "duration_unit": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "05215f08be84:p28:c73",
+          "page": 28,
+          "section": null,
+          "quote": "extension thereto made in accordance with the preceding sentence), the Agreement may be extended on a yearly basis up to ten (10) years at Vericel’s sole discretion, with renewal notice to be provided to MediWound no later than twelve (12) months prior to the expiry of any yearly extension (the “Renewal Term”, and the Initial Term, together with the Renewal Term, if any, the “Term”); provided that unless otherwise agreed by the Parties, the Term of this Agreement (including the Initial Term, any extension of the Initial Term and any Renewal Terms) shall be no more than fifteen (15) years in total.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "A single unambiguous duration was not extracted."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.2683945000026142,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

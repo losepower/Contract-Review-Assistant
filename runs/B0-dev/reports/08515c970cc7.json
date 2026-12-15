@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "08515c970cc7",
+  "source_pdf": "08515c970cc7.pdf",
+  "document_sha256": "3236d0b861fb5deff80982858b667b4b556077f4f913f097cfe3f62a3c875671",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "08515c970cc7:p20:c52",
+          "page": 20,
+          "section": null,
+          "quote": "8.5.2 examples shall not be construed to limit, expressly or by implication, the matter they illustrate; 8.5.3 the word “includes” and its syntactical variants mean “includes, but is not limited to” and corresponding syntactical variant expressions; and 8.5.4 the plural shall be deemed to include the singular and vice versa, as applicable.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "present",
+      "attributes": {
+        "duration_value": 30.0,
+        "duration_unit": "day"
+      },
+      "evidence": [
+        {
+          "chunk_id": "08515c970cc7:p17:c44",
+          "page": 17,
+          "section": null,
+          "quote": "coverages and shall provide that in the event of modification, expiration, cancellation or material change in a policy affecting the certificate holder, thirty days prior written notice shall be given to the certificate holder.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "no_flag",
+      "reason": "Within the fictional company threshold."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.18872490001376718,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

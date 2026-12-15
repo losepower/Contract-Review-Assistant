@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "0a0011b2742c",
+  "source_pdf": "0a0011b2742c.pdf",
+  "document_sha256": "ba24e5fa635df31e12f60398486926bcf688ce3113b9251990f6829da4585770",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.014365900002303533,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

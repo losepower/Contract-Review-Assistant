@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "062938077753",
+  "source_pdf": "062938077753.pdf",
+  "document_sha256": "810079a0c81dd298527b7cce01325e460f867d7a7684e2b14c54aafba340c847",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "present",
+      "attributes": {
+        "jurisdiction": "New York"
+      },
+      "evidence": [
+        {
+          "chunk_id": "062938077753:p7:c12",
+          "page": 7,
+          "section": "20. Governing Law",
+          "quote": "Governing Law A) This Agreement shall be governed by and interpreted in accordance with the laws of the State of New York, USA without regard to conflict of laws principles.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "no_flag",
+      "reason": "Within the fictional company allowlist."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "ambiguous",
+      "attributes": {
+        "duration_value": null,
+        "duration_unit": null,
+        "automatic_renewal": true
+      },
+      "evidence": [
+        {
+          "chunk_id": "062938077753:p1:c1",
+          "page": 1,
+          "section": "2. Term",
+          "quote": "After the initial term, unless terminated, this Agreement will automatically renew for periods of one (1) calendar year each.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "A single unambiguous duration was not extracted."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.09746990000712685,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

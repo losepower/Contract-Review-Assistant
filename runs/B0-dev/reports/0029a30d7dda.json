@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "0029a30d7dda",
+  "source_pdf": "0029a30d7dda.pdf",
+  "document_sha256": "70d4ce0ed47fa5ac36934dccda08550963b76354fe5c4cfb2388332d4a44bf5f",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "0029a30d7dda:p25:c74",
+          "page": 25,
+          "section": "20. Governing Law",
+          "quote": "Governing Law This Agreement shall be governed by and construed in accordance with the laws of the Province of Ontario and the federal laws of Canada applicable in the Province of Ontario.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "ambiguous",
+      "attributes": {
+        "duration_value": null,
+        "duration_unit": null,
+        "automatic_renewal": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "0029a30d7dda:p13:c37",
+          "page": 13,
+          "section": null,
+          "quote": "oceeding pending or, to the knowledge of the Corporation, threatened which may cause any such license, certificate, approval or permit to be withdrawn, cancelled, suspended or not renewed.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "A single unambiguous duration was not extracted."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.25163549999706447,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

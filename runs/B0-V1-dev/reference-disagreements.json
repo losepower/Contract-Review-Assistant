@@ -1,0 +1,84 @@
+[
+  {
+    "case_id": "0554c36e8592:Notice Period To Terminate Renewal",
+    "contract_id": "0554c36e8592",
+    "category": "Notice Period To Terminate Renewal",
+    "gold_answerable": true,
+    "candidate_detected": false,
+    "presence_correct": false,
+    "normalized_gold_span_contained_at_5": false,
+    "best_span_token_f1": 0.0,
+    "status": "not_found",
+    "policy_status": "unknown",
+    "citation_pages": [],
+    "quote": "",
+    "gold_spans": [
+      "This Agreement shall commence on the Effective Date and continue in full force and effect until the end of the fifteenth (15th) Contract Year, and shall continue in full force and effect thereafter until terminated by either Party by providing thirty (30) calendar days' prior written notice of termination to the other Party (such fifteen (15) Contract Year period, as may be further extended as provided herein is referred to as the \"Term\")."
+    ],
+    "reference_attribute_text": "30 days",
+    "retrieved_chunk_ids": [
+      "0554c36e8592:p7:c16",
+      "0554c36e8592:p10:c26",
+      "0554c36e8592:p7:c17",
+      "0554c36e8592:p13:c36",
+      "0554c36e8592:p12:c33"
+    ],
+    "error": "",
+    "contract_title": "RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement"
+  },
+  {
+    "case_id": "07dd2aef0b15:Renewal Term",
+    "contract_id": "07dd2aef0b15",
+    "category": "Renewal Term",
+    "gold_answerable": false,
+    "candidate_detected": true,
+    "presence_correct": false,
+    "normalized_gold_span_contained_at_5": null,
+    "best_span_token_f1": 0.0,
+    "status": "present",
+    "policy_status": "flagged",
+    "citation_pages": [
+      5,
+      6
+    ],
+    "quote": "initial period of 18 (eighteen) months from the Commencement Date. On completion of this initial 18 (eighteen) month period, and at each 18 (eighteen) month interval thereafter during the continuance of this Agreement, DCL will review the contracted rates DCL will renew the master contract hire agreement for a further 18 (eighteen) months.",
+    "gold_spans": [],
+    "reference_attribute_text": "",
+    "retrieved_chunk_ids": [
+      "07dd2aef0b15:p6:c13",
+      "07dd2aef0b15:p1:c1",
+      "07dd2aef0b15:p5:c12",
+      "07dd2aef0b15:p30:c76",
+      "07dd2aef0b15:p11:c27"
+    ],
+    "error": "",
+    "contract_title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT"
+  },
+  {
+    "case_id": "07dd2aef0b15:Notice Period To Terminate Renewal",
+    "contract_id": "07dd2aef0b15",
+    "category": "Notice Period To Terminate Renewal",
+    "gold_answerable": false,
+    "candidate_detected": true,
+    "presence_correct": false,
+    "normalized_gold_span_contained_at_5": null,
+    "best_span_token_f1": 0.0,
+    "status": "present",
+    "policy_status": "unknown",
+    "citation_pages": [
+      19
+    ],
+    "quote": "DCL or SEV giving not less than six months notice in writing may terminate this Agreement.",
+    "gold_spans": [],
+    "reference_attribute_text": "",
+    "retrieved_chunk_ids": [
+      "07dd2aef0b15:p19:c50",
+      "07dd2aef0b15:p21:c57",
+      "07dd2aef0b15:p21:c58",
+      "07dd2aef0b15:p6:c13",
+      "07dd2aef0b15:p4:c7"
+    ],
+    "error": "",
+    "contract_title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT"
+  }
+]

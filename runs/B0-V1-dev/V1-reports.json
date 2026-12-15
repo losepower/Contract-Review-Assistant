@@ -1,0 +1,1484 @@
+[
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "0029a30d7dda",
+    "source_pdf": "0029a30d7dda.pdf",
+    "document_sha256": "70d4ce0ed47fa5ac36934dccda08550963b76354fe5c4cfb2388332d4a44bf5f",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "Province of Ontario; Canada"
+        },
+        "evidence": [
+          {
+            "chunk_id": "0029a30d7dda:p25:c74",
+            "page": 25,
+            "section": null,
+            "quote": "This Agreement shall be governed by and construed in accordance with the laws of the Province of Ontario and the federal laws of Canada applicable in the Province of Ontario.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "GOV-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "The Governing Law section explicitly states the agreement is governed by the laws of the Province of Ontario and the federal laws of Canada applicable in that province. No duration or renewal terms are present in the provided chunks. Outside the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "automatic_renewal": null,
+          "renewal_limit": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain representations regarding regulatory compliance, financial statements, and indemnification, but do not contain any clauses defining the term, renewal periods, or automatic renewal mechanisms of the contract."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain provisions regarding termination rights (Regulatory Proceedings, Disaster Out, Material Change, Non-Compliance) and indemnification counsel retention, but do not contain any clauses related to contract renewal, automatic renewal, or notice periods specifically for preventing renewal."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 4.004,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "003dad31b238",
+    "source_pdf": "003dad31b238.pdf",
+    "document_sha256": "675ed4dfbe020b185d8550fd48b653c3ff4067222d5d85fe1522d5928e7e9a5e",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "Ontario, Canada"
+        },
+        "evidence": [
+          {
+            "chunk_id": "003dad31b238:p6:c35",
+            "page": 6,
+            "section": null,
+            "quote": "This Agreement shall be governed by the laws of the province of Ontario, Canada, without regard to its conflict of laws principles.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "GOV-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "The contract explicitly states it is governed by the laws of the province of Ontario, Canada. The clause regarding litigation in Toronto, Ontario is a forum selection clause (venue), not a governing law jurisdiction, and is therefore excluded from the list of governing jurisdictions. No federal law qualifications are explicitly stated as governing law in the provided text. Outside the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "present",
+        "attributes": {
+          "duration_value": 1.0,
+          "duration_unit": "year",
+          "automatic_renewal": true,
+          "renewal_limit": "repeating"
+        },
+        "evidence": [
+          {
+            "chunk_id": "003dad31b238:p1:c4",
+            "page": 1,
+            "section": null,
+            "quote": "Upon expiration of the Initial Term, this Agreement shall automatically renew for consecutive one (1) year periods",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The contract specifies that after the initial five-year term, the agreement automatically renews for consecutive one-year periods. This indicates a repeating renewal structure with a duration of one year per renewal."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "present",
+        "attributes": {
+          "duration_value": 60.0,
+          "duration_unit": "day",
+          "notice_relation": "exact"
+        },
+        "evidence": [
+          {
+            "chunk_id": "003dad31b238:p1:c4",
+            "page": 1,
+            "section": null,
+            "quote": "unless terminated by Reseller within sixty (60) days prior to the expiration of the Initial Term or any renewal term",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The contract specifies that the agreement automatically renews unless terminated by the Reseller 'within sixty (60) days prior to the expiration'. This period is specifically for preventing renewal, distinct from general termination or breach cure periods. The phrase 'within' indicates a window, and 'days prior' without 'at least' indicates an exact temporal relation relative to the expiration date."
+      }
+    ],
+    "review_status": "complete_within_scope",
+    "recommendation": "negotiate",
+    "latency_s": 5.339,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "02b6afb6c1ee",
+    "source_pdf": "02b6afb6c1ee.pdf",
+    "document_sha256": "b69198b1a68092ce20b6b1aa48d80f34c99caecafdd00fa121610dcae55e7f6d",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "State of New York, United States"
+        },
+        "evidence": [
+          {
+            "chunk_id": "02b6afb6c1ee:p9:c32",
+            "page": 9,
+            "section": null,
+            "quote": "This Agreement is to be governed by and construed in accordance with the laws of the State of New York, United States, notwithstanding any conflict of law provisions to the contrary.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The contract explicitly states in Section 14.6 that it is governed by the laws of the State of New York, United States. The clause regarding courts in Geneva is a venue/jurisdiction provision, not a governing law provision, and is therefore excluded from the jurisdictions list. Duration and renewal fields are null as per instructions. Within the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "automatic_renewal": null,
+          "renewal_limit": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain the initial term (5 years) in Section 10.1, but no text regarding renewal terms, automatic renewal, or renewal limits is present in the supplied context."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain provisions for termination for business reasons (90 days prior), cure periods for breach (90 days), and force majeure termination (60 days), but do not contain any clause regarding the prevention of contract renewal or a non-renewal notice period."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 4.332,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "02c103718431",
+    "source_pdf": "02c103718431.pdf",
+    "document_sha256": "d6aba43776b90b56b87ac7b2f5f30a943263688e282d3848f1463681b6d97240",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "State of New York"
+        },
+        "evidence": [
+          {
+            "chunk_id": "02c103718431:p5:c11",
+            "page": 5,
+            "section": null,
+            "quote": "This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The contract explicitly states in Section 5.5 that it is governed by the laws of the State of New York. No federal law qualifications are mentioned in the governing law clause. Duration and renewal fields are null as per instructions. Within the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "automatic_renewal": null,
+          "renewal_limit": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain the Term and Termination section (4.1) which states the agreement expires if the Investment Advisor ceases to serve, but it does not specify a fixed initial term length, nor does it contain any provisions regarding renewal, automatic renewal, or renewal limits. The 24-month period mentioned in chunk 02c103718431:p4:c8 is a post-termination notice obligation, not a renewal term."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain termination clauses (e.g., 60 days' notice for termination) and post-termination obligations, but no clauses regarding contract renewal or periods specifically for preventing renewal."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 4.382,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "046d08e9d871",
+    "source_pdf": "046d08e9d871.pdf",
+    "document_sha256": "c2170f45b67f338eabfac2818fc49c4d5118795ee08aa109a13a55b1ff2d9dfa",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "Hong Kong"
+        },
+        "evidence": [
+          {
+            "chunk_id": "046d08e9d871:p16:c39",
+            "page": 16,
+            "section": null,
+            "quote": "This Agreement shall be governed by and construed under the laws of Hong Kong without regard to choice of laws principles.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "GOV-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "The contract explicitly states that it is governed by the laws of Hong Kong. Other jurisdictions mentioned (Canada, China) relate to party incorporation or local compliance, not governing law. Duration and renewal fields are null as per instructions. Outside the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "present",
+        "attributes": {
+          "duration_value": 1.0,
+          "duration_unit": "year",
+          "automatic_renewal": true,
+          "renewal_limit": "repeating"
+        },
+        "evidence": [
+          {
+            "chunk_id": "046d08e9d871:p13:c30",
+            "page": 13,
+            "section": null,
+            "quote": "shall automatically renew for additional one year terms unless earlier terminated by either party",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The contract specifies an initial term of four years. It states the agreement 'shall automatically renew for additional one year terms'. The use of the plural 'terms' indicates that the renewal is repeating rather than limited to a single additional period. The length of each renewal is one year."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain a clause stating the agreement 'shall automatically renew for additional one year terms unless earlier terminated by either party' (chunk 046d08e9d871:p13:c30). However, there is no specific notice period or deadline stated for preventing this automatic renewal (e.g., 'X days prior to expiration'). The other time periods mentioned relate to breach cure (60 days), performance assessment (180 days), price change notice (60 days), or claims (15 days), none of which are specific to preventing renewal. Therefore, the specific period for preventing renewal is not found in the supplied context."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 5.271,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "04908d9cea57",
+    "source_pdf": "04908d9cea57.pdf",
+    "document_sha256": "b6cb01ed3c9af37b744a949f5bb37970beb43b11611c87e24cb152769adeca4b",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "State of New York"
+        },
+        "evidence": [
+          {
+            "chunk_id": "04908d9cea57:p16:c45",
+            "page": 16,
+            "section": null,
+            "quote": "This Agreement shall be governed by and interpreted in accordance under the laws of the State of New York.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The contract explicitly states in Section 11.1 that it is governed by the laws of the State of New York. No other governing jurisdictions or federal law qualifications are specified in the provided chunks. Duration and renewal fields are null as per instructions. Within the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "automatic_renewal": null,
+          "renewal_limit": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks do not contain specific details regarding the length of renewal periods, whether renewal is automatic, or the limit on renewals. Section 10.1 mentions 'Term and Renewal' but the specific terms are redacted ([***]). The reference to 'renewal rights' in Section 10.1 pertains to separate contracts with Marketers, not the main agreement's renewal terms."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks do not contain a specific clause regarding the period for preventing contract renewal (e.g., a non-renewal notice period). Section 10.1 mentions 'Term and Renewal' but the specific terms are redacted ([***]). Other sections discuss termination for breach, bankruptcy, or non-viability, and general notice delivery, but none specify a timeframe to prevent renewal."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 4.736,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "05215f08be84",
+    "source_pdf": "05215f08be84.pdf",
+    "document_sha256": "020d229861103c9005f5d42d6fe452cfea26b19f09767411769acde1703167df",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "State of New York"
+        },
+        "evidence": [
+          {
+            "chunk_id": "05215f08be84:p33:c87",
+            "page": 33,
+            "section": null,
+            "quote": "This Agreement, and all claims arising under or in connection therewith, shall be governed by and interpreted in accordance with the substantive laws of the State of New York, without regard to conflict of law principles thereof.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The contract explicitly states in Section 11.9 that it is governed by the substantive laws of the State of New York. Other jurisdictions mentioned, such as the United States District Court for the Southern District of New York (venue) and the State of Israel (enforcement), are not governing law jurisdictions. Within the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "present",
+        "attributes": {
+          "duration_value": 1.0,
+          "duration_unit": "year",
+          "automatic_renewal": false,
+          "renewal_limit": "repeating"
+        },
+        "evidence": [
+          {
+            "chunk_id": "05215f08be84:p28:c73",
+            "page": 28,
+            "section": null,
+            "quote": "the Agreement may be extended on a yearly basis up to ten (10) years at Vericel’s sole discretion, with renewal notice to be provided to MediWound no later than twelve (12) months prior to the expiry of any yearly extension",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The Renewal Term consists of yearly extensions (1 year each) that can repeat up to a maximum of 10 years. The renewal is not automatic as it is at Vericel's sole discretion. The notice must be provided 'no later than' 12 months prior, which corresponds to an 'at_least' relation (notice period of at least 12 months). The initial term (5 years) and potential 24-month extension are distinct from the Renewal Term."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "present",
+        "attributes": {
+          "duration_value": 12.0,
+          "duration_unit": "month",
+          "notice_relation": "within"
+        },
+        "evidence": [
+          {
+            "chunk_id": "05215f08be84:p28:c73",
+            "page": 28,
+            "section": null,
+            "quote": "renewal notice to be provided to MediWound no later than twelve (12) months prior to the expiry of any yearly extension",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The clause specifies that renewal notice must be provided 'no later than twelve (12) months prior' to expiry. The phrase 'no later than' establishes a deadline window, which corresponds to the 'within' temporal relation. The value is 12 months. This is distinct from termination or breach cure periods found in other sections."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 6.01,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "0554c36e8592",
+    "source_pdf": "0554c36e8592.pdf",
+    "document_sha256": "9ae3b024ee3a9d07bdd4bfc07df6a0da1e2aeddf735dbf8a0251543268d4052c",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "Texas"
+        },
+        "evidence": [
+          {
+            "chunk_id": "0554c36e8592:p19:c52",
+            "page": 19,
+            "section": null,
+            "quote": "This Agreement shall be governed and construed in accordance with the laws of the state of Texas without giving effect to the conflict of law rules thereof.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "GOV-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "The contract explicitly states in Section 19.2 that it is governed by the laws of the state of Texas. The jurisdiction for courts (Harris County, Texas) is distinct from the governing law and is excluded per instructions. No duration or renewal terms are present in the provided chunks. Outside the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "present",
+        "attributes": {
+          "duration_value": 12.0,
+          "duration_unit": "month",
+          "automatic_renewal": true,
+          "renewal_limit": "repeating"
+        },
+        "evidence": [
+          {
+            "chunk_id": "0554c36e8592:p2:c4",
+            "page": 2,
+            "section": null,
+            "quote": "“Contract Year” shall mean a period commencing at 9:00 a.m., Central Clock Time, on the Commencement Date and ending at 9:00 a.m., Central Clock Time on the same day and calendar month of the following calendar year and thereafter for succeeding periods of twelve (12) consecutive Months each.",
+            "citation_verified": true
+          },
+          {
+            "chunk_id": "0554c36e8592:p5:c11",
+            "page": 5,
+            "section": null,
+            "quote": "This Agreement shall commence on the Effective Date and continue in full force and effect until the end of the fifteenth (15th) Contract Year, and shall continue in full force and effect thereafter until terminated by either Party by providing thirty (30) calendar days’ prior written notice of termination to the other Party",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The initial term is 15 Contract Years. The definition of 'Contract Year' specifies that after the first year, the period continues for 'succeeding periods of twelve (12) consecutive Months each.' Section 2.1 states the agreement continues 'thereafter' until terminated by notice, implying automatic renewal in 12-month increments (Contract Years) without a stated limit on the number of renewals."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain provisions regarding termination for economic adjustment, default cure periods, dispute resolution, and force majeure, but do not contain any clauses specifically addressing the prevention of contract renewal or non-renewal notice periods."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 6.026,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "062938077753",
+    "source_pdf": "062938077753.pdf",
+    "document_sha256": "810079a0c81dd298527b7cce01325e460f867d7a7684e2b14c54aafba340c847",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "State of New York, USA"
+        },
+        "evidence": [
+          {
+            "chunk_id": "062938077753:p7:c12",
+            "page": 7,
+            "section": null,
+            "quote": "This Agreement shall be governed by and interpreted in accordance with the laws of the State of New York, USA without regard to conflict of laws principles.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The Governing Law section explicitly states the agreement is governed by the laws of the State of New York, USA. Other fields are null as per instructions. Within the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "present",
+        "attributes": {
+          "duration_value": 1.0,
+          "duration_unit": "year",
+          "automatic_renewal": true,
+          "renewal_limit": "repeating"
+        },
+        "evidence": [
+          {
+            "chunk_id": "062938077753:p1:c1",
+            "page": 1,
+            "section": null,
+            "quote": "After the initial term, unless terminated, this Agreement will automatically renew for periods of one (1) calendar year each.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The contract specifies that after the initial three-year term, the agreement automatically renews for periods of one calendar year each. The use of the plural 'periods' and the word 'each' indicates a repeating renewal structure rather than a single additional period."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain a general termination notice period of 90 days (chunk 062938077753:p6:c10) and a description of automatic renewal (chunk 062938077753:p1:c1), but they do not specify a distinct notice period or window specifically for preventing or opting out of the automatic renewal."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 4.504,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "06e0914ded48",
+    "source_pdf": "06e0914ded48.pdf",
+    "document_sha256": "7c090cd300ccc9fb2435f85e1fae225460d5025573a096ef9e82e8c95eeb870b",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "The State of Florida"
+        },
+        "evidence": [
+          {
+            "chunk_id": "06e0914ded48:p1:c0",
+            "page": 1,
+            "section": null,
+            "quote": "in accordance with the laws of The State of Florida",
+            "citation_verified": true
+          },
+          {
+            "chunk_id": "06e0914ded48:p13:c22",
+            "page": 13,
+            "section": null,
+            "quote": "The Participants submit to the jurisdiction of the courts of The State of Florida",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "GOV-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "The contract explicitly states the Joint Venture is formed in accordance with the laws of The State of Florida and that participants submit to the jurisdiction of Florida courts. No other governing jurisdictions are specified. Outside the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "automatic_renewal": null,
+          "renewal_limit": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain the initial fixed term of the Joint Venture (November 27, 2018 to November 30, 2019) and a provision stating that if the term expires without a new agreement, the venture continues at will. However, there is no specific clause defining a renewal term, the length of any renewal period, or whether renewal is automatic or limited to one additional period. Therefore, the specific attributes of renewal cannot be extracted."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain provisions for voluntary withdrawal (30 business days prior) and notice delivery (7 days), but do not contain any clauses regarding contract renewal, non-renewal notice periods, or automatic renewal terms. Therefore, the specific period for preventing contract renewal is not found in the supplied context."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 4.82,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "070cb091873f",
+    "source_pdf": "070cb091873f.pdf",
+    "document_sha256": "d8e3d41a15fd57def18eacbcfd6ac9a234a9da94e8e19bc631580a57790929c2",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "not_found",
+        "attributes": {
+          "jurisdiction": ""
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "No contract chunks were provided, so no governing jurisdictions or other attributes could be extracted."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "automatic_renewal": null,
+          "renewal_limit": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided text is a press release announcing the agreement but does not contain specific contract terms regarding renewal length, automatic renewal, or renewal limits."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "No contract chunks were provided, so no evidence exists to extract the renewal prevention period."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 2.739,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "07dd2aef0b15",
+    "source_pdf": "07dd2aef0b15.pdf",
+    "document_sha256": "fd396412a17e0a324a933a0c2fd799828943809cd429e941eb28226f0bfe1fe2",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "England and Wales"
+        },
+        "evidence": [
+          {
+            "chunk_id": "07dd2aef0b15:p26:c71",
+            "page": 26,
+            "section": null,
+            "quote": "This Agreement shall be governed by and construed in all respects in accordance with the law of England and Wales",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "GOV-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "Clause 28 explicitly states the agreement is governed by the law of England and Wales. The submission to the exclusive jurisdiction of the English Courts is a forum selection clause, not a governing law jurisdiction, so it is excluded from the list. No federal law qualifications are present. Outside the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "present",
+        "attributes": {
+          "duration_value": 18.0,
+          "duration_unit": "month",
+          "automatic_renewal": false,
+          "renewal_limit": "repeating"
+        },
+        "evidence": [
+          {
+            "chunk_id": "07dd2aef0b15:p5:c12",
+            "page": 5,
+            "section": null,
+            "quote": "initial period of 18 (eighteen) months from the Commencement Date. On completion of this initial 18 (eighteen) month period, and at each 18 (eighteen) month interval thereafter during the continuance of this Agreement, DCL will review the contracted rates",
+            "citation_verified": true
+          },
+          {
+            "chunk_id": "07dd2aef0b15:p6:c13",
+            "page": 6,
+            "section": null,
+            "quote": "DCL will renew the master contract hire agreement for a further 18 (eighteen) months.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "RENEW-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "The contract specifies an initial term of 18 months. Renewal occurs at each 18-month interval, indicating a repeating renewal structure rather than a single extension. The renewal is not automatic; it is contingent on DCL's review of rates and the decision to renew, as stated in the text 'DCL will renew... provided the rates remain within...'. The length of each renewal period is 18 months."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "present",
+        "attributes": {
+          "duration_value": 6.0,
+          "duration_unit": "month",
+          "notice_relation": "at_least"
+        },
+        "evidence": [
+          {
+            "chunk_id": "07dd2aef0b15:p19:c50",
+            "page": 19,
+            "section": null,
+            "quote": "DCL or SEV giving not less than six months notice in writing may terminate this Agreement.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "Clause 16.1 states that following the expiry of the initial period, the parties may terminate the agreement by giving 'not less than six months notice'. This notice period serves to prevent the contract from continuing (renewing) beyond the initial term. The phrase 'not less than' indicates an 'at_least' temporal relation."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 6.103,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "08515c970cc7",
+    "source_pdf": "08515c970cc7.pdf",
+    "document_sha256": "3236d0b861fb5deff80982858b667b4b556077f4f913f097cfe3f62a3c875671",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "State of Delaware"
+        },
+        "evidence": [
+          {
+            "chunk_id": "08515c970cc7:p20:c52",
+            "page": 20,
+            "section": null,
+            "quote": "This Agreement shall be governed by, construed, and enforced in accordance with the laws of the State of Delaware, without regard to choice of law principles that would require the application of the laws of any other jurisdiction.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "Section 8.6 explicitly designates the laws of the State of Delaware as the governing law. No federal law qualifications are explicitly stated in the governing law clause. Duration and renewal fields are null as per instructions. Within the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "automatic_renewal": null,
+          "renewal_limit": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain the Term clause (Section 3.1) which states the agreement continues for the duration of the Lease, but they do not contain any provisions regarding renewal terms, automatic renewal, or the length of renewal periods. Therefore, no evidence supports the requested extraction."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain provisions regarding termination for cause, breach cure periods (60 days), termination without cause (7 days prior), and insurance notice (30 days prior). There is no text in the supplied chunks describing a period specifically for preventing contract renewal or a non-renewal notice window."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 4.27,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "085a3e496d4a",
+    "source_pdf": "085a3e496d4a.pdf",
+    "document_sha256": "5f2e883c0b2ae1134a0623eb001ae6ee00197709c61bd735fbcccd291e6fff69",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "England"
+        },
+        "evidence": [
+          {
+            "chunk_id": "085a3e496d4a:p6:c16",
+            "page": 6,
+            "section": null,
+            "quote": "The terms of this Agreement shall be governed by and construed in accordance with the laws of England.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "GOV-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "Section 7.2 explicitly states that the Agreement is governed by the laws of England. No other governing jurisdictions are specified in the provided chunks. Outside the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "automatic_renewal": null,
+          "renewal_limit": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain the initial term (5 years) and termination provisions, but no clauses regarding renewal terms, automatic renewal, or renewal limits."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain provisions for general termination upon 30 days' notice and a 30-day cure period for default, but do not contain any specific clause regarding the prevention of contract renewal or a non-renewal notice period."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 3.7,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "08ff77afee05",
+    "source_pdf": "08ff77afee05.pdf",
+    "document_sha256": "f9a387ed7292227f0f8f6aaffc102831089c8d8a2b0a900d33b4b3c4a04ec70e",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "State of Texas"
+        },
+        "evidence": [
+          {
+            "chunk_id": "08ff77afee05:p4:c6",
+            "page": 4,
+            "section": null,
+            "quote": "This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "GOV-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "The Governing Law clause explicitly states the agreement is interpreted according to the laws of the State of Texas. Other jurisdictions mentioned (Colorado, Nevada) relate to incorporation or addresses, not governing law. Duration and renewal fields are null as per instructions. Outside the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "present",
+        "attributes": {
+          "duration_value": 12.0,
+          "duration_unit": "month",
+          "automatic_renewal": true,
+          "renewal_limit": "one_additional"
+        },
+        "evidence": [
+          {
+            "chunk_id": "08ff77afee05:p3:c5",
+            "page": 3,
+            "section": null,
+            "quote": "will be automatically renewed for one (1) additional twelve month period",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The contract specifies an initial term of 12 months and an automatic renewal for one additional 12-month period. The renewal is limited to one additional period, not repeating indefinitely."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "present",
+        "attributes": {
+          "duration_value": 90.0,
+          "duration_unit": "day",
+          "notice_relation": "exact"
+        },
+        "evidence": [
+          {
+            "chunk_id": "08ff77afee05:p3:c5",
+            "page": 3,
+            "section": null,
+            "quote": "Such notice must be given ninety (90) days prior to expiration of the original term.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "NOTICE-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "The clause specifies that notice to prevent automatic renewal must be given 'ninety (90) days prior to expiration'. This is a specific period for preventing renewal, distinct from the general termination notice. The phrasing 'days prior' without 'at least' or 'within' indicates an exact temporal relation."
+      }
+    ],
+    "review_status": "complete_within_scope",
+    "recommendation": "negotiate",
+    "latency_s": 4.966,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "0a0011b2742c",
+    "source_pdf": "0a0011b2742c.pdf",
+    "document_sha256": "ba24e5fa635df31e12f60398486926bcf688ce3113b9251990f6829da4585770",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "not_found",
+        "attributes": {
+          "jurisdiction": ""
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain a consent to jurisdiction for Federal and County Courts in Essex County, New Jersey, but do not contain a clause explicitly designating the governing law of the contract. Therefore, no governing jurisdictions are extracted."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "automatic_renewal": null,
+          "renewal_limit": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "No contract chunks were provided, so no renewal terms, duration, or automatic renewal details could be extracted."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain provisions regarding counterparts, intellectual property, confidentiality, and execution signatures. There is no text describing a period for preventing contract renewal, termination notice, or breach cure."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 2.873,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "0a5565b6c074",
+    "source_pdf": "0a5565b6c074.pdf",
+    "document_sha256": "893909bf198d75e1b608756b10eea3b698b42cc0d5de30d984f0da48e797ecbb",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "State of Delaware"
+        },
+        "evidence": [
+          {
+            "chunk_id": "0a5565b6c074:p76:c209",
+            "page": 76,
+            "section": null,
+            "quote": "shall be governed by and construed in accordance with the Law of the State of Delaware",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The contract explicitly states that it is governed by the Law of the State of Delaware. The reference to the United States District Court in the subsequent chunk pertains to venue and jurisdiction for actions, not the governing law itself. Within the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "present",
+        "attributes": {
+          "duration_value": 12.0,
+          "duration_unit": "month",
+          "automatic_renewal": false,
+          "renewal_limit": "repeating"
+        },
+        "evidence": [
+          {
+            "chunk_id": "0a5565b6c074:p53:c144",
+            "page": 53,
+            "section": null,
+            "quote": "may be extended for up to three (3) additional periods of twelve (12) months (each, an “ Extension Period”) by written notice given by Customer to Manufacturer not less than twelve (12) months prior to the expiration of the Initial Term or the applicable Extension Period, as the case may be.",
+            "citation_verified": true
+          },
+          {
+            "chunk_id": "0a5565b6c074:p54:c146",
+            "page": 54,
+            "section": null,
+            "quote": "A Facility Addendum may be extended for up to three (3) additional periods of twelve (12) months (each, an “Extension Period”) by written notice given by Customer to Manufacturer not less than twelve (12) months prior to the expiration of the Initial Term or the applicable Extension Period, as the case may be.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "no_flag",
+        "reason": "The contract specifies that the term may be extended for up to three additional periods of twelve months each. The requirement for written notice indicates the renewal is not automatic. The phrase 'up to three (3) additional periods' indicates a repeating limit rather than a single one-time extension."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "present",
+        "attributes": {
+          "duration_value": 12.0,
+          "duration_unit": "month",
+          "notice_relation": "at_least"
+        },
+        "evidence": [
+          {
+            "chunk_id": "0a5565b6c074:p54:c146",
+            "page": 54,
+            "section": null,
+            "quote": "by written notice given by Customer to Manufacturer not less than twelve (12) months prior to the expiration of the Initial Term or the applicable Extension Period",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The contract specifies that a Facility Addendum may be extended (renewed) by written notice given 'not less than twelve (12) months prior' to expiration. This is the period for preventing the contract from expiring without renewal (i.e., the notice window to trigger renewal). The phrase 'not less than' indicates an 'at_least' temporal relation. The value is 12 months."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 6.311,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "0b22a51c79e8",
+    "source_pdf": "0b22a51c79e8.pdf",
+    "document_sha256": "a9b066d1f29d100987170a1249f4067126b8f3cffd016438e64007f63ae6fb65",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "Province of Ontario; Canada"
+        },
+        "evidence": [
+          {
+            "chunk_id": "0b22a51c79e8:p5:c13",
+            "page": 5,
+            "section": null,
+            "quote": "This Agreement shall be governed by the laws of the Province of Ontario and the federal laws of Canada applicable therein.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "GOV-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "The contract explicitly states it is governed by the laws of the Province of Ontario and the federal laws of Canada. The exclusive jurisdiction for courts is Toronto, Ontario, which is a venue, not a governing law jurisdiction, so it is excluded from the list. Duration and renewal fields are null as per instructions. Outside the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "automatic_renewal": null,
+          "renewal_limit": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "No contract chunks were provided, so no renewal terms, duration, or automatic renewal details could be extracted."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain a notice provision requiring 'at least ten days written notice' for designating officers or addresses (Chunk 0b22a51c79e8:p4:c11, 0b22a51c79e8:p4:c12), but this is not a period for preventing contract renewal. No clauses regarding contract renewal, termination for non-renewal, or specific notice periods to prevent renewal are present in the supplied text."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 4.092,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "0bae3e623a69",
+    "source_pdf": "0bae3e623a69.pdf",
+    "document_sha256": "bc82fdfd0fc07084bcc3e82346e983378dbb62d17b9652ba66a845bc94852e59",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "England and Wales"
+        },
+        "evidence": [
+          {
+            "chunk_id": "0bae3e623a69:p10:c20",
+            "page": 10,
+            "section": null,
+            "quote": "shall be governed by and construed in accordance with the laws of England and Wales.",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "GOV-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "Clause 9.1 explicitly states that the Agreement is governed by the laws of England and Wales. Other jurisdictions mentioned in the text (Cyprus, Russia) relate to party incorporation or business day definitions, not governing law. The seat of arbitration is London, England, which is a venue, not a governing law jurisdiction. Outside the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "automatic_renewal": null,
+          "renewal_limit": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks discuss the Steering Committee, miscellaneous provisions, and a specific two-year covenant regarding bank services. None of the supplied text contains a clause defining the general term of the agreement, renewal periods, or automatic renewal mechanisms. The two-year period in Clause 4.1 is a specific performance covenant, not a contract renewal term."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain provisions regarding arbitration timelines, notice delivery methods, bank service covenants, and confidentiality, but do not contain any clauses regarding contract renewal or periods for preventing renewal."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 4.454,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  },
+  {
+    "schema_version": "0.1",
+    "version": "V1",
+    "contract_id": "0bec5c58e9e0",
+    "source_pdf": "0bec5c58e9e0.pdf",
+    "document_sha256": "21ea1dc2281ef02e36596c84b3b8bbc9a908a0d5b51a04ab9bad03bb3cf17f60",
+    "policy_version": "synthetic-company-v0.1",
+    "findings": [
+      {
+        "category": "Governing Law",
+        "status": "present",
+        "attributes": {
+          "jurisdiction": "Ontario, Canada"
+        },
+        "evidence": [
+          {
+            "chunk_id": "0bec5c58e9e0:p16:c30",
+            "page": 16,
+            "section": null,
+            "quote": "The laws of the province of Ontario, Canada, govern this AGREEMENT",
+            "citation_verified": true
+          }
+        ],
+        "triggered_rules": [
+          "GOV-01"
+        ],
+        "policy_status": "flagged",
+        "reason": "The contract explicitly states that the laws of the province of Ontario, Canada, govern the agreement. The consent to jurisdiction for federal and provincial courts of Ontario is a forum selection clause, not a governing law jurisdiction, so only Ontario, Canada is listed as the governing jurisdiction. No duration or renewal terms are present in the provided chunks. Outside the fictional company allowlist."
+      },
+      {
+        "category": "Renewal Term",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "automatic_renewal": null,
+          "renewal_limit": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain a 'Term and Termination' section (Section 7) which defines the start date and termination conditions (breach, bankruptcy, cause), but it does not specify a fixed initial term length, nor does it contain any clauses regarding renewal, automatic renewal, or renewal periods. Therefore, no renewal attributes can be extracted."
+      },
+      {
+        "category": "Notice Period To Terminate Renewal",
+        "status": "not_found",
+        "attributes": {
+          "duration_value": null,
+          "duration_unit": null,
+          "notice_relation": null
+        },
+        "evidence": [],
+        "triggered_rules": [],
+        "policy_status": "unknown",
+        "reason": "The provided chunks contain provisions for termination due to material breach (10 business days), non-material breach (60 days), bankruptcy (60 days), and termination for cause (3 months). However, there is no clause specifying a period or notice requirement specifically for preventing contract renewal."
+      }
+    ],
+    "review_status": "incomplete",
+    "recommendation": "manual_review",
+    "latency_s": 5.074,
+    "model_calls": 3,
+    "model_cost_usd": 0.0,
+    "limitations": [
+      "One development contract, not a heldout evaluation.",
+      "Literal citation checks do not establish semantic correctness.",
+      "Company rules are fictional preferences.",
+      "Missing or unresolved evidence requires human review."
+    ]
+  }
+]

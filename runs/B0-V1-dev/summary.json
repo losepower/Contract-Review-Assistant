@@ -1,0 +1,240 @@
+{
+  "scope": "Twenty development contracts, sixty paired cases. CUAD references are unchanged; reserved tests are untouched.",
+  "archive_sha256": "9cf0851c90ae557aef681741ded4f98b9f78c9c5b0e3e0b8adfa479385b0f689",
+  "contracts_expected": 20,
+  "contracts_audited": 20,
+  "cases": 60,
+  "primary_metric": "Agreement with CUAD clause-presence labels, based on whether candidate evidence is returned. Not legal-review accuracy.",
+  "B0": {
+    "cases": 60,
+    "answerable": 30,
+    "unanswerable": 30,
+    "candidate_presence_accuracy": 0.85,
+    "candidate_precision": 0.8181818181818182,
+    "candidate_recall": 0.9,
+    "correct_no_candidate_rate": 0.8,
+    "normalized_gold_span_containment_at_5": 0.9,
+    "mean_best_span_token_f1_answerable": 0.5161729562853892,
+    "processing_errors": 0
+  },
+  "V1": {
+    "cases": 60,
+    "answerable": 30,
+    "unanswerable": 30,
+    "candidate_presence_accuracy": 0.95,
+    "candidate_precision": 0.9354838709677419,
+    "candidate_recall": 0.9666666666666667,
+    "correct_no_candidate_rate": 0.9333333333333333,
+    "normalized_gold_span_containment_at_5": 0.9,
+    "mean_best_span_token_f1_answerable": 0.73368324715025,
+    "processing_errors": 0
+  },
+  "by_category": {
+    "Governing Law": {
+      "B0": {
+        "cases": 20,
+        "answerable": 18,
+        "unanswerable": 2,
+        "candidate_presence_accuracy": 1.0,
+        "candidate_precision": 1.0,
+        "candidate_recall": 1.0,
+        "correct_no_candidate_rate": 1.0,
+        "normalized_gold_span_containment_at_5": 1.0,
+        "mean_best_span_token_f1_answerable": 0.46961225409705754,
+        "processing_errors": 0
+      },
+      "V1": {
+        "cases": 20,
+        "answerable": 18,
+        "unanswerable": 2,
+        "candidate_presence_accuracy": 1.0,
+        "candidate_precision": 1.0,
+        "candidate_recall": 1.0,
+        "correct_no_candidate_rate": 1.0,
+        "normalized_gold_span_containment_at_5": 1.0,
+        "mean_best_span_token_f1_answerable": 0.8689899649938013,
+        "processing_errors": 0
+      }
+    },
+    "Renewal Term": {
+      "B0": {
+        "cases": 20,
+        "answerable": 7,
+        "unanswerable": 13,
+        "candidate_presence_accuracy": 0.75,
+        "candidate_precision": 0.625,
+        "candidate_recall": 0.7142857142857143,
+        "correct_no_candidate_rate": 0.7692307692307693,
+        "normalized_gold_span_containment_at_5": 0.8571428571428571,
+        "mean_best_span_token_f1_answerable": 0.6122905587687899,
+        "processing_errors": 0
+      },
+      "V1": {
+        "cases": 20,
+        "answerable": 7,
+        "unanswerable": 13,
+        "candidate_presence_accuracy": 0.95,
+        "candidate_precision": 0.875,
+        "candidate_recall": 1.0,
+        "correct_no_candidate_rate": 0.9230769230769231,
+        "normalized_gold_span_containment_at_5": 0.8571428571428571,
+        "mean_best_span_token_f1_answerable": 0.6266391624878815,
+        "processing_errors": 0
+      }
+    },
+    "Notice Period To Terminate Renewal": {
+      "B0": {
+        "cases": 20,
+        "answerable": 5,
+        "unanswerable": 15,
+        "candidate_presence_accuracy": 0.8,
+        "candidate_precision": 0.5714285714285714,
+        "candidate_recall": 0.8,
+        "correct_no_candidate_rate": 0.8,
+        "normalized_gold_span_containment_at_5": 0.6,
+        "mean_best_span_token_f1_answerable": 0.5492268406866222,
+        "processing_errors": 0
+      },
+      "V1": {
+        "cases": 20,
+        "answerable": 5,
+        "unanswerable": 15,
+        "candidate_presence_accuracy": 0.9,
+        "candidate_precision": 0.8,
+        "candidate_recall": 0.8,
+        "correct_no_candidate_rate": 0.9333333333333333,
+        "normalized_gold_span_containment_at_5": 0.6,
+        "mean_best_span_token_f1_answerable": 0.39644078144078143,
+        "processing_errors": 0
+      }
+    }
+  },
+  "paired_changes": {
+    "improved": 7,
+    "regressed": 1,
+    "cases": [
+      {
+        "case_id": "0029a30d7dda:Renewal Term",
+        "b0_correct": false,
+        "v1_correct": true
+      },
+      {
+        "case_id": "003dad31b238:Notice Period To Terminate Renewal",
+        "b0_correct": false,
+        "v1_correct": true
+      },
+      {
+        "case_id": "04908d9cea57:Renewal Term",
+        "b0_correct": false,
+        "v1_correct": true
+      },
+      {
+        "case_id": "04908d9cea57:Notice Period To Terminate Renewal",
+        "b0_correct": false,
+        "v1_correct": true
+      },
+      {
+        "case_id": "0554c36e8592:Renewal Term",
+        "b0_correct": false,
+        "v1_correct": true
+      },
+      {
+        "case_id": "0554c36e8592:Notice Period To Terminate Renewal",
+        "b0_correct": true,
+        "v1_correct": false
+      },
+      {
+        "case_id": "08515c970cc7:Notice Period To Terminate Renewal",
+        "b0_correct": false,
+        "v1_correct": true
+      },
+      {
+        "case_id": "0a5565b6c074:Renewal Term",
+        "b0_correct": false,
+        "v1_correct": true
+      }
+    ]
+  },
+  "paired_bootstrap": {
+    "metric": "V1 minus B0 clause-presence agreement",
+    "resampling_unit": "contract",
+    "iterations": 10000,
+    "seed": 20261204,
+    "delta": 0.09999999999999999,
+    "percentile_95_interval": [
+      0.03333333333333333,
+      0.18333333333333332
+    ],
+    "note": "Development-set uncertainty only; not a generalization claim."
+  },
+  "calls": 60,
+  "repair_calls": 0,
+  "http_failures": 0,
+  "usage": {
+    "prompt_tokens": 112686,
+    "completion_tokens": 10767,
+    "total_tokens": 123453
+  },
+  "literal_citations_verified": 35,
+  "literal_citation_match_rate": 1.0,
+  "recommendations": {
+    "manual_review": 18,
+    "negotiate": 2
+  },
+  "v1_model_validation_latency_p50_s": 4.619999999999999,
+  "new_batch_wall_time_s": 95.604,
+  "new_model_calls_in_batch": 57,
+  "reused_pilot_contracts": 1,
+  "model_call_fee_usd": 0.0,
+  "limitations": [
+    "Development metrics only; not heldout performance.",
+    "Clause-presence agreement does not establish attribute, notice-relation, or policy correctness.",
+    "Literal citation matching does not establish semantic support.",
+    "V1 parsing/retrieval were precomputed; latency is not directly comparable with B0 end-to-end latency.",
+    "Complete within scope is a program status, not a correctness guarantee or contract approval.",
+    "Independent policy gold labels, LLM-judge calibration, V2, and security before/after evaluation remain outstanding."
+  ],
+  "semantic_review": {
+    "archive_sha256": "9cf0851c90ae557aef681741ded4f98b9f78c9c5b0e3e0b8adfa479385b0f689",
+    "origin": "assistant_development_error_analysis",
+    "independent_human_gold": false,
+    "reference_labels_changed": false,
+    "issues": [
+      {
+        "case_id": "003dad31b238:Notice Period To Terminate Renewal",
+        "type": "temporal_relation",
+        "finding": "The quote says within sixty days prior, but V1 returns exact and no_flag. Preserve the window and unresolved rule applicability."
+      },
+      {
+        "case_id": "05215f08be84:Notice Period To Terminate Renewal",
+        "type": "temporal_relation",
+        "finding": "No later than twelve months prior is labeled within. Preserve the deadline meaning and the notice event; keep calendar units."
+      },
+      {
+        "case_id": "0554c36e8592:Renewal Term",
+        "type": "renewal_type",
+        "finding": "A Contract Year definition is used to infer twelve-month renewal, but Article II provides indefinite continuation after the initial term."
+      },
+      {
+        "case_id": "0554c36e8592:Notice Period To Terminate Renewal",
+        "type": "retrieval_and_scope",
+        "finding": "The notice query misses the continuation-termination provision that the renewal query retrieves. The CUAD category includes this extension-related notice."
+      },
+      {
+        "case_id": "07dd2aef0b15:Renewal Term",
+        "type": "related_agreement_scope",
+        "finding": "The eighteen-month renewal refers to a separate master contract hire agreement mentioned in the target maintenance agreement, not the target agreement itself."
+      },
+      {
+        "case_id": "07dd2aef0b15:Notice Period To Terminate Renewal",
+        "type": "notice_event_scope",
+        "finding": "A general six-month termination clause is assigned to the renewal-notice category."
+      },
+      {
+        "case_id": "0a5565b6c074:Renewal Term",
+        "type": "schema_limitation",
+        "finding": "Up to three additional twelve-month periods are compressed into repeating because V1 has no finite-count field."
+      }
+    ]
+  }
+}

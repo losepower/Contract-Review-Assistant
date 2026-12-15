@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "0bec5c58e9e0",
+  "source_pdf": "0bec5c58e9e0.pdf",
+  "document_sha256": "21ea1dc2281ef02e36596c84b3b8bbc9a908a0d5b51a04ab9bad03bb3cf17f60",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "present",
+      "attributes": {
+        "jurisdiction": "Ontario"
+      },
+      "evidence": [
+        {
+          "chunk_id": "0bec5c58e9e0:p16:c30",
+          "page": 16,
+          "section": null,
+          "quote": "e) Governing Law and Jurisdiction: The laws of the province of Ontario, Canada, govern this AGREEMENT and, in respect of any dispute, which may arise hereunder; Agent consents to the jurisdiction of the federal and provincial courts of Ontario, Canada.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [
+        "GOV-01"
+      ],
+      "policy_status": "flagged",
+      "reason": "Outside the fictional company allowlist."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.9415091000118991,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

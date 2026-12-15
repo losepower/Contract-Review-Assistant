@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "0554c36e8592",
+  "source_pdf": "0554c36e8592.pdf",
+  "document_sha256": "9ae3b024ee3a9d07bdd4bfc07df6a0da1e2aeddf735dbf8a0251543268d4052c",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "0554c36e8592:p19:c52",
+          "page": 19,
+          "section": null,
+          "quote": "19.2 Governing Law.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "present",
+      "attributes": {
+        "duration_value": 12.0,
+        "duration_unit": "month"
+      },
+      "evidence": [
+        {
+          "chunk_id": "0554c36e8592:p12:c33",
+          "page": 12,
+          "section": null,
+          "quote": "rce Majeure, Carrier provides no Services to Shipper for a period of at least twelve (12) consecutive Months, either Party shall be entitled to terminate this Agreement by written notice to the other Party given at any time after the expiration of such twelve (12) Month period, but prior to the cessation of the applicable event of Carrier Force Majeure.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Calendar months/years are not approximated as a fixed number of days."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.2628015000082087,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

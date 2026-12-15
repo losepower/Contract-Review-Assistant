@@ -1,0 +1,72 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "003dad31b238",
+  "source_pdf": "003dad31b238.pdf",
+  "document_sha256": "675ed4dfbe020b185d8550fd48b653c3ff4067222d5d85fe1522d5928e7e9a5e",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "003dad31b238:p6:c35",
+          "page": 6,
+          "section": "4. Relationship",
+          "quote": "Relationship Nothing in this Agreement shall be construed so as to create a joint venture, partnership, employer/employee, franchisor/franchisee or principal/agent relationship between the Parties.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "present",
+      "attributes": {
+        "duration_value": 5.0,
+        "duration_unit": "year",
+        "automatic_renewal": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "003dad31b238:p1:c4",
+          "page": 1,
+          "section": "3. Term and Renewal",
+          "quote": "Term and Renewal The term of this Agreement shall begin on the Effective Date and continue in effect for a period of five (5) years (the “Initial Term”), unless sooner terminated in accordance with the provisions set out herein.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [
+        "RENEW-01"
+      ],
+      "policy_status": "flagged",
+      "reason": "Exceeds the fictional company threshold."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.43258330000389833,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

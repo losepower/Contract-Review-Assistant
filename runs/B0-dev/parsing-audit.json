@@ -1,0 +1,189 @@
+[
+  {
+    "contract_id": "0029a30d7dda",
+    "page_count": 34,
+    "empty_pages": [],
+    "characters": 97867,
+    "reference_spans": 1,
+    "reference_spans_found_in_pdf_text": 1,
+    "error": ""
+  },
+  {
+    "contract_id": "003dad31b238",
+    "page_count": 15,
+    "empty_pages": [],
+    "characters": 74426,
+    "reference_spans": 3,
+    "reference_spans_found_in_pdf_text": 3,
+    "error": ""
+  },
+  {
+    "contract_id": "02b6afb6c1ee",
+    "page_count": 11,
+    "empty_pages": [],
+    "characters": 37940,
+    "reference_spans": 1,
+    "reference_spans_found_in_pdf_text": 1,
+    "error": ""
+  },
+  {
+    "contract_id": "02c103718431",
+    "page_count": 6,
+    "empty_pages": [],
+    "characters": 14753,
+    "reference_spans": 1,
+    "reference_spans_found_in_pdf_text": 1,
+    "error": ""
+  },
+  {
+    "contract_id": "046d08e9d871",
+    "page_count": 20,
+    "empty_pages": [],
+    "characters": 47127,
+    "reference_spans": 2,
+    "reference_spans_found_in_pdf_text": 2,
+    "error": ""
+  },
+  {
+    "contract_id": "04908d9cea57",
+    "page_count": 25,
+    "empty_pages": [
+      25
+    ],
+    "characters": 55866,
+    "reference_spans": 1,
+    "reference_spans_found_in_pdf_text": 1,
+    "error": ""
+  },
+  {
+    "contract_id": "05215f08be84",
+    "page_count": 43,
+    "empty_pages": [],
+    "characters": 101470,
+    "reference_spans": 3,
+    "reference_spans_found_in_pdf_text": 3,
+    "error": ""
+  },
+  {
+    "contract_id": "0554c36e8592",
+    "page_count": 40,
+    "empty_pages": [],
+    "characters": 99323,
+    "reference_spans": 3,
+    "reference_spans_found_in_pdf_text": 3,
+    "error": ""
+  },
+  {
+    "contract_id": "062938077753",
+    "page_count": 8,
+    "empty_pages": [],
+    "characters": 14981,
+    "reference_spans": 2,
+    "reference_spans_found_in_pdf_text": 2,
+    "error": ""
+  },
+  {
+    "contract_id": "06e0914ded48",
+    "page_count": 16,
+    "empty_pages": [],
+    "characters": 23260,
+    "reference_spans": 1,
+    "reference_spans_found_in_pdf_text": 1,
+    "error": ""
+  },
+  {
+    "contract_id": "070cb091873f",
+    "page_count": 1,
+    "empty_pages": [],
+    "characters": 1862,
+    "reference_spans": 0,
+    "reference_spans_found_in_pdf_text": 0,
+    "error": ""
+  },
+  {
+    "contract_id": "07dd2aef0b15",
+    "page_count": 38,
+    "empty_pages": [],
+    "characters": 82028,
+    "reference_spans": 1,
+    "reference_spans_found_in_pdf_text": 1,
+    "error": ""
+  },
+  {
+    "contract_id": "08515c970cc7",
+    "page_count": 24,
+    "empty_pages": [],
+    "characters": 56480,
+    "reference_spans": 1,
+    "reference_spans_found_in_pdf_text": 1,
+    "error": ""
+  },
+  {
+    "contract_id": "085a3e496d4a",
+    "page_count": 8,
+    "empty_pages": [],
+    "characters": 19199,
+    "reference_spans": 1,
+    "reference_spans_found_in_pdf_text": 1,
+    "error": ""
+  },
+  {
+    "contract_id": "08ff77afee05",
+    "page_count": 6,
+    "empty_pages": [
+      6
+    ],
+    "characters": 8083,
+    "reference_spans": 3,
+    "reference_spans_found_in_pdf_text": 3,
+    "error": ""
+  },
+  {
+    "contract_id": "0a0011b2742c",
+    "page_count": 2,
+    "empty_pages": [],
+    "characters": 6293,
+    "reference_spans": 0,
+    "reference_spans_found_in_pdf_text": 0,
+    "error": ""
+  },
+  {
+    "contract_id": "0a5565b6c074",
+    "page_count": 82,
+    "empty_pages": [],
+    "characters": 224616,
+    "reference_spans": 4,
+    "reference_spans_found_in_pdf_text": 4,
+    "error": ""
+  },
+  {
+    "contract_id": "0b22a51c79e8",
+    "page_count": 5,
+    "empty_pages": [],
+    "characters": 14814,
+    "reference_spans": 1,
+    "reference_spans_found_in_pdf_text": 1,
+    "error": ""
+  },
+  {
+    "contract_id": "0bae3e623a69",
+    "page_count": 14,
+    "empty_pages": [],
+    "characters": 25899,
+    "reference_spans": 1,
+    "reference_spans_found_in_pdf_text": 1,
+    "error": ""
+  },
+  {
+    "contract_id": "0bec5c58e9e0",
+    "page_count": 46,
+    "empty_pages": [
+      33,
+      46
+    ],
+    "characters": 73397,
+    "reference_spans": 1,
+    "reference_spans_found_in_pdf_text": 1,
+    "error": ""
+  }
+]

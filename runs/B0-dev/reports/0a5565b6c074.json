@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "0a5565b6c074",
+  "source_pdf": "0a5565b6c074.pdf",
+  "document_sha256": "893909bf198d75e1b608756b10eea3b698b42cc0d5de30d984f0da48e797ecbb",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "0a5565b6c074:p76:c209",
+          "page": 76,
+          "section": "17.3 Governing Law and Venue.",
+          "quote": "17.3 Governing Law and Venue.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "present",
+      "attributes": {
+        "duration_value": 12.0,
+        "duration_unit": "month"
+      },
+      "evidence": [
+        {
+          "chunk_id": "0a5565b6c074:p54:c146",
+          "page": 54,
+          "section": "7.2 Term of Facility Addendum.",
+          "quote": "A Facility Addendum may be extended for up to three (3) additional periods of twelve (12) months (each, an “Extension Period”) by written notice given by Customer to Manufacturer not less than twelve (12) months prior to the expiration of the Initial Term or the applicable Extension Period, as the case may be.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Calendar months/years are not approximated as a fixed number of days."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.601879399997415,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

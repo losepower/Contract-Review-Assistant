@@ -1,0 +1,81 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "04908d9cea57",
+  "source_pdf": "04908d9cea57.pdf",
+  "document_sha256": "b6cb01ed3c9af37b744a949f5bb37970beb43b11611c87e24cb152769adeca4b",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "04908d9cea57:p16:c45",
+          "page": 16,
+          "section": null,
+          "quote": "The failure of either Party to terminate this Agreement by reason of the breach of any of its provisions by the other Party shall not be construed as a waiver of the rights or remedies available for any subsequent breach of the terms and provisions of this Agreement.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "ambiguous",
+      "attributes": {
+        "duration_value": null,
+        "duration_unit": null,
+        "automatic_renewal": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "04908d9cea57:p15:c41",
+          "page": 15,
+          "section": null,
+          "quote": "Section 10 Term and Termination 10.1 Term and Renewal.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "A single unambiguous duration was not extracted."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "ambiguous",
+      "attributes": {
+        "duration_value": null,
+        "duration_unit": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "04908d9cea57:p15:c41",
+          "page": 15,
+          "section": null,
+          "quote": "A material breach that is subject to cure that is not cured within [***] of written notice of breach shall be cause for termination, provided that if the breaching party is diligently pursuing in good faith the remedy of the breach at the expiration of such [***] cure period, then such [***] cure period shall be extended for a reasonable period to effect the cure.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "A single unambiguous duration was not extracted."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.1922906999971019,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

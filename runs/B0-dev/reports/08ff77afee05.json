@@ -1,0 +1,85 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "08ff77afee05",
+  "source_pdf": "08ff77afee05.pdf",
+  "document_sha256": "f9a387ed7292227f0f8f6aaffc102831089c8d8a2b0a900d33b4b3c4a04ec70e",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "present",
+      "attributes": {
+        "jurisdiction": "Texas"
+      },
+      "evidence": [
+        {
+          "chunk_id": "08ff77afee05:p4:c6",
+          "page": 4,
+          "section": "2376 Gold River dr.",
+          "quote": "Ranch Cordova, CA 95670 9) Governing Law This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [
+        "GOV-01"
+      ],
+      "policy_status": "flagged",
+      "reason": "Outside the fictional company allowlist."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "present",
+      "attributes": {
+        "duration_value": 12.0,
+        "duration_unit": "month",
+        "automatic_renewal": true
+      },
+      "evidence": [
+        {
+          "chunk_id": "08ff77afee05:p3:c5",
+          "page": 3,
+          "section": null,
+          "quote": "7) Term The term of this Agreement is twelve (12) months from the date hereof, and will be automatically renewed for one (1) additional twelve month period unless either party shall notify the other in writing of its intention not to renew.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "no_flag",
+      "reason": "Within the fictional company threshold."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "present",
+      "attributes": {
+        "duration_value": 90.0,
+        "duration_unit": "day"
+      },
+      "evidence": [
+        {
+          "chunk_id": "08ff77afee05:p3:c5",
+          "page": 3,
+          "section": null,
+          "quote": "Such notice must be given ninety (90) days prior to expiration of the original term.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [
+        "NOTICE-01"
+      ],
+      "policy_status": "flagged",
+      "reason": "Exceeds the fictional company threshold."
+    }
+  ],
+  "review_status": "complete_within_scope",
+  "recommendation": "negotiate",
+  "latency_s": 0.02808309999818448,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

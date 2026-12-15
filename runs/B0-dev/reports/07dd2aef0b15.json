@@ -1,0 +1,83 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "07dd2aef0b15",
+  "source_pdf": "07dd2aef0b15.pdf",
+  "document_sha256": "fd396412a17e0a324a933a0c2fd799828943809cd429e941eb28226f0bfe1fe2",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "present",
+      "attributes": {
+        "jurisdiction": "England"
+      },
+      "evidence": [
+        {
+          "chunk_id": "07dd2aef0b15:p26:c71",
+          "page": 26,
+          "section": null,
+          "quote": "Law and jurisdiction This Agreement shall be governed by and construed in all respects in accordance with the law of England and Wales and both parties submit to the exclusive jurisdiction of the English Courts.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [
+        "GOV-01"
+      ],
+      "policy_status": "flagged",
+      "reason": "Outside the fictional company allowlist."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "ambiguous",
+      "attributes": {
+        "duration_value": null,
+        "duration_unit": null,
+        "automatic_renewal": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "07dd2aef0b15:p6:c13",
+          "page": 6,
+          "section": null,
+          "quote": "the same competitive framework as the original agreement, DCL will renew the master contract hire agreement for a further 18 (eighteen) months.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "A single unambiguous duration was not extracted."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "present",
+      "attributes": {
+        "duration_value": 6.0,
+        "duration_unit": "month"
+      },
+      "evidence": [
+        {
+          "chunk_id": "07dd2aef0b15:p19:c50",
+          "page": 19,
+          "section": null,
+          "quote": "Termination 16.1 Following expiry of the initial period described in Clause 15 above, DCL or SEV giving not less than six months notice in writing may terminate this Agreement.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Calendar months/years are not approximated as a fixed number of days."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.38562599998840597,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}
