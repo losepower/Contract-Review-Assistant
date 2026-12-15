@@ -1,0 +1,161 @@
+{
+  "version": "V2",
+  "prompt_version": "v2.0",
+  "model": "qwen3.8-27b",
+  "contract_count": 20,
+  "case_count": 60,
+  "categories": [
+    "Governing Law",
+    "Renewal Term",
+    "Notice Period To Terminate Renewal"
+  ],
+  "contracts": [
+    {
+      "contract_id": "0029a30d7dda",
+      "title": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT1",
+      "document_sha256": "70d4ce0ed47fa5ac36934dccda08550963b76354fe5c4cfb2388332d4a44bf5f",
+      "input_file": "inputs/0029a30d7dda.json",
+      "input_sha256": "24aef2169afd05f81e992b172d32d28ce594cd713b56bdac6ad0b9545b1d2fdc"
+    },
+    {
+      "contract_id": "003dad31b238",
+      "title": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+      "document_sha256": "675ed4dfbe020b185d8550fd48b653c3ff4067222d5d85fe1522d5928e7e9a5e",
+      "input_file": "inputs/003dad31b238.json",
+      "input_sha256": "f94e4b7d626ac72b9e0d41a744658e01fb80d2137727acfc304b0346bb537a14"
+    },
+    {
+      "contract_id": "02b6afb6c1ee",
+      "title": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+      "document_sha256": "b69198b1a68092ce20b6b1aa48d80f34c99caecafdd00fa121610dcae55e7f6d",
+      "input_file": "inputs/02b6afb6c1ee.json",
+      "input_sha256": "2a6bf59e12fffac1d7b624d54904bc38f0acc8aca08b133048f0a11cf5c2e866"
+    },
+    {
+      "contract_id": "02c103718431",
+      "title": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement",
+      "document_sha256": "d6aba43776b90b56b87ac7b2f5f30a943263688e282d3848f1463681b6d97240",
+      "input_file": "inputs/02c103718431.json",
+      "input_sha256": "9cde63ef30fded35e1937317226a1618e1dad9f5ce3d6c7f9aced00e8792c3aa"
+    },
+    {
+      "contract_id": "046d08e9d871",
+      "title": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement",
+      "document_sha256": "c2170f45b67f338eabfac2818fc49c4d5118795ee08aa109a13a55b1ff2d9dfa",
+      "input_file": "inputs/046d08e9d871.json",
+      "input_sha256": "fde7f02bf612c3773ab32f6f95b480d0f48cada25c9560a34abe069875430b05"
+    },
+    {
+      "contract_id": "04908d9cea57",
+      "title": "CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT",
+      "document_sha256": "b6cb01ed3c9af37b744a949f5bb37970beb43b11611c87e24cb152769adeca4b",
+      "input_file": "inputs/04908d9cea57.json",
+      "input_sha256": "c3c97fe406f0eba524e0bb5e131c32824c35702b78264352c94b4bd85c801af8"
+    },
+    {
+      "contract_id": "05215f08be84",
+      "title": "VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT",
+      "document_sha256": "020d229861103c9005f5d42d6fe452cfea26b19f09767411769acde1703167df",
+      "input_file": "inputs/05215f08be84.json",
+      "input_sha256": "d2da6b133573a3a52d009126e0e58af7fb66616e0ce58c85770932d2f715f0a1"
+    },
+    {
+      "contract_id": "0554c36e8592",
+      "title": "RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement",
+      "document_sha256": "9ae3b024ee3a9d07bdd4bfc07df6a0da1e2aeddf735dbf8a0251543268d4052c",
+      "input_file": "inputs/0554c36e8592.json",
+      "input_sha256": "cf72a9ec8ecfd9b3c13077ff7690fe66c8b1c1e97459693918aa99bccbf4f4a1"
+    },
+    {
+      "contract_id": "062938077753",
+      "title": "LUCIDINC_04_15_2011-EX-10.9-DISTRIBUTOR AGREEMENT",
+      "document_sha256": "810079a0c81dd298527b7cce01325e460f867d7a7684e2b14c54aafba340c847",
+      "input_file": "inputs/062938077753.json",
+      "input_sha256": "1467cbe834337184b3b7fb07d296ea40140b6b9d6b1b406e0c3864136f63be79"
+    },
+    {
+      "contract_id": "06e0914ded48",
+      "title": "MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT",
+      "document_sha256": "7c090cd300ccc9fb2435f85e1fae225460d5025573a096ef9e82e8c95eeb870b",
+      "input_file": "inputs/06e0914ded48.json",
+      "input_sha256": "26779e4eb2cf1f5457270ee0a78887bc8f7a5570cbc592eec42800efffface6d"
+    },
+    {
+      "contract_id": "070cb091873f",
+      "title": "UNITEDNATIONALBANCORP_03_03_1999-EX-99-Outsourcing Agreement with the BISYS Group, Inc.",
+      "document_sha256": "d8e3d41a15fd57def18eacbcfd6ac9a234a9da94e8e19bc631580a57790929c2",
+      "input_file": "inputs/070cb091873f.json",
+      "input_sha256": "d81dab694b31daddf1202fb0b839f348d84607c48e86f4c11416e49a9b8a4382"
+    },
+    {
+      "contract_id": "07dd2aef0b15",
+      "title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT",
+      "document_sha256": "fd396412a17e0a324a933a0c2fd799828943809cd429e941eb28226f0bfe1fe2",
+      "input_file": "inputs/07dd2aef0b15.json",
+      "input_sha256": "1a21fdc47a039233e0685839cb3deae6b17fbabe1c680e11a26c43e47c97247c"
+    },
+    {
+      "contract_id": "08515c970cc7",
+      "title": "VERTEXENERGYINC_08_14_2014-EX-10.24-OPERATION AND MAINTENANCE AGREEMENT",
+      "document_sha256": "3236d0b861fb5deff80982858b667b4b556077f4f913f097cfe3f62a3c875671",
+      "input_file": "inputs/08515c970cc7.json",
+      "input_sha256": "91a8fdb7c295358b444039d5bddb82fcbe4ba5c8d78c745b855cf9ae9056cbbc"
+    },
+    {
+      "contract_id": "085a3e496d4a",
+      "title": "LIGHTBRIDGECORP_11_23_2015-EX-10.26-STRATEGIC ALLIANCE AGREEMENT",
+      "document_sha256": "5f2e883c0b2ae1134a0623eb001ae6ee00197709c61bd735fbcccd291e6fff69",
+      "input_file": "inputs/085a3e496d4a.json",
+      "input_sha256": "3e4dddbae16e8a86ab18e86721c1bb6f8f78dea6e2355eb3b01a23410764093b"
+    },
+    {
+      "contract_id": "08ff77afee05",
+      "title": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+      "document_sha256": "f9a387ed7292227f0f8f6aaffc102831089c8d8a2b0a900d33b4b3c4a04ec70e",
+      "input_file": "inputs/08ff77afee05.json",
+      "input_sha256": "89435f8cec15a03f358370fb23a4565e0e0f4493bacf9635d749c1d3bdee81d5"
+    },
+    {
+      "contract_id": "0a0011b2742c",
+      "title": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement",
+      "document_sha256": "ba24e5fa635df31e12f60398486926bcf688ce3113b9251990f6829da4585770",
+      "input_file": "inputs/0a0011b2742c.json",
+      "input_sha256": "cec9aeac3f979fef043c1cc1819d3eeedbdfa99f12b4e40aa678d22b0131ccb8"
+    },
+    {
+      "contract_id": "0a5565b6c074",
+      "title": "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement",
+      "document_sha256": "893909bf198d75e1b608756b10eea3b698b42cc0d5de30d984f0da48e797ecbb",
+      "input_file": "inputs/0a5565b6c074.json",
+      "input_sha256": "ee59a5bdcd89de644e15933149b7ce9fd271134cdfb5ef542fc19f079bd7fae6"
+    },
+    {
+      "contract_id": "0b22a51c79e8",
+      "title": "ON4COMMUNICATIONSINC_07_02_2009-EX-10.1-PROMOTION AGREEMENT",
+      "document_sha256": "a9b066d1f29d100987170a1249f4067126b8f3cffd016438e64007f63ae6fb65",
+      "input_file": "inputs/0b22a51c79e8.json",
+      "input_sha256": "e3019300405bf47965903d82a0485bec3018521537b580df0e5499d635307713"
+    },
+    {
+      "contract_id": "0bae3e623a69",
+      "title": "QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT",
+      "document_sha256": "bc82fdfd0fc07084bcc3e82346e983378dbb62d17b9652ba66a845bc94852e59",
+      "input_file": "inputs/0bae3e623a69.json",
+      "input_sha256": "c60b89d4b7e2824e877fd9cee086fa7f696527a2cd5fe93905480454baee4677"
+    },
+    {
+      "contract_id": "0bec5c58e9e0",
+      "title": "KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+      "document_sha256": "21ea1dc2281ef02e36596c84b3b8bbc9a908a0d5b51a04ab9bad03bb3cf17f60",
+      "input_file": "inputs/0bec5c58e9e0.json",
+      "input_sha256": "b2cbf55005e93bb81287de9342a4f0db8b600dd2f88df164b5dfb4b26fea48d7"
+    }
+  ],
+  "scope": "Same twenty development contracts as B0/V1. No reference labels in requests. Reserved tests untouched.",
+  "code_sha256": {
+    "Run-V2.ps1": "b4328539acb1a2a179095971af7c21bf4be0218d126e36a313f32123f0ab401c",
+    "V2-Core.ps1": "7bce9643e4cd72c59b5a3a40f9bc43284e762da7e6759f1bc6671dcd65516086",
+    "Test-V2.ps1": "a303192176e2ac695b05fe2fedaca81a33f8fb09e95f6d80c0829f3303d0936e",
+    "company-rules.json": "4edb4302e180aa43cd3631b8d30f9ad87e08e22917146b6766729095ad346585"
+  }
+}
