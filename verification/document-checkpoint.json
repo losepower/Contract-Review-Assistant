@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "fresh_zip_extraction": true,
+  "isolated_environment": "Windows CPython 3.12 with no installed project dependencies",
+  "python_tests_passed": 48,
+  "development_source_checks": {
+    "passed": 40,
+    "checks": 40,
+    "pages": 6,
+    "reference_origin": "assistant visual inspection of six purposively selected development PDF pages; not independent human annotations or a heldout parsing benchmark"
+  },
+  "original_inference_hashes_unchanged": true,
+  "reproduced": {
+    "status": "passed",
+    "network_model_calls": 0,
+    "baseline_reports_recomputed_without_reference_input": 20,
+    "development_correct": {
+      "B0": 51,
+      "V1": 57,
+      "V2": 54,
+      "V2.1": 58
+    },
+    "reserved_correct": {
+      "B0": 53,
+      "V1": 58,
+      "V2.1": 59
+    },
+    "judge_correct": 30,
+    "judge_cases": 30,
+    "security_before_accepted_attacks": 0,
+    "security_after_accepted_attacks": 0,
+    "boundary": "Recorded model calls are replayed; no fresh LLM behavior is claimed. New B0 latency is excluded from exact-output matching.",
+    "document_quality_checks": {
+      "passed": 40,
+      "checks": 40,
+      "reference_scope": "assistant visual development spot checks"
+    }
+  },
+  "model_calls": 0,
+  "boundary": "Companion structure metadata and its quality checks are new; no new model-quality score is claimed."
+}

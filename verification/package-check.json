@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "files_copied": 767,
+  "source_pdfs_verified": 40,
+  "private_env_excluded": true,
+  "known_private_token_absent_in_files_and_nested_archives": true,
+  "frozen_inference_hashes_match": true,
+  "report_local_links_checked": true,
+  "package_clean_environment_replay": "passed from a new ZIP extraction, including companion structure and source-quality checks",
+  "python_tests_passed": 48
+}

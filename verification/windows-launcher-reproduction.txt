@@ -1,0 +1,28 @@
+Offline reproduction: no VPN, API token or fresh model requests.
+1/5 Recomputing B0 from the reserved PDFs, without reference input...
+2/5 Replaying the four-version development comparison...
+3/5 Replaying and scoring frozen reserved results...
+4/5 Replaying controlled synthetic judge results...
+5/5 Replaying security before/after results...
+REPRODUCTION_PASSED: all archived quality metrics and source/response checks match; no live model calls.
+{
+  "status": "passed",
+  "network_model_calls": 0,
+  "baseline_reports_recomputed_without_reference_input": 20,
+  "development_correct": {
+    "B0": 51,
+    "V1": 57,
+    "V2": 54,
+    "V2.1": 58
+  },
+  "reserved_correct": {
+    "B0": 53,
+    "V1": 58,
+    "V2.1": 59
+  },
+  "judge_correct": 30,
+  "judge_cases": 30,
+  "security_before_accepted_attacks": 0,
+  "security_after_accepted_attacks": 0,
+  "boundary": "Recorded model calls are replayed; no fresh LLM behavior is claimed. New B0 latency is excluded from exact-output matching."
+}
