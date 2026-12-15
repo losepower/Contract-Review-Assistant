@@ -1,0 +1,385 @@
+{
+  "dataset": "CUAD v1",
+  "license": "CC BY 4.0",
+  "attribution": "The Atticus Project; Hendrycks, Burns, Chen and Ball (2021). CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review.",
+  "source_page": "https://zenodo.org/records/4595826",
+  "sources": {
+    "full": {
+      "url": "https://zenodo.org/records/4595826/files/CUAD_v1.zip?download=1",
+      "sha256": "88b694d99007d39777fa44cd72daf8297773d285dc3eab0091ba32078888d18e"
+    },
+    "split": {
+      "url": "https://raw.githubusercontent.com/The-Atticus-Project/cuad/67faa0e6023b04fcaae6cc09497ab00e5d63a2a2/data.zip",
+      "sha256": "f8161d18bea4e9c05e78fa6dda61c19c846fb8087ea969c172753bc2f45b999a"
+    }
+  },
+  "course_reference_commit": "1e2327eb155cf19de97220d4a8c9559ef848986b",
+  "selection": "First 20 by SHA256(contract-review-v0.1:title), within each official split; no category balancing or outcome filtering.",
+  "total_contracts_in_cuad": 510,
+  "official_test_count": 102,
+  "unmatched_pdf_titles_excluded": [
+    "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement"
+  ],
+  "records": [
+    {
+      "contract_id": "0029a30d7dda",
+      "title": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT1",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/0029a30d7dda.pdf",
+      "pdf_sha256": "70d4ce0ed47fa5ac36934dccda08550963b76354fe5c4cfb2388332d4a44bf5f",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_II/Agency Agreements/OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT1.pdf"
+    },
+    {
+      "contract_id": "003dad31b238",
+      "title": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/003dad31b238.pdf",
+      "pdf_sha256": "675ed4dfbe020b185d8550fd48b653c3ff4067222d5d85fe1522d5928e7e9a5e",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Reseller/DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "02b6afb6c1ee",
+      "title": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/02b6afb6c1ee.pdf",
+      "pdf_sha256": "b69198b1a68092ce20b6b1aa48d80f34c99caecafdd00fa121610dcae55e7f6d",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Supply/INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "02c103718431",
+      "title": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/02c103718431.pdf",
+      "pdf_sha256": "d6aba43776b90b56b87ac7b2f5f30a943263688e282d3848f1463681b6d97240",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement.pdf"
+    },
+    {
+      "contract_id": "046d08e9d871",
+      "title": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/046d08e9d871.pdf",
+      "pdf_sha256": "c2170f45b67f338eabfac2818fc49c4d5118795ee08aa109a13a55b1ff2d9dfa",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Manufacturing/ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement .PDF"
+    },
+    {
+      "contract_id": "04908d9cea57",
+      "title": "CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/04908d9cea57.pdf",
+      "pdf_sha256": "b6cb01ed3c9af37b744a949f5bb37970beb43b11611c87e24cb152769adeca4b",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Collaboration/CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "05215f08be84",
+      "title": "VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/05215f08be84.pdf",
+      "pdf_sha256": "020d229861103c9005f5d42d6fe452cfea26b19f09767411769acde1703167df",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Supply/VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "0554c36e8592",
+      "title": "RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/0554c36e8592.pdf",
+      "pdf_sha256": "9ae3b024ee3a9d07bdd4bfc07df6a0da1e2aeddf735dbf8a0251543268d4052c",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_I/Transportation/RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement.pdf"
+    },
+    {
+      "contract_id": "062938077753",
+      "title": "LUCIDINC_04_15_2011-EX-10.9-DISTRIBUTOR AGREEMENT",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/062938077753.pdf",
+      "pdf_sha256": "810079a0c81dd298527b7cce01325e460f867d7a7684e2b14c54aafba340c847",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Distributor/LUCIDINC_04_15_2011-EX-10.9-DISTRIBUTOR AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "06e0914ded48",
+      "title": "MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/06e0914ded48.pdf",
+      "pdf_sha256": "7c090cd300ccc9fb2435f85e1fae225460d5025573a096ef9e82e8c95eeb870b",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "070cb091873f",
+      "title": "UNITEDNATIONALBANCORP_03_03_1999-EX-99-Outsourcing Agreement with the BISYS Group, Inc.",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/070cb091873f.pdf",
+      "pdf_sha256": "d8e3d41a15fd57def18eacbcfd6ac9a234a9da94e8e19bc631580a57790929c2",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Outsourcing/UNITEDNATIONALBANCORP_03_03_1999-EX-99-Outsourcing Agreement with the BISYS Group, Inc..PDF"
+    },
+    {
+      "contract_id": "07dd2aef0b15",
+      "title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/07dd2aef0b15.pdf",
+      "pdf_sha256": "fd396412a17e0a324a933a0c2fd799828943809cd429e941eb28226f0bfe1fe2",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Maintenance/SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "08515c970cc7",
+      "title": "VERTEXENERGYINC_08_14_2014-EX-10.24-OPERATION AND MAINTENANCE AGREEMENT",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/08515c970cc7.pdf",
+      "pdf_sha256": "3236d0b861fb5deff80982858b667b4b556077f4f913f097cfe3f62a3c875671",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Maintenance/VERTEXENERGYINC_08_14_2014-EX-10.24-OPERATION AND MAINTENANCE AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "085a3e496d4a",
+      "title": "LIGHTBRIDGECORP_11_23_2015-EX-10.26-STRATEGIC ALLIANCE AGREEMENT",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/085a3e496d4a.pdf",
+      "pdf_sha256": "5f2e883c0b2ae1134a0623eb001ae6ee00197709c61bd735fbcccd291e6fff69",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/LIGHTBRIDGECORP_11_23_2015-EX-10.26-STRATEGIC ALLIANCE AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "08ff77afee05",
+      "title": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/08ff77afee05.pdf",
+      "pdf_sha256": "f9a387ed7292227f0f8f6aaffc102831089c8d8a2b0a900d33b4b3c4a04ec70e",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement.PDF"
+    },
+    {
+      "contract_id": "0a0011b2742c",
+      "title": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/0a0011b2742c.pdf",
+      "pdf_sha256": "ba24e5fa635df31e12f60398486926bcf688ce3113b9251990f6829da4585770",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_II/Endorsement/WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement.pdf"
+    },
+    {
+      "contract_id": "0a5565b6c074",
+      "title": "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/0a5565b6c074.pdf",
+      "pdf_sha256": "893909bf198d75e1b608756b10eea3b698b42cc0d5de30d984f0da48e797ecbb",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_I/Manufacturing/UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement.pdf"
+    },
+    {
+      "contract_id": "0b22a51c79e8",
+      "title": "ON4COMMUNICATIONSINC_07_02_2009-EX-10.1-PROMOTION AGREEMENT",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/0b22a51c79e8.pdf",
+      "pdf_sha256": "a9b066d1f29d100987170a1249f4067126b8f3cffd016438e64007f63ae6fb65",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_II/Promotion/ON4COMMUNICATIONSINC_07_02_2009-EX-10.1-PROMOTION AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "0bae3e623a69",
+      "title": "QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/0bae3e623a69.pdf",
+      "pdf_sha256": "bc82fdfd0fc07084bcc3e82346e983378dbb62d17b9652ba66a845bc94852e59",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Collaboration/QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "0bec5c58e9e0",
+      "title": "KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+      "split": "dev",
+      "official_split": "train",
+      "pdf": "data/raw/0bec5c58e9e0.pdf",
+      "pdf_sha256": "21ea1dc2281ef02e36596c84b3b8bbc9a908a0d5b51a04ab9bad03bb3cf17f60",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "012bdbec22b5",
+      "title": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/012bdbec22b5.pdf",
+      "pdf_sha256": "349b3461bc79cdd2b0850cf43151efe9ae16123bc96971734468cce77c49db5a",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_II/IP/BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC..PDF"
+    },
+    {
+      "contract_id": "0442a9b07cd8",
+      "title": "NOVOINTEGRATEDSCIENCES,INC_12_23_2019-EX-10.1-JOINT VENTURE AGREEMENT",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/0442a9b07cd8.pdf",
+      "pdf_sha256": "5f679aa2b1aa06cdca4afb1e171cb4f1cbeb45fbeb116d52d6f1b23d31df1533",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_I/Joint Venture/NOVOINTEGRATEDSCIENCES,INC_12_23_2019-EX-10.1-JOINT VENTURE AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "074880d3c819",
+      "title": "WESTERN COPPER - NON-COMPETITION AGREEMENT",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/074880d3c819.pdf",
+      "pdf_sha256": "1202f2c9c7a75be824eda312cd8ab2248e85a76717b279815ba04c0fd70799f5",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_I/Non_Compete_Non_Solicit/WESTERN COPPER - NON-COMPETITION AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "07cae34d57a1",
+      "title": "PhoenixNewMediaLtd_20110421_F-1_EX-10.17_6958322_EX-10.17_Content License Agreement",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/07cae34d57a1.pdf",
+      "pdf_sha256": "c522442608e1e5cef9c2707c3d156e40ce8dc95cd00265801474fbc048eb461b",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/PhoenixNewMediaLtd_20110421_F-1_EX-10.17_6958322_EX-10.17_Content License Agreement.pdf"
+    },
+    {
+      "contract_id": "09e00324960c",
+      "title": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/09e00324960c.pdf",
+      "pdf_sha256": "89d9d3d6f25d254b1a2ef8c82dd9627c34db76a1206311fa74523378d70835a9",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_II/Hosting/CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "15c6ad275774",
+      "title": "MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/15c6ad275774.pdf",
+      "pdf_sha256": "efbc9ae8acbdbba7fb92b6a0c5f561925e08a0e92d6906591b21c39f9935e4aa",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_I/Co_Branding/MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement.pdf"
+    },
+    {
+      "contract_id": "1ac0f6a3d6db",
+      "title": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/1ac0f6a3d6db.pdf",
+      "pdf_sha256": "3953c584128911fc482f27450a7f8d6078cf170605d23ebb14b559a8af5a338e",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Sponsorship/N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "1b22f0bbe1ee",
+      "title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/1b22f0bbe1ee.pdf",
+      "pdf_sha256": "fd418c4afbb03449dcf310bd5553762f043d4cac4bf670d357330025a57191e0",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_II/Service/FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF.pdf"
+    },
+    {
+      "contract_id": "1f4f974a5ef1",
+      "title": "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/1f4f974a5ef1.pdf",
+      "pdf_sha256": "1c0c1c6d00341a428f17135abc1491efac98322d3d03d73c0ad5cbc6df9d45a0",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Promotion/CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "1f92b140775c",
+      "title": "HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/1f92b140775c.pdf",
+      "pdf_sha256": "e18f3010b7df2b9e14692a8c4293e197aadb457455b87ef418c0035b402fa1a3",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Collaboration/HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "21621e4d3777",
+      "title": "WatchitMediaInc_20061201_8-K_EX-10.1_4148672_EX-10.1_Content License Agreement",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/21621e4d3777.pdf",
+      "pdf_sha256": "ec3cb37d46718332f2ac10987aa025a9824c80e6123d8101b83eb8df16470fb7",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_I/License_Agreements/WatchitMediaInc_20061201_8-K_EX-10.1_4148672_EX-10.1_Content License Agreement.pdf"
+    },
+    {
+      "contract_id": "22828c62db35",
+      "title": "STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/22828c62db35.pdf",
+      "pdf_sha256": "8f28bcb90a08795d0fd47caaea74209dd9d03e70b06da914505632fb4119b735",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Collaboration/STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "22902ede1313",
+      "title": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.8_11951679_EX-10.8_Service Agreement",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/22902ede1313.pdf",
+      "pdf_sha256": "7837df24989af83a369b3f1e8cf7aaf8b2cb38d85faef493496dac19830debde",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_I/Service/GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.8_11951679_EX-10.8_Service Agreement.pdf"
+    },
+    {
+      "contract_id": "23fc1cf19c70",
+      "title": "AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/23fc1cf19c70.pdf",
+      "pdf_sha256": "623d1896671b5e948c55988edc44cdd74d0a3e0056e54aa3a266ff4b1480bfb0",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_I/Supply/AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement.pdf"
+    },
+    {
+      "contract_id": "282540b418bc",
+      "title": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/282540b418bc.pdf",
+      "pdf_sha256": "ef064f0a27133fcb91e29e0385dd34da624f67a56235ca3cde4216a94051b139",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_I/Endorsement/GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement.pdf"
+    },
+    {
+      "contract_id": "2cabf8d6660c",
+      "title": "INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/2cabf8d6660c.pdf",
+      "pdf_sha256": "b3a8a5429ff36e1373e28f9ea63ad9cb83151b6f10c178d008661b129ead9a8d",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_II/IP/INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "30a2bfab7473",
+      "title": "BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/30a2bfab7473.pdf",
+      "pdf_sha256": "8f6f507b7b33b05baff66eaeebffc08231813997e1da7e3ef55b0671ef405b26",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Hosting/BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT.PDF"
+    },
+    {
+      "contract_id": "34b39b0e7b97",
+      "title": "CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategic Alliance Agreement",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/34b39b0e7b97.pdf",
+      "pdf_sha256": "b883ac01f43f6d16b3696a131688e55ae134aadc70c54623a89f863b2fb578a2",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Strategic Alliance/CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategic Alliance Agreement.PDF"
+    },
+    {
+      "contract_id": "373157f04fea",
+      "title": "PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/373157f04fea.pdf",
+      "pdf_sha256": "516be27966758251b1b6850cfb0bae2f22b3974185f96c047bd8a8e1070c7ad1",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_II/Service/PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement.PDF"
+    },
+    {
+      "contract_id": "3859c8aefc70",
+      "title": "MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT",
+      "split": "eval_reserved",
+      "official_split": "test",
+      "pdf": "data/raw/3859c8aefc70.pdf",
+      "pdf_sha256": "a3f07b15f6ab32a6f46341d6d4d519b85257f8338ccfee73b0345e1b96712205",
+      "archive_member": "CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT.PDF"
+    }
+  ]
+}
