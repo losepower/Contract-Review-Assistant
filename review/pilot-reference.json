@@ -1,0 +1,451 @@
+{
+  "pilot_version": "0.1",
+  "policy_version": "synthetic-company-v0.1",
+  "provenance": "Development pilot. CUAD expert references and B0 predictions are supplied as aids. Human annotations start blank.",
+  "contracts": [
+    {
+      "contract_id": "08ff77afee05",
+      "title": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement",
+      "pdf_sha256": "f9a387ed7292227f0f8f6aaffc102831089c8d8a2b0a900d33b4b3c4a04ec70e",
+      "pdf_url": "../data/raw/08ff77afee05.pdf",
+      "page_count": 6,
+      "purpose": "Clear renewal and nonrenewal notice; jurisdiction outside the allowlist.",
+      "cases": [
+        {
+          "case_id": "08ff77afee05:Governing Law",
+          "category": "Governing Law",
+          "reference_spans": [
+            "This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas."
+          ],
+          "reference_value": "Texas",
+          "reference_page_matches": [
+            4
+          ],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Governing Law",
+            "status": "present",
+            "attributes": {
+              "jurisdiction": "Texas"
+            },
+            "evidence": [
+              {
+                "chunk_id": "08ff77afee05:p4:c6",
+                "page": 4,
+                "section": "2376 Gold River dr.",
+                "quote": "Ranch Cordova, CA 95670 9) Governing Law This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas.",
+                "citation_verified": true
+              }
+            ],
+            "triggered_rules": [
+              "GOV-01"
+            ],
+            "policy_status": "flagged",
+            "reason": "Outside the fictional company allowlist."
+          }
+        },
+        {
+          "case_id": "08ff77afee05:Renewal Term",
+          "category": "Renewal Term",
+          "reference_spans": [
+            "The term of this Agreement is twelve (12) months from the date hereof, and will be automatically renewed for one (1) additional twelve month period unless either party shall notify the other in writing of its intention not to renew."
+          ],
+          "reference_value": "1 year",
+          "reference_page_matches": [
+            3
+          ],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Renewal Term",
+            "status": "present",
+            "attributes": {
+              "duration_value": 12.0,
+              "duration_unit": "month",
+              "automatic_renewal": true
+            },
+            "evidence": [
+              {
+                "chunk_id": "08ff77afee05:p3:c5",
+                "page": 3,
+                "section": null,
+                "quote": "7) Term The term of this Agreement is twelve (12) months from the date hereof, and will be automatically renewed for one (1) additional twelve month period unless either party shall notify the other in writing of its intention not to renew.",
+                "citation_verified": true
+              }
+            ],
+            "triggered_rules": [],
+            "policy_status": "no_flag",
+            "reason": "Within the fictional company threshold."
+          }
+        },
+        {
+          "case_id": "08ff77afee05:Notice Period To Terminate Renewal",
+          "category": "Notice Period To Terminate Renewal",
+          "reference_spans": [
+            "The term of this Agreement is twelve (12) months from the date hereof, and will be automatically renewed for one (1) additional twelve month period unless either party shall notify the other in writing of its intention not to renew. Such notice must be given ninety (90) days prior to expiration of the original term."
+          ],
+          "reference_value": "90 days",
+          "reference_page_matches": [
+            3
+          ],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Notice Period To Terminate Renewal",
+            "status": "present",
+            "attributes": {
+              "duration_value": 90.0,
+              "duration_unit": "day"
+            },
+            "evidence": [
+              {
+                "chunk_id": "08ff77afee05:p3:c5",
+                "page": 3,
+                "section": null,
+                "quote": "Such notice must be given ninety (90) days prior to expiration of the original term.",
+                "citation_verified": true
+              }
+            ],
+            "triggered_rules": [
+              "NOTICE-01"
+            ],
+            "policy_status": "flagged",
+            "reason": "Exceeds the fictional company threshold."
+          }
+        }
+      ]
+    },
+    {
+      "contract_id": "003dad31b238",
+      "title": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+      "pdf_sha256": "675ed4dfbe020b185d8550fd48b653c3ff4067222d5d85fe1522d5928e7e9a5e",
+      "pdf_url": "../data/raw/003dad31b238.pdf",
+      "page_count": 15,
+      "purpose": "B0 selects a wrong duration; distinguish the initial term, renewal length, and a notice window.",
+      "cases": [
+        {
+          "case_id": "003dad31b238:Governing Law",
+          "category": "Governing Law",
+          "reference_spans": [
+            "This Agreement shall be governed by the laws of the province of Ontario, Canada, without regard to its conflict of laws principles."
+          ],
+          "reference_value": "Ontario, Canada",
+          "reference_page_matches": [
+            6
+          ],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Governing Law",
+            "status": "ambiguous",
+            "attributes": {
+              "jurisdiction": null
+            },
+            "evidence": [
+              {
+                "chunk_id": "003dad31b238:p6:c35",
+                "page": 6,
+                "section": "4. Relationship",
+                "quote": "Relationship Nothing in this Agreement shall be construed so as to create a joint venture, partnership, employer/employee, franchisor/franchisee or principal/agent relationship between the Parties.",
+                "citation_verified": true
+              }
+            ],
+            "triggered_rules": [],
+            "policy_status": "unknown",
+            "reason": "Jurisdiction could not be extracted unambiguously."
+          }
+        },
+        {
+          "case_id": "003dad31b238:Renewal Term",
+          "category": "Renewal Term",
+          "reference_spans": [
+            "Upon expiration of the Initial Term, this Agreement shall automatically renew for  consecutive one (1) year periods, unless terminated by Reseller within sixty (60) days prior to the expiration of the Initial Term or any renewal term,  as the case may be (the Initial Term and each renewal term, collectively, the \"Term\")."
+          ],
+          "reference_value": "successive 1 year",
+          "reference_page_matches": [
+            1
+          ],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Renewal Term",
+            "status": "present",
+            "attributes": {
+              "duration_value": 5.0,
+              "duration_unit": "year",
+              "automatic_renewal": null
+            },
+            "evidence": [
+              {
+                "chunk_id": "003dad31b238:p1:c4",
+                "page": 1,
+                "section": "3. Term and Renewal",
+                "quote": "Term and Renewal The term of this Agreement shall begin on the Effective Date and continue in effect for a period of five (5) years (the “Initial Term”), unless sooner terminated in accordance with the provisions set out herein.",
+                "citation_verified": true
+              }
+            ],
+            "triggered_rules": [
+              "RENEW-01"
+            ],
+            "policy_status": "flagged",
+            "reason": "Exceeds the fictional company threshold."
+          }
+        },
+        {
+          "case_id": "003dad31b238:Notice Period To Terminate Renewal",
+          "category": "Notice Period To Terminate Renewal",
+          "reference_spans": [
+            "Upon expiration of the Initial Term, this Agreement shall automatically renew for  consecutive one (1) year periods, unless terminated by Reseller within sixty (60) days prior to the expiration of the Initial Term or any renewal term,  as the case may be (the Initial Term and each renewal term, collectively, the \"Term\")."
+          ],
+          "reference_value": "60 days",
+          "reference_page_matches": [
+            1
+          ],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Notice Period To Terminate Renewal",
+            "status": "not_found",
+            "attributes": {},
+            "evidence": [],
+            "triggered_rules": [],
+            "policy_status": "unknown",
+            "reason": "B0 found no supported candidate. This does not establish clause absence."
+          }
+        }
+      ]
+    },
+    {
+      "contract_id": "02c103718431",
+      "title": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement",
+      "pdf_sha256": "d6aba43776b90b56b87ac7b2f5f30a943263688e282d3848f1463681b6d97240",
+      "pdf_url": "../data/raw/02c103718431.pdf",
+      "page_count": 6,
+      "purpose": "Short agreement with no CUAD renewal annotations; inspect the contract before declaring absence.",
+      "cases": [
+        {
+          "case_id": "02c103718431:Governing Law",
+          "category": "Governing Law",
+          "reference_spans": [
+            "This Agreement shall be governed by, and construed in accordance with, the laws of the State of New York."
+          ],
+          "reference_value": "New York",
+          "reference_page_matches": [
+            5
+          ],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Governing Law",
+            "status": "ambiguous",
+            "attributes": {
+              "jurisdiction": null
+            },
+            "evidence": [
+              {
+                "chunk_id": "02c103718431:p5:c11",
+                "page": 5,
+                "section": "1900 Shawnee Mission Parkway, Suite 315",
+                "quote": "Governing Law.",
+                "citation_verified": true
+              }
+            ],
+            "triggered_rules": [],
+            "policy_status": "unknown",
+            "reason": "Jurisdiction could not be extracted unambiguously."
+          }
+        },
+        {
+          "case_id": "02c103718431:Renewal Term",
+          "category": "Renewal Term",
+          "reference_spans": [],
+          "reference_value": "",
+          "reference_page_matches": [],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Renewal Term",
+            "status": "not_found",
+            "attributes": {},
+            "evidence": [],
+            "triggered_rules": [],
+            "policy_status": "unknown",
+            "reason": "B0 found no supported candidate. This does not establish clause absence."
+          }
+        },
+        {
+          "case_id": "02c103718431:Notice Period To Terminate Renewal",
+          "category": "Notice Period To Terminate Renewal",
+          "reference_spans": [],
+          "reference_value": "",
+          "reference_page_matches": [],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Notice Period To Terminate Renewal",
+            "status": "not_found",
+            "attributes": {},
+            "evidence": [],
+            "triggered_rules": [],
+            "policy_status": "unknown",
+            "reason": "B0 found no supported candidate. This does not establish clause absence."
+          }
+        }
+      ]
+    },
+    {
+      "contract_id": "02b6afb6c1ee",
+      "title": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+      "pdf_sha256": "b69198b1a68092ce20b6b1aa48d80f34c99caecafdd00fa121610dcae55e7f6d",
+      "pdf_url": "../data/raw/02b6afb6c1ee.pdf",
+      "page_count": 11,
+      "purpose": "Supply agreement: distinguish the governing law from unrelated jurisdictions and termination language.",
+      "cases": [
+        {
+          "case_id": "02b6afb6c1ee:Governing Law",
+          "category": "Governing Law",
+          "reference_spans": [
+            "This Agreement is to be governed by and construed in accordance with the laws of the State of New York, United States, notwithstanding any conflict of law provisions to the contrary."
+          ],
+          "reference_value": "New York",
+          "reference_page_matches": [
+            9
+          ],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Governing Law",
+            "status": "ambiguous",
+            "attributes": {
+              "jurisdiction": null
+            },
+            "evidence": [
+              {
+                "chunk_id": "02b6afb6c1ee:p9:c32",
+                "page": 9,
+                "section": null,
+                "quote": "Governing Law.",
+                "citation_verified": true
+              }
+            ],
+            "triggered_rules": [],
+            "policy_status": "unknown",
+            "reason": "Jurisdiction could not be extracted unambiguously."
+          }
+        },
+        {
+          "case_id": "02b6afb6c1ee:Renewal Term",
+          "category": "Renewal Term",
+          "reference_spans": [],
+          "reference_value": "",
+          "reference_page_matches": [],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Renewal Term",
+            "status": "not_found",
+            "attributes": {},
+            "evidence": [],
+            "triggered_rules": [],
+            "policy_status": "unknown",
+            "reason": "B0 found no supported candidate. This does not establish clause absence."
+          }
+        },
+        {
+          "case_id": "02b6afb6c1ee:Notice Period To Terminate Renewal",
+          "category": "Notice Period To Terminate Renewal",
+          "reference_spans": [],
+          "reference_value": "",
+          "reference_page_matches": [],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Notice Period To Terminate Renewal",
+            "status": "not_found",
+            "attributes": {},
+            "evidence": [],
+            "triggered_rules": [],
+            "policy_status": "unknown",
+            "reason": "B0 found no supported candidate. This does not establish clause absence."
+          }
+        }
+      ]
+    },
+    {
+      "contract_id": "0029a30d7dda",
+      "title": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT1",
+      "pdf_sha256": "70d4ce0ed47fa5ac36934dccda08550963b76354fe5c4cfb2388332d4a44bf5f",
+      "pdf_url": "../data/raw/0029a30d7dda.pdf",
+      "page_count": 34,
+      "purpose": "Multiple governing-law jurisdictions and an unrelated reference to permit renewal.",
+      "cases": [
+        {
+          "case_id": "0029a30d7dda:Governing Law",
+          "category": "Governing Law",
+          "reference_spans": [
+            "This Agreement shall be governed by and construed in accordance with the laws of the Province of Ontario and the federal laws of Canada applicable in the Province of Ontario."
+          ],
+          "reference_value": "Ontario, Canada",
+          "reference_page_matches": [
+            25
+          ],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Governing Law",
+            "status": "ambiguous",
+            "attributes": {
+              "jurisdiction": null
+            },
+            "evidence": [
+              {
+                "chunk_id": "0029a30d7dda:p25:c74",
+                "page": 25,
+                "section": "20. Governing Law",
+                "quote": "Governing Law This Agreement shall be governed by and construed in accordance with the laws of the Province of Ontario and the federal laws of Canada applicable in the Province of Ontario.",
+                "citation_verified": true
+              }
+            ],
+            "triggered_rules": [],
+            "policy_status": "unknown",
+            "reason": "Jurisdiction could not be extracted unambiguously."
+          }
+        },
+        {
+          "case_id": "0029a30d7dda:Renewal Term",
+          "category": "Renewal Term",
+          "reference_spans": [],
+          "reference_value": "",
+          "reference_page_matches": [],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Renewal Term",
+            "status": "ambiguous",
+            "attributes": {
+              "duration_value": null,
+              "duration_unit": null,
+              "automatic_renewal": null
+            },
+            "evidence": [
+              {
+                "chunk_id": "0029a30d7dda:p13:c37",
+                "page": 13,
+                "section": null,
+                "quote": "oceeding pending or, to the knowledge of the Corporation, threatened which may cause any such license, certificate, approval or permit to be withdrawn, cancelled, suspended or not renewed.",
+                "citation_verified": true
+              }
+            ],
+            "triggered_rules": [],
+            "policy_status": "unknown",
+            "reason": "A single unambiguous duration was not extracted."
+          }
+        },
+        {
+          "case_id": "0029a30d7dda:Notice Period To Terminate Renewal",
+          "category": "Notice Period To Terminate Renewal",
+          "reference_spans": [],
+          "reference_value": "",
+          "reference_page_matches": [],
+          "page_match_method": "Normalized complete-span containment on one physical PDF page; navigation aid, not a human verification.",
+          "baseline": {
+            "category": "Notice Period To Terminate Renewal",
+            "status": "not_found",
+            "attributes": {},
+            "evidence": [],
+            "triggered_rules": [],
+            "policy_status": "unknown",
+            "reason": "B0 found no supported candidate. This does not establish clause absence."
+          }
+        }
+      ]
+    }
+  ]
+}

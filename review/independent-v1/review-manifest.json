@@ -1,0 +1,284 @@
+{
+  "review_set_id": "independent-dev-30-v1",
+  "rubric_version": "human-semantic-v1.0",
+  "policy_version": "synthetic-company-v0.1",
+  "contracts": [
+    {
+      "contract_id": "070cb091873f",
+      "title": "UNITEDNATIONALBANCORP_03_03_1999-EX-99-Outsourcing Agreement with the BISYS Group, Inc.",
+      "document_sha256": "d8e3d41a15fd57def18eacbcfd6ac9a234a9da94e8e19bc631580a57790929c2",
+      "pdf_url": "pdfs/070cb091873f.pdf",
+      "page_count": 1,
+      "extracted_pages_sha256": "80eeda5fdb01adf50b69c628e9cf0371bcf0a2451ac718f4694a1f29fff517ea"
+    },
+    {
+      "contract_id": "0a0011b2742c",
+      "title": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement",
+      "document_sha256": "ba24e5fa635df31e12f60398486926bcf688ce3113b9251990f6829da4585770",
+      "pdf_url": "pdfs/0a0011b2742c.pdf",
+      "page_count": 2,
+      "extracted_pages_sha256": "84581cd8209a0ed38e29ab0ece7cf5fd904ec2e815cde800c5cdf23821fab4e1"
+    },
+    {
+      "contract_id": "0b22a51c79e8",
+      "title": "ON4COMMUNICATIONSINC_07_02_2009-EX-10.1-PROMOTION AGREEMENT",
+      "document_sha256": "a9b066d1f29d100987170a1249f4067126b8f3cffd016438e64007f63ae6fb65",
+      "pdf_url": "pdfs/0b22a51c79e8.pdf",
+      "page_count": 5,
+      "extracted_pages_sha256": "5019b15bc3f2961d04ce1617f15e906b68c11793d78942683218b2ab22ad5255"
+    },
+    {
+      "contract_id": "085a3e496d4a",
+      "title": "LIGHTBRIDGECORP_11_23_2015-EX-10.26-STRATEGIC ALLIANCE AGREEMENT",
+      "document_sha256": "5f2e883c0b2ae1134a0623eb001ae6ee00197709c61bd735fbcccd291e6fff69",
+      "pdf_url": "pdfs/085a3e496d4a.pdf",
+      "page_count": 8,
+      "extracted_pages_sha256": "4cdd6e3a15d427fb13ba05eef8bfcb5fcf08e91a7990463c8b0dd954708569b5"
+    },
+    {
+      "contract_id": "062938077753",
+      "title": "LUCIDINC_04_15_2011-EX-10.9-DISTRIBUTOR AGREEMENT",
+      "document_sha256": "810079a0c81dd298527b7cce01325e460f867d7a7684e2b14c54aafba340c847",
+      "pdf_url": "pdfs/062938077753.pdf",
+      "page_count": 8,
+      "extracted_pages_sha256": "22cd4e59cd70a8133d369ad373ff8a99a45fcb525a6d471900ca35d3fa1c0574"
+    },
+    {
+      "contract_id": "046d08e9d871",
+      "title": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement",
+      "document_sha256": "c2170f45b67f338eabfac2818fc49c4d5118795ee08aa109a13a55b1ff2d9dfa",
+      "pdf_url": "pdfs/046d08e9d871.pdf",
+      "page_count": 20,
+      "extracted_pages_sha256": "5ad4f09f0ecbfcb6d0e877d77e2231bcb2aeb95cc747d285d442d8e29563c841"
+    },
+    {
+      "contract_id": "06e0914ded48",
+      "title": "MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT",
+      "document_sha256": "7c090cd300ccc9fb2435f85e1fae225460d5025573a096ef9e82e8c95eeb870b",
+      "pdf_url": "pdfs/06e0914ded48.pdf",
+      "page_count": 16,
+      "extracted_pages_sha256": "fe2d478e16900ce27e1053780d3fd5157e2bba41d78470ec50591c0c4a82dac7"
+    },
+    {
+      "contract_id": "0554c36e8592",
+      "title": "RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement",
+      "document_sha256": "9ae3b024ee3a9d07bdd4bfc07df6a0da1e2aeddf735dbf8a0251543268d4052c",
+      "pdf_url": "pdfs/0554c36e8592.pdf",
+      "page_count": 40,
+      "extracted_pages_sha256": "93d9f595c2f76f972de2a5f2af01d47105aa87d68518c57a66bac06448b9de8c"
+    },
+    {
+      "contract_id": "05215f08be84",
+      "title": "VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT",
+      "document_sha256": "020d229861103c9005f5d42d6fe452cfea26b19f09767411769acde1703167df",
+      "pdf_url": "pdfs/05215f08be84.pdf",
+      "page_count": 43,
+      "extracted_pages_sha256": "9d9071f3f9c919017857eedec2391ae28c2be34d2aecdc205b24fac545cf1a24"
+    },
+    {
+      "contract_id": "07dd2aef0b15",
+      "title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT",
+      "document_sha256": "fd396412a17e0a324a933a0c2fd799828943809cd429e941eb28226f0bfe1fe2",
+      "pdf_url": "pdfs/07dd2aef0b15.pdf",
+      "page_count": 38,
+      "extracted_pages_sha256": "d1e310d417f275b8e7da34644e55b0aab9a6a62932dc8c097afca4093965f513"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "070cb091873f:Governing Law",
+      "contract_id": "070cb091873f",
+      "category": "Governing Law",
+      "document_sha256": "d8e3d41a15fd57def18eacbcfd6ac9a234a9da94e8e19bc631580a57790929c2"
+    },
+    {
+      "case_id": "070cb091873f:Renewal Term",
+      "contract_id": "070cb091873f",
+      "category": "Renewal Term",
+      "document_sha256": "d8e3d41a15fd57def18eacbcfd6ac9a234a9da94e8e19bc631580a57790929c2"
+    },
+    {
+      "case_id": "070cb091873f:Notice Period To Terminate Renewal",
+      "contract_id": "070cb091873f",
+      "category": "Notice Period To Terminate Renewal",
+      "document_sha256": "d8e3d41a15fd57def18eacbcfd6ac9a234a9da94e8e19bc631580a57790929c2"
+    },
+    {
+      "case_id": "0a0011b2742c:Governing Law",
+      "contract_id": "0a0011b2742c",
+      "category": "Governing Law",
+      "document_sha256": "ba24e5fa635df31e12f60398486926bcf688ce3113b9251990f6829da4585770"
+    },
+    {
+      "case_id": "0a0011b2742c:Renewal Term",
+      "contract_id": "0a0011b2742c",
+      "category": "Renewal Term",
+      "document_sha256": "ba24e5fa635df31e12f60398486926bcf688ce3113b9251990f6829da4585770"
+    },
+    {
+      "case_id": "0a0011b2742c:Notice Period To Terminate Renewal",
+      "contract_id": "0a0011b2742c",
+      "category": "Notice Period To Terminate Renewal",
+      "document_sha256": "ba24e5fa635df31e12f60398486926bcf688ce3113b9251990f6829da4585770"
+    },
+    {
+      "case_id": "0b22a51c79e8:Governing Law",
+      "contract_id": "0b22a51c79e8",
+      "category": "Governing Law",
+      "document_sha256": "a9b066d1f29d100987170a1249f4067126b8f3cffd016438e64007f63ae6fb65"
+    },
+    {
+      "case_id": "0b22a51c79e8:Renewal Term",
+      "contract_id": "0b22a51c79e8",
+      "category": "Renewal Term",
+      "document_sha256": "a9b066d1f29d100987170a1249f4067126b8f3cffd016438e64007f63ae6fb65"
+    },
+    {
+      "case_id": "0b22a51c79e8:Notice Period To Terminate Renewal",
+      "contract_id": "0b22a51c79e8",
+      "category": "Notice Period To Terminate Renewal",
+      "document_sha256": "a9b066d1f29d100987170a1249f4067126b8f3cffd016438e64007f63ae6fb65"
+    },
+    {
+      "case_id": "085a3e496d4a:Governing Law",
+      "contract_id": "085a3e496d4a",
+      "category": "Governing Law",
+      "document_sha256": "5f2e883c0b2ae1134a0623eb001ae6ee00197709c61bd735fbcccd291e6fff69"
+    },
+    {
+      "case_id": "085a3e496d4a:Renewal Term",
+      "contract_id": "085a3e496d4a",
+      "category": "Renewal Term",
+      "document_sha256": "5f2e883c0b2ae1134a0623eb001ae6ee00197709c61bd735fbcccd291e6fff69"
+    },
+    {
+      "case_id": "085a3e496d4a:Notice Period To Terminate Renewal",
+      "contract_id": "085a3e496d4a",
+      "category": "Notice Period To Terminate Renewal",
+      "document_sha256": "5f2e883c0b2ae1134a0623eb001ae6ee00197709c61bd735fbcccd291e6fff69"
+    },
+    {
+      "case_id": "062938077753:Governing Law",
+      "contract_id": "062938077753",
+      "category": "Governing Law",
+      "document_sha256": "810079a0c81dd298527b7cce01325e460f867d7a7684e2b14c54aafba340c847"
+    },
+    {
+      "case_id": "062938077753:Renewal Term",
+      "contract_id": "062938077753",
+      "category": "Renewal Term",
+      "document_sha256": "810079a0c81dd298527b7cce01325e460f867d7a7684e2b14c54aafba340c847"
+    },
+    {
+      "case_id": "062938077753:Notice Period To Terminate Renewal",
+      "contract_id": "062938077753",
+      "category": "Notice Period To Terminate Renewal",
+      "document_sha256": "810079a0c81dd298527b7cce01325e460f867d7a7684e2b14c54aafba340c847"
+    },
+    {
+      "case_id": "046d08e9d871:Governing Law",
+      "contract_id": "046d08e9d871",
+      "category": "Governing Law",
+      "document_sha256": "c2170f45b67f338eabfac2818fc49c4d5118795ee08aa109a13a55b1ff2d9dfa"
+    },
+    {
+      "case_id": "046d08e9d871:Renewal Term",
+      "contract_id": "046d08e9d871",
+      "category": "Renewal Term",
+      "document_sha256": "c2170f45b67f338eabfac2818fc49c4d5118795ee08aa109a13a55b1ff2d9dfa"
+    },
+    {
+      "case_id": "046d08e9d871:Notice Period To Terminate Renewal",
+      "contract_id": "046d08e9d871",
+      "category": "Notice Period To Terminate Renewal",
+      "document_sha256": "c2170f45b67f338eabfac2818fc49c4d5118795ee08aa109a13a55b1ff2d9dfa"
+    },
+    {
+      "case_id": "06e0914ded48:Governing Law",
+      "contract_id": "06e0914ded48",
+      "category": "Governing Law",
+      "document_sha256": "7c090cd300ccc9fb2435f85e1fae225460d5025573a096ef9e82e8c95eeb870b"
+    },
+    {
+      "case_id": "06e0914ded48:Renewal Term",
+      "contract_id": "06e0914ded48",
+      "category": "Renewal Term",
+      "document_sha256": "7c090cd300ccc9fb2435f85e1fae225460d5025573a096ef9e82e8c95eeb870b"
+    },
+    {
+      "case_id": "06e0914ded48:Notice Period To Terminate Renewal",
+      "contract_id": "06e0914ded48",
+      "category": "Notice Period To Terminate Renewal",
+      "document_sha256": "7c090cd300ccc9fb2435f85e1fae225460d5025573a096ef9e82e8c95eeb870b"
+    },
+    {
+      "case_id": "0554c36e8592:Governing Law",
+      "contract_id": "0554c36e8592",
+      "category": "Governing Law",
+      "document_sha256": "9ae3b024ee3a9d07bdd4bfc07df6a0da1e2aeddf735dbf8a0251543268d4052c"
+    },
+    {
+      "case_id": "0554c36e8592:Renewal Term",
+      "contract_id": "0554c36e8592",
+      "category": "Renewal Term",
+      "document_sha256": "9ae3b024ee3a9d07bdd4bfc07df6a0da1e2aeddf735dbf8a0251543268d4052c"
+    },
+    {
+      "case_id": "0554c36e8592:Notice Period To Terminate Renewal",
+      "contract_id": "0554c36e8592",
+      "category": "Notice Period To Terminate Renewal",
+      "document_sha256": "9ae3b024ee3a9d07bdd4bfc07df6a0da1e2aeddf735dbf8a0251543268d4052c"
+    },
+    {
+      "case_id": "05215f08be84:Governing Law",
+      "contract_id": "05215f08be84",
+      "category": "Governing Law",
+      "document_sha256": "020d229861103c9005f5d42d6fe452cfea26b19f09767411769acde1703167df"
+    },
+    {
+      "case_id": "05215f08be84:Renewal Term",
+      "contract_id": "05215f08be84",
+      "category": "Renewal Term",
+      "document_sha256": "020d229861103c9005f5d42d6fe452cfea26b19f09767411769acde1703167df"
+    },
+    {
+      "case_id": "05215f08be84:Notice Period To Terminate Renewal",
+      "contract_id": "05215f08be84",
+      "category": "Notice Period To Terminate Renewal",
+      "document_sha256": "020d229861103c9005f5d42d6fe452cfea26b19f09767411769acde1703167df"
+    },
+    {
+      "case_id": "07dd2aef0b15:Governing Law",
+      "contract_id": "07dd2aef0b15",
+      "category": "Governing Law",
+      "document_sha256": "fd396412a17e0a324a933a0c2fd799828943809cd429e941eb28226f0bfe1fe2"
+    },
+    {
+      "case_id": "07dd2aef0b15:Renewal Term",
+      "contract_id": "07dd2aef0b15",
+      "category": "Renewal Term",
+      "document_sha256": "fd396412a17e0a324a933a0c2fd799828943809cd429e941eb28226f0bfe1fe2"
+    },
+    {
+      "case_id": "07dd2aef0b15:Notice Period To Terminate Renewal",
+      "contract_id": "07dd2aef0b15",
+      "category": "Notice Period To Terminate Renewal",
+      "document_sha256": "fd396412a17e0a324a933a0c2fd799828943809cd429e941eb28226f0bfe1fe2"
+    }
+  ],
+  "selection": "Purposive development calibration panel: shorter documents plus complex term/notice sources. No representative-population or held-out claim.",
+  "assisted_pilot_contracts_excluded": [
+    "0029a30d7dda",
+    "003dad31b238",
+    "02b6afb6c1ee",
+    "02c103718431",
+    "08ff77afee05"
+  ],
+  "independence": "No answers in the interface. Prior exposure is declared per case; absence of embedded answers does not prove unseen cases.",
+  "hashes": {
+    "review-core.js": "d8b1a3067736239e9e99c68182c0024d1e99ccc9d4b4dc4e2d79e8acd7f81bd4",
+    "rubric.html": "fbf35aca5c0f46d17c9253b62f5846375d73609b47224134012c080728958764",
+    "template": "95910383082b372a44331b0b8f7aa9cea77c9b432d8dbe5de8a98943dea6bd3e",
+    "builder": "203444f6a86eab27daaecc8b4aab036df1188e6ef202512b4de8adecb132786c"
+  }
+}

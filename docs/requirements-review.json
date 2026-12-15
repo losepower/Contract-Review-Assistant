@@ -1,0 +1,6 @@
+{
+  "source_filename": "course_project_guidelines.html",
+  "source_sha256": "42b3ce7c8dd9ac761be8fefbfe65938c156799e4bac27eb27c49f016c3d04718",
+  "source_kind": "user_supplied_course_guidelines",
+  "interpretation": "No explicit requirement for two independent student annotators; existing expert and controlled synthetic references are used with provenance disclosed. Judge calibration, security and held-out results remain separate required evidence."
+}

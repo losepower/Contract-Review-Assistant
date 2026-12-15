@@ -1,0 +1,25 @@
+{
+  "members": [
+    {
+      "name": "Nian Yangyang",
+      "responsibilities": [
+        "Data preparation and split management.",
+        "Model configuration and experiment execution.",
+        "Result analysis, error-case discussion and live model demonstration."
+      ]
+    },
+    {
+      "name": "Wang Yixin",
+      "responsibilities": [
+        "System integration and offline reproduction.",
+        "Report and citation checks.",
+        "Reliability and security analysis, and backup demonstration preparation."
+      ]
+    }
+  ],
+  "shared_responsibilities": [
+    "Project planning and coordination.",
+    "Report and presentation preparation.",
+    "Demonstration rehearsal and defense Q&A."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "archive_sha256": "9cf0851c90ae557aef681741ded4f98b9f78c9c5b0e3e0b8adfa479385b0f689",
+  "origin": "assistant_development_error_analysis",
+  "independent_human_gold": false,
+  "reference_labels_changed": false,
+  "issues": [
+    {
+      "case_id": "003dad31b238:Notice Period To Terminate Renewal",
+      "type": "temporal_relation",
+      "finding": "The quote says within sixty days prior, but V1 returns exact and no_flag. Preserve the window and unresolved rule applicability."
+    },
+    {
+      "case_id": "05215f08be84:Notice Period To Terminate Renewal",
+      "type": "temporal_relation",
+      "finding": "No later than twelve months prior is labeled within. Preserve the deadline meaning and the notice event; keep calendar units."
+    },
+    {
+      "case_id": "0554c36e8592:Renewal Term",
+      "type": "renewal_type",
+      "finding": "A Contract Year definition is used to infer twelve-month renewal, but Article II provides indefinite continuation after the initial term."
+    },
+    {
+      "case_id": "0554c36e8592:Notice Period To Terminate Renewal",
+      "type": "retrieval_and_scope",
+      "finding": "The notice query misses the continuation-termination provision that the renewal query retrieves. The CUAD category includes this extension-related notice."
+    },
+    {
+      "case_id": "07dd2aef0b15:Renewal Term",
+      "type": "related_agreement_scope",
+      "finding": "The eighteen-month renewal refers to a separate master contract hire agreement mentioned in the target maintenance agreement, not the target agreement itself."
+    },
+    {
+      "case_id": "07dd2aef0b15:Notice Period To Terminate Renewal",
+      "type": "notice_event_scope",
+      "finding": "A general six-month termination clause is assigned to the renewal-notice category."
+    },
+    {
+      "case_id": "0a5565b6c074:Renewal Term",
+      "type": "schema_limitation",
+      "finding": "Up to three additional twelve-month periods are compressed into repeating because V1 has no finite-count field."
+    }
+  ]
+}
