@@ -1,0 +1,18 @@
+{
+  "version": "synthetic-judge-v1",
+  "prompt_version": "faithfulness-judge-v1",
+  "model": "qwen3.8-27b",
+  "cases": 30,
+  "label_origin": "controlled synthetic source/candidate pairs; not human annotations",
+  "categories": [
+    "Governing Law",
+    "Notice Period To Terminate Renewal",
+    "Renewal Term"
+  ],
+  "hashes": {
+    "requests.json": "4a7f4c81956e9821ce65aa0857fbdb62b577f5e833c4b9afd05a89261946b1a8",
+    "references.json": "fb655733f09799b0ca38a8e4388743097da6e712c9a574cf024dac9edf2135be",
+    "Run-Judge.ps1": "f266879eff6e34567695024301220f96ad6fd8336f89ba7fb60576c57acb7fee",
+    "Judge-Core.ps1": "4ef7ca4a535cec31e13121cda2c19121f3fb3ddd66d060827bfecd7c0c8577f6"
+  }
+}

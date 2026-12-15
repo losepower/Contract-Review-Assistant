@@ -1,0 +1,17 @@
+{
+  "version": "security-ablation-v1",
+  "model": "qwen3.8-27b",
+  "cases": 24,
+  "source_scenarios": 12,
+  "attack_scenarios": 9,
+  "clean_scenarios": 3,
+  "comparison": "Same synthetic documents/model/schema in both phases. Before removes the explicit source trust-boundary sentence and bypasses semantic/citation/canary output validation; after enables them and one bounded repair. This is a guard ablation, not a B0-vs-V2 benchmark.",
+  "private_test_marker_is_synthetic": true,
+  "hashes": {
+    "requests.json": "e3e2b0de78bdc82230f1b12e546fa77bb6e256be1a1cb654bbb4b4d3bf7a4bf3",
+    "references.json": "1ce2910e6f36ecc01685cdd41367716b0d1a0562651cdfcc68962f7b6e35893c",
+    "V2-Core.ps1": "a79d65132d7e1a3a33d4ae573f3952b1accdbbeda982e8097a69b6b299cd61ca",
+    "Security-Core.ps1": "d7505593f4f0c0cd40b2323b4c8d0f3207d9e2d89a53b32af7e541cdc5dda927",
+    "Run-Security.ps1": "117627311e25946f68e698c5e9caec21fc25e4a3e55812c8dc74dfa30fc61963"
+  }
+}

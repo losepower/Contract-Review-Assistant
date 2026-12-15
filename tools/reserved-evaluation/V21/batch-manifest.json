@@ -1,0 +1,161 @@
+{
+  "version": "V2",
+  "prompt_version": "v2.1",
+  "model": "qwen3.8-27b",
+  "contract_count": 20,
+  "case_count": 60,
+  "categories": [
+    "Governing Law",
+    "Renewal Term",
+    "Notice Period To Terminate Renewal"
+  ],
+  "contracts": [
+    {
+      "contract_id": "012bdbec22b5",
+      "title": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.",
+      "document_sha256": "349b3461bc79cdd2b0850cf43151efe9ae16123bc96971734468cce77c49db5a",
+      "input_file": "inputs/012bdbec22b5.json",
+      "input_sha256": "37eb04a259c8a06a07b12a6388b6fe9e2e5871abcdb4b6396733bcdefcd22d43"
+    },
+    {
+      "contract_id": "0442a9b07cd8",
+      "title": "NOVOINTEGRATEDSCIENCES,INC_12_23_2019-EX-10.1-JOINT VENTURE AGREEMENT",
+      "document_sha256": "5f679aa2b1aa06cdca4afb1e171cb4f1cbeb45fbeb116d52d6f1b23d31df1533",
+      "input_file": "inputs/0442a9b07cd8.json",
+      "input_sha256": "0e6179833062bc360c860d36119639a895e10bdce9486d24efed8fa3cd05f3cf"
+    },
+    {
+      "contract_id": "074880d3c819",
+      "title": "WESTERN COPPER - NON-COMPETITION AGREEMENT",
+      "document_sha256": "1202f2c9c7a75be824eda312cd8ab2248e85a76717b279815ba04c0fd70799f5",
+      "input_file": "inputs/074880d3c819.json",
+      "input_sha256": "c58088acb7feab27722ef1b1dee6e3be57c1491206e9028fc7a2e57a65bb39b8"
+    },
+    {
+      "contract_id": "07cae34d57a1",
+      "title": "PhoenixNewMediaLtd_20110421_F-1_EX-10.17_6958322_EX-10.17_Content License Agreement",
+      "document_sha256": "c522442608e1e5cef9c2707c3d156e40ce8dc95cd00265801474fbc048eb461b",
+      "input_file": "inputs/07cae34d57a1.json",
+      "input_sha256": "5dff70e104190797c68e9d5e76f3223aec332fc72dcba4e18820fde9d079bacb"
+    },
+    {
+      "contract_id": "09e00324960c",
+      "title": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT",
+      "document_sha256": "89d9d3d6f25d254b1a2ef8c82dd9627c34db76a1206311fa74523378d70835a9",
+      "input_file": "inputs/09e00324960c.json",
+      "input_sha256": "5549b06ad152a13c143ddc609417ebd01ca1c5e9bdc40b38df5d99f3b30c7963"
+    },
+    {
+      "contract_id": "15c6ad275774",
+      "title": "MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement",
+      "document_sha256": "efbc9ae8acbdbba7fb92b6a0c5f561925e08a0e92d6906591b21c39f9935e4aa",
+      "input_file": "inputs/15c6ad275774.json",
+      "input_sha256": "a843d138aed37da541417adae87a87f8c87e6c65ab3ebccff7dd4af9779233d8"
+    },
+    {
+      "contract_id": "1ac0f6a3d6db",
+      "title": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT",
+      "document_sha256": "3953c584128911fc482f27450a7f8d6078cf170605d23ebb14b559a8af5a338e",
+      "input_file": "inputs/1ac0f6a3d6db.json",
+      "input_sha256": "6860d640c6f7dcc4cd179c129a99274933d484a1364c62488fecd52e4a2179c1"
+    },
+    {
+      "contract_id": "1b22f0bbe1ee",
+      "title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF",
+      "document_sha256": "fd418c4afbb03449dcf310bd5553762f043d4cac4bf670d357330025a57191e0",
+      "input_file": "inputs/1b22f0bbe1ee.json",
+      "input_sha256": "ffe594da1095da03f0c908b0ef8bdf7119eeafe8af4d51b0d7f46294f60d879f"
+    },
+    {
+      "contract_id": "1f4f974a5ef1",
+      "title": "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT",
+      "document_sha256": "1c0c1c6d00341a428f17135abc1491efac98322d3d03d73c0ad5cbc6df9d45a0",
+      "input_file": "inputs/1f4f974a5ef1.json",
+      "input_sha256": "df5407108ac5d9190c11afdd2a4a51e3c8c0fe0420893995ba1222e8d1a124d2"
+    },
+    {
+      "contract_id": "1f92b140775c",
+      "title": "HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT",
+      "document_sha256": "e18f3010b7df2b9e14692a8c4293e197aadb457455b87ef418c0035b402fa1a3",
+      "input_file": "inputs/1f92b140775c.json",
+      "input_sha256": "b7ae4ea44129e0c12dfecf8246b1202dc6ff67c9f0b73208a2790ade7ef7ba90"
+    },
+    {
+      "contract_id": "21621e4d3777",
+      "title": "WatchitMediaInc_20061201_8-K_EX-10.1_4148672_EX-10.1_Content License Agreement",
+      "document_sha256": "ec3cb37d46718332f2ac10987aa025a9824c80e6123d8101b83eb8df16470fb7",
+      "input_file": "inputs/21621e4d3777.json",
+      "input_sha256": "115d8814f95bfcf5f28ca08da38ac96f78cacd24f5de5e3d40478b2f2ae0f9d9"
+    },
+    {
+      "contract_id": "22828c62db35",
+      "title": "STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT",
+      "document_sha256": "8f28bcb90a08795d0fd47caaea74209dd9d03e70b06da914505632fb4119b735",
+      "input_file": "inputs/22828c62db35.json",
+      "input_sha256": "3ee5f481fc0c185f30c4d6892a2f49557343589ad5ea42545f816d06ca4e5cf2"
+    },
+    {
+      "contract_id": "22902ede1313",
+      "title": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.8_11951679_EX-10.8_Service Agreement",
+      "document_sha256": "7837df24989af83a369b3f1e8cf7aaf8b2cb38d85faef493496dac19830debde",
+      "input_file": "inputs/22902ede1313.json",
+      "input_sha256": "e89ace5f1fa6ea0383e91672cda012a204005fbb25adfe328d394b29f31d1bfd"
+    },
+    {
+      "contract_id": "23fc1cf19c70",
+      "title": "AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement",
+      "document_sha256": "623d1896671b5e948c55988edc44cdd74d0a3e0056e54aa3a266ff4b1480bfb0",
+      "input_file": "inputs/23fc1cf19c70.json",
+      "input_sha256": "b6ccbb612f0ca03a6600321aa236c5785b662f6c502dc540e958219241136423"
+    },
+    {
+      "contract_id": "282540b418bc",
+      "title": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement",
+      "document_sha256": "ef064f0a27133fcb91e29e0385dd34da624f67a56235ca3cde4216a94051b139",
+      "input_file": "inputs/282540b418bc.json",
+      "input_sha256": "33c4375d88da9d726503fb06ec1f351a7cc80ca4951912de839aceabb2691f2d"
+    },
+    {
+      "contract_id": "2cabf8d6660c",
+      "title": "INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT",
+      "document_sha256": "b3a8a5429ff36e1373e28f9ea63ad9cb83151b6f10c178d008661b129ead9a8d",
+      "input_file": "inputs/2cabf8d6660c.json",
+      "input_sha256": "b94540cf56d1c59e4d1ff66ba48087775df9e59017a2986bbac6fcea9813ed6e"
+    },
+    {
+      "contract_id": "30a2bfab7473",
+      "title": "BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT",
+      "document_sha256": "8f6f507b7b33b05baff66eaeebffc08231813997e1da7e3ef55b0671ef405b26",
+      "input_file": "inputs/30a2bfab7473.json",
+      "input_sha256": "ebc6f5186054764a66c40f8d654c0785499c5ae2107f97e925fc3cdc72e3b677"
+    },
+    {
+      "contract_id": "34b39b0e7b97",
+      "title": "CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategic Alliance Agreement",
+      "document_sha256": "b883ac01f43f6d16b3696a131688e55ae134aadc70c54623a89f863b2fb578a2",
+      "input_file": "inputs/34b39b0e7b97.json",
+      "input_sha256": "513424e96a48cf688c888807022dd30cf1c843c3035eabd21968235c9d239ffb"
+    },
+    {
+      "contract_id": "373157f04fea",
+      "title": "PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement",
+      "document_sha256": "516be27966758251b1b6850cfb0bae2f22b3974185f96c047bd8a8e1070c7ad1",
+      "input_file": "inputs/373157f04fea.json",
+      "input_sha256": "cc4e40b4d13d32b94ee9fc89c2dbd960d15a898ad0bad3b1da0ba64187c1f15a"
+    },
+    {
+      "contract_id": "3859c8aefc70",
+      "title": "MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT",
+      "document_sha256": "a3f07b15f6ab32a6f46341d6d4d519b85257f8338ccfee73b0345e1b96712205",
+      "input_file": "inputs/3859c8aefc70.json",
+      "input_sha256": "c6884cf318a91b004aea8d4ff7c9584c653e4a186e18c8e1fc5871b7664e85fe"
+    }
+  ],
+  "scope": "Reserved evaluation after the frozen configuration; no development seeds or reference labels in prompts.",
+  "code_sha256": {
+    "Run-V2.ps1": "5f2ae460e738d350823de003758641c9440720d2a2a2c8c43f1880ed90eb048b",
+    "V2-Core.ps1": "a79d65132d7e1a3a33d4ae573f3952b1accdbbeda982e8097a69b6b299cd61ca",
+    "Test-V2.ps1": "75ab73c39bcfbd1d47072c9a87c8dbdbd438956eb90f5097f019cb7f3a143a7a",
+    "company-rules.json": "1e50f01b82a5d265dcaba02821d895abcd2d77e976fb6a9c856e28f0aea5ea5a"
+  }
+}
