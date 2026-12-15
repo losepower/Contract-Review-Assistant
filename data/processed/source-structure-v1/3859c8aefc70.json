@@ -1,0 +1,197 @@
+{
+  "metadata_version": "source-structure-v1",
+  "contract_id": "3859c8aefc70",
+  "document_sha256": "a3f07b15f6ab32a6f46341d6d4d519b85257f8338ccfee73b0345e1b96712205",
+  "frozen_v2_nonnull_single_section": 0,
+  "pages": [
+    {
+      "page": 1,
+      "text": "EXHIBIT D JOINT FILING AGREEMENT MFA FINANCIAL, INC. In accordance with Rule 13d-1(k) under the Securities Exchange Act of 1934, as amended, the undersigned hereby confirm the agreement by and among them to the joint filing on behalf of them of the Statement on Schedule 13D and any and all further amendments thereto, with respect to the securities of the above referenced issuer, and that this Agreement be included as an Exhibit to such filing. This Agreement may be executed in any number of counterparts each of which shall be deemed to be an original and all of which together shall be deemed to constitute one and the same Agreement. IN WITNESS WHEREOF, the undersigned hereby execute this Agreement as of July 6, 2020. ATHENE ANNUITY AND LIFE COMPANY By: Apollo Insurance Solutions Group LP, its investment adviser By: AISG GP Ltd., its general partner By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory ATHENE ANNUITY & LIFE ASSURANCE COMPANY By: Apollo Insurance Solutions Group LP, its investment adviser By: AISG GP Ltd., its general partner By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory ATHENE USA CORPORATION By: Apollo Insurance Solutions Group LP, its investment adviser By: AISG GP Ltd., its general partner By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "exhibit",
+          "label": "EXHIBIT D JOINT FILING AGREEMENT",
+          "source_heading": "EXHIBIT D JOINT FILING AGREEMENT"
+        },
+        {
+          "start": 641,
+          "kind": "boundary",
+          "label": null,
+          "source_heading": null
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 641,
+          "section_ref": {
+            "section_id": "3859c8aefc70:structure:s1",
+            "label": "EXHIBIT D JOINT FILING AGREEMENT",
+            "kind": "exhibit",
+            "page": 1,
+            "start": 0,
+            "source_heading": "EXHIBIT D JOINT FILING AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 641,
+          "end": 1322,
+          "section_ref": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "text": "ATHENE LIFE RE LTD. By: Apollo Insurance Solutions Group LP, its investment adviser By: AISG GP Ltd., its general partner By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory ATHENE HOLDING LTD. By: Apollo Insurance Solutions Group LP, its investment adviser By: AISG GP Ltd., its general partner By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory APOLLO INSURANCE SOLUTIONS GROUP LP By: AISG GP Ltd., its general partner By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory AISG GP LTD. By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory APOLLO LIFE ASSET, L.P. By: Apollo Life Asset GP, LLC, its general partner By: /s/ William B. Kuesel William B. Kuesel Vice President",
+      "page_kind": "text_page",
+      "markers": [],
+      "spans": [
+        {
+          "start": 0,
+          "end": 724,
+          "section_ref": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "APOLLO LIFE ASSET GP, LLC By: /s/ William B. Kuesel William B. Kuesel Vice President APOLLO CAPITAL MANAGEMENT, L.P. By: Apollo Capital Management GP, LLC, its general partner By: /s/ William B. Kuesel William B. Kuesel Vice President APOLLO CAPITAL MANAGEMENT GP, LLC By: /s/ William B. Kuesel William B. Kuesel Vice President APOLLO MANAGEMENT HOLDINGS, L.P. By: Apollo Management Holdings GP, LLC, its general partner By: /s/ William B. Kuesel William B. Kuesel Vice President APOLLO MANAGEMENT HOLDINGS GP, LLC By: /s/ William B. Kuesel William B. Kuesel Vice President OMAHA EQUITY AGGREGATOR, L.P. By: AP Omaha Advisors, LLC, its general partner By: Apollo Hybrid Value Advisors, L.P., its sole member By: Apollo Hybrid Value Capital Management, LLC, its general partner By: /s/ Joseph D. Glatt Joseph D. Glatt Vice President",
+      "page_kind": "text_page",
+      "markers": [],
+      "spans": [
+        {
+          "start": 0,
+          "end": 831,
+          "section_ref": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "AP OMAHA ADVISORS, LLC By: Apollo Hybrid Value Advisors, L.P., its sole member By: Apollo Hybrid Value Capital Management, LLC, its general partner By: /s/ Joseph D. Glatt Joseph D. Glatt Vice President APOLLO HYBRID VALUE ADVISORS, L.P. By: Apollo Hybrid Value Capital Management, LLC, its general partner By: /s/ Joseph D. Glatt Joseph D. Glatt Vice President APOLLO HYBRID VALUE CAPITAL MANAGEMENT, LLC By: /s/ Joseph D. Glatt Joseph D. Glatt Vice President APH HOLDINGS, L.P. By: Apollo Principal Holdings III GP, Ltd., its general partner By: /s/ William B. Kuesel William B. Kuesel Vice President APOLLO PRINCIPAL HOLDINGS III GP, LTD. By: /s/ William B. Kuesel William B. Kuesel Vice President",
+      "page_kind": "text_page",
+      "markers": [],
+      "spans": [
+        {
+          "start": 0,
+          "end": 700,
+          "section_ref": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "3859c8aefc70:v2:p1:c0",
+      "contract_id": "3859c8aefc70",
+      "page": 1,
+      "section": null,
+      "start": 0,
+      "end": 1322,
+      "text": "EXHIBIT D JOINT FILING AGREEMENT MFA FINANCIAL, INC. In accordance with Rule 13d-1(k) under the Securities Exchange Act of 1934, as amended, the undersigned hereby confirm the agreement by and among them to the joint filing on behalf of them of the Statement on Schedule 13D and any and all further amendments thereto, with respect to the securities of the above referenced issuer, and that this Agreement be included as an Exhibit to such filing. This Agreement may be executed in any number of counterparts each of which shall be deemed to be an original and all of which together shall be deemed to constitute one and the same Agreement. IN WITNESS WHEREOF, the undersigned hereby execute this Agreement as of July 6, 2020. ATHENE ANNUITY AND LIFE COMPANY By: Apollo Insurance Solutions Group LP, its investment adviser By: AISG GP Ltd., its general partner By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory ATHENE ANNUITY & LIFE ASSURANCE COMPANY By: Apollo Insurance Solutions Group LP, its investment adviser By: AISG GP Ltd., its general partner By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory ATHENE USA CORPORATION By: Apollo Insurance Solutions Group LP, its investment adviser By: AISG GP Ltd., its general partner By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory",
+      "metadata_version": "source-structure-v1",
+      "section_status": "partial",
+      "section_refs": [
+        {
+          "section_id": "3859c8aefc70:structure:s1",
+          "label": "EXHIBIT D JOINT FILING AGREEMENT",
+          "kind": "exhibit",
+          "page": 1,
+          "start": 0,
+          "source_heading": "EXHIBIT D JOINT FILING AGREEMENT",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 641,
+          "section": {
+            "section_id": "3859c8aefc70:structure:s1",
+            "label": "EXHIBIT D JOINT FILING AGREEMENT",
+            "kind": "exhibit",
+            "page": 1,
+            "start": 0,
+            "source_heading": "EXHIBIT D JOINT FILING AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 641,
+          "end": 1322,
+          "section": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "3859c8aefc70:v2:p2:c1",
+      "contract_id": "3859c8aefc70",
+      "page": 2,
+      "section": null,
+      "start": 0,
+      "end": 724,
+      "text": "ATHENE LIFE RE LTD. By: Apollo Insurance Solutions Group LP, its investment adviser By: AISG GP Ltd., its general partner By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory ATHENE HOLDING LTD. By: Apollo Insurance Solutions Group LP, its investment adviser By: AISG GP Ltd., its general partner By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory APOLLO INSURANCE SOLUTIONS GROUP LP By: AISG GP Ltd., its general partner By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory AISG GP LTD. By: /s/ Matthew S. O’Mara Matthew S. O’Mara Authorized Signatory APOLLO LIFE ASSET, L.P. By: Apollo Life Asset GP, LLC, its general partner By: /s/ William B. Kuesel William B. Kuesel Vice President",
+      "metadata_version": "source-structure-v1",
+      "section_status": "unknown",
+      "section_refs": [],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 724,
+          "section": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "3859c8aefc70:v2:p3:c2",
+      "contract_id": "3859c8aefc70",
+      "page": 3,
+      "section": null,
+      "start": 0,
+      "end": 831,
+      "text": "APOLLO LIFE ASSET GP, LLC By: /s/ William B. Kuesel William B. Kuesel Vice President APOLLO CAPITAL MANAGEMENT, L.P. By: Apollo Capital Management GP, LLC, its general partner By: /s/ William B. Kuesel William B. Kuesel Vice President APOLLO CAPITAL MANAGEMENT GP, LLC By: /s/ William B. Kuesel William B. Kuesel Vice President APOLLO MANAGEMENT HOLDINGS, L.P. By: Apollo Management Holdings GP, LLC, its general partner By: /s/ William B. Kuesel William B. Kuesel Vice President APOLLO MANAGEMENT HOLDINGS GP, LLC By: /s/ William B. Kuesel William B. Kuesel Vice President OMAHA EQUITY AGGREGATOR, L.P. By: AP Omaha Advisors, LLC, its general partner By: Apollo Hybrid Value Advisors, L.P., its sole member By: Apollo Hybrid Value Capital Management, LLC, its general partner By: /s/ Joseph D. Glatt Joseph D. Glatt Vice President",
+      "metadata_version": "source-structure-v1",
+      "section_status": "unknown",
+      "section_refs": [],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 831,
+          "section": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "3859c8aefc70:v2:p4:c3",
+      "contract_id": "3859c8aefc70",
+      "page": 4,
+      "section": null,
+      "start": 0,
+      "end": 700,
+      "text": "AP OMAHA ADVISORS, LLC By: Apollo Hybrid Value Advisors, L.P., its sole member By: Apollo Hybrid Value Capital Management, LLC, its general partner By: /s/ Joseph D. Glatt Joseph D. Glatt Vice President APOLLO HYBRID VALUE ADVISORS, L.P. By: Apollo Hybrid Value Capital Management, LLC, its general partner By: /s/ Joseph D. Glatt Joseph D. Glatt Vice President APOLLO HYBRID VALUE CAPITAL MANAGEMENT, LLC By: /s/ Joseph D. Glatt Joseph D. Glatt Vice President APH HOLDINGS, L.P. By: Apollo Principal Holdings III GP, Ltd., its general partner By: /s/ William B. Kuesel William B. Kuesel Vice President APOLLO PRINCIPAL HOLDINGS III GP, LTD. By: /s/ William B. Kuesel William B. Kuesel Vice President",
+      "metadata_version": "source-structure-v1",
+      "section_status": "unknown",
+      "section_refs": [],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 700,
+          "section": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    }
+  ]
+}

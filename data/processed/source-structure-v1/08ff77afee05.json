@@ -1,0 +1,1181 @@
+{
+  "metadata_version": "source-structure-v1",
+  "contract_id": "08ff77afee05",
+  "document_sha256": "f9a387ed7292227f0f8f6aaffc102831089c8d8a2b0a900d33b4b3c4a04ec70e",
+  "frozen_v2_nonnull_single_section": 1,
+  "pages": [
+    {
+      "page": 1,
+      "text": "Strategic Alliance Agreement This agreement is made and entered into this 10th day of January, 2018 by and between Bravatek Solutions, Inc., a corporation organized under the laws of the State of Colorado, (“Bravatek”), with an address at 2028 E. Ben White Blvd., Unit #240-2835, Austin, Texas 78741 and Fazync LLC, a limited liability company organized under the laws of the State of Colorado with an address at 2376 Gold River Drive, Rancho Cordova, CA 95670 (“Fazync”). Fazync is a wholly owned subsidiary of publicly traded company Intelligent Highway Solutions, Inc., (“IHSI”), a Nevada corporation. Whereas, Bravatek is a corporation, which has technical expertise in security-related software, tools and systems/services (including telecom services) to support, deploy and test its current and potential customers’ most critical initiatives. Whereas, Fazync is a company engaged in the business of providing energy-saving solutions and capabilities to the Critical Infrastructure/Key Resources arena. Whereas, the parties desire to enter into a business relationship which will designate Bravatek as the project based business partnership channel for governmental and non-governmental departments / agencies / units for the purpose of promoting Fazync relevant capabilities, products and/or service solutions. Now therefore, the parties mutually agree to enter into a strategic alliance under the following terms and conditions: 1) Duties of Bravatek Bravatek agrees to serve as a non-exclusive project sales lead finder for Fazync. In this capacity, Bravatek will use its best efforts to provide the following services to Fazync a. Promote, market and introduce the Products to prospective clients in the government space nationwide. b. Provide a quarterly Pipeline or project information leads report to Fazync a monthly basis which contains a 3-month rolling forecast of potential sales. c. Follow-up on on-going project leads that Fazync actively engaged with or believes is appropriate. d. Provide Fazync with any promotional materials, technical papers, white papers, proposals, etc. prior to publication or delivery to prospective clients.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 1436,
+          "kind": "clause",
+          "label": "1) Duties of Bravatek",
+          "source_heading": "1) Duties of Bravatek"
+        },
+        {
+          "start": 1898,
+          "kind": "clause",
+          "label": "c.",
+          "source_heading": "c."
+        },
+        {
+          "start": 1999,
+          "kind": "clause",
+          "label": "d.",
+          "source_heading": "d."
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 1436,
+          "section_ref": null,
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1436,
+          "end": 1898,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s1",
+            "label": "1) Duties of Bravatek",
+            "kind": "clause",
+            "page": 1,
+            "start": 1436,
+            "source_heading": "1) Duties of Bravatek",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1898,
+          "end": 1999,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s2",
+            "label": "c.",
+            "kind": "clause",
+            "page": 1,
+            "start": 1898,
+            "source_heading": "c.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1999,
+          "end": 2153,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s3",
+            "label": "d.",
+            "kind": "clause",
+            "page": 1,
+            "start": 1999,
+            "source_heading": "d.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "text": "2) Duties of Fazync Fazync agrees to use its best efforts to promote and support project lead finding and after-sales support of Bravatek by: a. Listing Bravatek in all appropriate sales and marketing materials as a non-exclusive alliance partner (with focus of government customers) b. Provide timely responses to both technical and administrative questions posed by Bravatek. c. Promote Bravatek’s product and service offerings whenever possible. d. Aid Bravatek in the writing of any technical/marketing/sales documents when requested and participate in mutually-agreed upon sales calls. e. Provide Bravatek with co-branded marketing material that can be emailed or handed to prospective clients. 3) Obligations of the Parties Bravatek and Fazync agree to jointly: a. Develop and implement a joint Product Solution and Application Strategy whereby targeted markets/potential client- types/applications are mutually agreed upon; b. Support each other in all agreed-upon technical, marketing and promotional efforts; c. Develop a joint strategy for developing new product/services/capabilities to mutually benefit both parties; d. Utilize each other as Preferred Vendors for services whenever possible upon mutual agreement. 4) Compensation When custom Products are designed, developed and to be delivered to Bravatek-identified perspective clients, the parties shall agree to a proposed sales price for use during the project in writing prior to the commencement of each project.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "2) Duties of Fazync",
+          "source_heading": "2) Duties of Fazync"
+        },
+        {
+          "start": 378,
+          "kind": "clause",
+          "label": "c. Promote Bravatek’s product and service offerings whenever possible.",
+          "source_heading": "c. Promote Bravatek’s product and service offerings whenever possible."
+        },
+        {
+          "start": 449,
+          "kind": "clause",
+          "label": "d.",
+          "source_heading": "d."
+        },
+        {
+          "start": 700,
+          "kind": "clause",
+          "label": "3) Obligations of the Parties",
+          "source_heading": "3) Obligations of the Parties"
+        },
+        {
+          "start": 1018,
+          "kind": "clause",
+          "label": "c.",
+          "source_heading": "c."
+        },
+        {
+          "start": 1129,
+          "kind": "clause",
+          "label": "d.",
+          "source_heading": "d."
+        },
+        {
+          "start": 1226,
+          "kind": "clause",
+          "label": "4) Compensation",
+          "source_heading": "4) Compensation"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 378,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s4",
+            "label": "2) Duties of Fazync",
+            "kind": "clause",
+            "page": 2,
+            "start": 0,
+            "source_heading": "2) Duties of Fazync",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 378,
+          "end": 449,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s5",
+            "label": "c. Promote Bravatek’s product and service offerings whenever possible.",
+            "kind": "clause",
+            "page": 2,
+            "start": 378,
+            "source_heading": "c. Promote Bravatek’s product and service offerings whenever possible.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 449,
+          "end": 700,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s6",
+            "label": "d.",
+            "kind": "clause",
+            "page": 2,
+            "start": 449,
+            "source_heading": "d.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 700,
+          "end": 1018,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s7",
+            "label": "3) Obligations of the Parties",
+            "kind": "clause",
+            "page": 2,
+            "start": 700,
+            "source_heading": "3) Obligations of the Parties",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1018,
+          "end": 1129,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s8",
+            "label": "c.",
+            "kind": "clause",
+            "page": 2,
+            "start": 1018,
+            "source_heading": "c.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1129,
+          "end": 1226,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s9",
+            "label": "d.",
+            "kind": "clause",
+            "page": 2,
+            "start": 1129,
+            "source_heading": "d.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1226,
+          "end": 1481,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s10",
+            "label": "4) Compensation",
+            "kind": "clause",
+            "page": 2,
+            "start": 1226,
+            "source_heading": "4) Compensation",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "For any Product or Solution sold to any perspective clients introduced by Bravatek registered with Fazync via email to IHSI’s CEO, Devon Jones, and delivered through Bravatek or a Fazync -designated distribution affiliate(s) or sales channel(s), Bravatek will receive a lead-finder fee, to be mutually discussed and finally decided by Fazync at the range of minimum of 10% to maximum of 20% of project revenue, with an exact fee to be depending upon the overall project sales margin and cost of development and delivery of each project, payable NET 30 days after each client payment on delivered products received at Fazync bank account. 5) Confidentiality “Confidential information” shall mean any and all technical and non-technical information, documents and materials related to client projects of party and products, services and business of each of the parties. Fazync and Bravatek agree to maintain in strict confidence and not to disclose or disseminate, or to use for any purposes other than performance of the projects, the Confidential Information disclosed. The obligation of non-disclosure shall not apply to the following: a. Information at or after such time that is publicly available through no fault of either party b. Information at or after such time that is disclosed to either party by a third party entitled to disclose such information c. Information which is required by law to be disclosed to federal, state or local authorities. 6) Term of Confidentiality For a period of five (5) years after termination of this Agreement, the parties shall treat as confidential all information and take every reasonable precaution and use all reasonable efforts to prevent the unauthorized disclosure of the same. The parties agree to take all steps reasonably necessary and appropriate to ensure that their employees, agents, and/or assistants treat all information as confidential and to ensure that such employees, agents, and/or assistants are familiar with and abide by the terms of this Agreement. 7) Term The term of this Agreement is twelve (12) months from the date hereof, and will be automatically renewed for one (1) additional twelve month period unless either party shall notify the other in writing of its intention not to renew. Such notice must be given ninety (90) days prior to expiration of the original term. This Agreement may also be terminated by either party upon ninety (90) days written notice.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 638,
+          "kind": "clause",
+          "label": "5) Confidentiality",
+          "source_heading": "5) Confidentiality"
+        },
+        {
+          "start": 1360,
+          "kind": "clause",
+          "label": "c.",
+          "source_heading": "c."
+        },
+        {
+          "start": 1456,
+          "kind": "clause",
+          "label": "6) Term of Confidentiality",
+          "source_heading": "6) Term of Confidentiality"
+        },
+        {
+          "start": 2017,
+          "kind": "clause",
+          "label": "7) Term",
+          "source_heading": "7) Term"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 638,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s10",
+            "label": "4) Compensation",
+            "kind": "clause",
+            "page": 2,
+            "start": 1226,
+            "source_heading": "4) Compensation",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 638,
+          "end": 1360,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s11",
+            "label": "5) Confidentiality",
+            "kind": "clause",
+            "page": 3,
+            "start": 638,
+            "source_heading": "5) Confidentiality",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1360,
+          "end": 1456,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s12",
+            "label": "c.",
+            "kind": "clause",
+            "page": 3,
+            "start": 1360,
+            "source_heading": "c.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1456,
+          "end": 2017,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s13",
+            "label": "6) Term of Confidentiality",
+            "kind": "clause",
+            "page": 3,
+            "start": 1456,
+            "source_heading": "6) Term of Confidentiality",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2017,
+          "end": 2434,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s14",
+            "label": "7) Term",
+            "kind": "clause",
+            "page": 3,
+            "start": 2017,
+            "source_heading": "7) Term",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "8) Notices Any notices required under this Agreement shall be delivered to: Bravatek Technologies, Inc. 2028 E. Ben White Blvd. Unit #240-2835 Austin, Texas 78741 Fazync, Inc. 2376 Gold River dr. Ranch Cordova, CA 95670 9) Governing Law This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas. 10) Indemnification Fazync shall indemnify Bravatek, its directors, officers and employees, for any and all damages, costs, expenses, and other liabilities, including reasonable attorney’s fees and court costs incurred in connection with any third-party claim, action or proceeding arising from the negligence or intentional misconduct of Fazync or breach of Fazync of any of its obligations under this Agreement. Bravatek shall indemnify Fazync, its directors, officers and employees, for any and all damages, costs, expenses, and other liabilities, including reasonable attorney’s fees and court costs, incurred in connection with any third-party claim, action or proceeding arising from the negligence or intentional misconduct of Bravatek or breach of Bravatek of any of its obligations under this Agreement. 11) Modifications No changes or modifications of this Agreement or any of its terms shall be deemed effective unless in writing and executed by the parties hereto. 12) Assignment This Agreement shall not be assignable by either party without the prior written consent of the other party. 13) Entire Agreement This Agreement represents the complete and entire understanding between the parties regarding the subject matter hereof and supersedes all prior negotiations, representations, or agreements, either written or oral, regarding this subject matter.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "8) Notices",
+          "source_heading": "8) Notices"
+        },
+        {
+          "start": 220,
+          "kind": "clause",
+          "label": "9) Governing Law",
+          "source_heading": "9) Governing Law"
+        },
+        {
+          "start": 360,
+          "kind": "clause",
+          "label": "10) Indemnification",
+          "source_heading": "10) Indemnification"
+        },
+        {
+          "start": 1173,
+          "kind": "clause",
+          "label": "11) Modifications",
+          "source_heading": "11) Modifications"
+        },
+        {
+          "start": 1337,
+          "kind": "clause",
+          "label": "12) Assignment",
+          "source_heading": "12) Assignment"
+        },
+        {
+          "start": 1461,
+          "kind": "clause",
+          "label": "13) Entire Agreement",
+          "source_heading": "13) Entire Agreement"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 220,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s15",
+            "label": "8) Notices",
+            "kind": "clause",
+            "page": 4,
+            "start": 0,
+            "source_heading": "8) Notices",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 220,
+          "end": 360,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s16",
+            "label": "9) Governing Law",
+            "kind": "clause",
+            "page": 4,
+            "start": 220,
+            "source_heading": "9) Governing Law",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 360,
+          "end": 1173,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s17",
+            "label": "10) Indemnification",
+            "kind": "clause",
+            "page": 4,
+            "start": 360,
+            "source_heading": "10) Indemnification",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1173,
+          "end": 1337,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s18",
+            "label": "11) Modifications",
+            "kind": "clause",
+            "page": 4,
+            "start": 1173,
+            "source_heading": "11) Modifications",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1337,
+          "end": 1461,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s19",
+            "label": "12) Assignment",
+            "kind": "clause",
+            "page": 4,
+            "start": 1337,
+            "source_heading": "12) Assignment",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1461,
+          "end": 1727,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s20",
+            "label": "13) Entire Agreement",
+            "kind": "clause",
+            "page": 4,
+            "start": 1461,
+            "source_heading": "13) Entire Agreement",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "This Agreement shall not be considered accepted, approved or otherwise effective until signed by the appropriate parties. Bravatek Technologies, Inc. Fazync LLC By: By: Name: Thomas A. Cellucci Name: Devon Jones Title: CEO Title: Manager Date: January 10, 2018 Date: January 10, 2018",
+      "page_kind": "text_page",
+      "markers": [],
+      "spans": [
+        {
+          "start": 0,
+          "end": 283,
+          "section_ref": {
+            "section_id": "08ff77afee05:structure:s20",
+            "label": "13) Entire Agreement",
+            "kind": "clause",
+            "page": 4,
+            "start": 1461,
+            "source_heading": "13) Entire Agreement",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": true
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "",
+      "page_kind": "empty_page",
+      "markers": [],
+      "spans": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "08ff77afee05:v2:p1:c0",
+      "contract_id": "08ff77afee05",
+      "page": 1,
+      "section": null,
+      "start": 0,
+      "end": 1796,
+      "text": "Strategic Alliance Agreement This agreement is made and entered into this 10th day of January, 2018 by and between Bravatek Solutions, Inc., a corporation organized under the laws of the State of Colorado, (“Bravatek”), with an address at 2028 E. Ben White Blvd., Unit #240-2835, Austin, Texas 78741 and Fazync LLC, a limited liability company organized under the laws of the State of Colorado with an address at 2376 Gold River Drive, Rancho Cordova, CA 95670 (“Fazync”). Fazync is a wholly owned subsidiary of publicly traded company Intelligent Highway Solutions, Inc., (“IHSI”), a Nevada corporation. Whereas, Bravatek is a corporation, which has technical expertise in security-related software, tools and systems/services (including telecom services) to support, deploy and test its current and potential customers’ most critical initiatives. Whereas, Fazync is a company engaged in the business of providing energy-saving solutions and capabilities to the Critical Infrastructure/Key Resources arena. Whereas, the parties desire to enter into a business relationship which will designate Bravatek as the project based business partnership channel for governmental and non-governmental departments / agencies / units for the purpose of promoting Fazync relevant capabilities, products and/or service solutions. Now therefore, the parties mutually agree to enter into a strategic alliance under the following terms and conditions: 1) Duties of Bravatek Bravatek agrees to serve as a non-exclusive project sales lead finder for Fazync. In this capacity, Bravatek will use its best efforts to provide the following services to Fazync a. Promote, market and introduce the Products to prospective clients in the government space nationwide. b. Provide a quarterly Pipeline or project information",
+      "metadata_version": "source-structure-v1",
+      "section_status": "partial",
+      "section_refs": [
+        {
+          "section_id": "08ff77afee05:structure:s1",
+          "label": "1) Duties of Bravatek",
+          "kind": "clause",
+          "page": 1,
+          "start": 1436,
+          "source_heading": "1) Duties of Bravatek",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 1436,
+          "section": null,
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1436,
+          "end": 1796,
+          "section": {
+            "section_id": "08ff77afee05:structure:s1",
+            "label": "1) Duties of Bravatek",
+            "kind": "clause",
+            "page": 1,
+            "start": 1436,
+            "source_heading": "1) Duties of Bravatek",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "08ff77afee05:v2:p1:c1",
+      "contract_id": "08ff77afee05",
+      "page": 1,
+      "section": null,
+      "start": 1446,
+      "end": 2153,
+      "text": "of Bravatek Bravatek agrees to serve as a non-exclusive project sales lead finder for Fazync. In this capacity, Bravatek will use its best efforts to provide the following services to Fazync a. Promote, market and introduce the Products to prospective clients in the government space nationwide. b. Provide a quarterly Pipeline or project information leads report to Fazync a monthly basis which contains a 3-month rolling forecast of potential sales. c. Follow-up on on-going project leads that Fazync actively engaged with or believes is appropriate. d. Provide Fazync with any promotional materials, technical papers, white papers, proposals, etc. prior to publication or delivery to prospective clients.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "08ff77afee05:structure:s1",
+          "label": "1) Duties of Bravatek",
+          "kind": "clause",
+          "page": 1,
+          "start": 1436,
+          "source_heading": "1) Duties of Bravatek",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s2",
+          "label": "c.",
+          "kind": "clause",
+          "page": 1,
+          "start": 1898,
+          "source_heading": "c.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s3",
+          "label": "d.",
+          "kind": "clause",
+          "page": 1,
+          "start": 1999,
+          "source_heading": "d.",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1446,
+          "end": 1898,
+          "section": {
+            "section_id": "08ff77afee05:structure:s1",
+            "label": "1) Duties of Bravatek",
+            "kind": "clause",
+            "page": 1,
+            "start": 1436,
+            "source_heading": "1) Duties of Bravatek",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1898,
+          "end": 1999,
+          "section": {
+            "section_id": "08ff77afee05:structure:s2",
+            "label": "c.",
+            "kind": "clause",
+            "page": 1,
+            "start": 1898,
+            "source_heading": "c.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1999,
+          "end": 2153,
+          "section": {
+            "section_id": "08ff77afee05:structure:s3",
+            "label": "d.",
+            "kind": "clause",
+            "page": 1,
+            "start": 1999,
+            "source_heading": "d.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "08ff77afee05:v2:p2:c2",
+      "contract_id": "08ff77afee05",
+      "page": 2,
+      "section": null,
+      "start": 0,
+      "end": 1481,
+      "text": "2) Duties of Fazync Fazync agrees to use its best efforts to promote and support project lead finding and after-sales support of Bravatek by: a. Listing Bravatek in all appropriate sales and marketing materials as a non-exclusive alliance partner (with focus of government customers) b. Provide timely responses to both technical and administrative questions posed by Bravatek. c. Promote Bravatek’s product and service offerings whenever possible. d. Aid Bravatek in the writing of any technical/marketing/sales documents when requested and participate in mutually-agreed upon sales calls. e. Provide Bravatek with co-branded marketing material that can be emailed or handed to prospective clients. 3) Obligations of the Parties Bravatek and Fazync agree to jointly: a. Develop and implement a joint Product Solution and Application Strategy whereby targeted markets/potential client- types/applications are mutually agreed upon; b. Support each other in all agreed-upon technical, marketing and promotional efforts; c. Develop a joint strategy for developing new product/services/capabilities to mutually benefit both parties; d. Utilize each other as Preferred Vendors for services whenever possible upon mutual agreement. 4) Compensation When custom Products are designed, developed and to be delivered to Bravatek-identified perspective clients, the parties shall agree to a proposed sales price for use during the project in writing prior to the commencement of each project.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "08ff77afee05:structure:s4",
+          "label": "2) Duties of Fazync",
+          "kind": "clause",
+          "page": 2,
+          "start": 0,
+          "source_heading": "2) Duties of Fazync",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s5",
+          "label": "c. Promote Bravatek’s product and service offerings whenever possible.",
+          "kind": "clause",
+          "page": 2,
+          "start": 378,
+          "source_heading": "c. Promote Bravatek’s product and service offerings whenever possible.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s6",
+          "label": "d.",
+          "kind": "clause",
+          "page": 2,
+          "start": 449,
+          "source_heading": "d.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s7",
+          "label": "3) Obligations of the Parties",
+          "kind": "clause",
+          "page": 2,
+          "start": 700,
+          "source_heading": "3) Obligations of the Parties",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s8",
+          "label": "c.",
+          "kind": "clause",
+          "page": 2,
+          "start": 1018,
+          "source_heading": "c.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s9",
+          "label": "d.",
+          "kind": "clause",
+          "page": 2,
+          "start": 1129,
+          "source_heading": "d.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s10",
+          "label": "4) Compensation",
+          "kind": "clause",
+          "page": 2,
+          "start": 1226,
+          "source_heading": "4) Compensation",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 378,
+          "section": {
+            "section_id": "08ff77afee05:structure:s4",
+            "label": "2) Duties of Fazync",
+            "kind": "clause",
+            "page": 2,
+            "start": 0,
+            "source_heading": "2) Duties of Fazync",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 378,
+          "end": 449,
+          "section": {
+            "section_id": "08ff77afee05:structure:s5",
+            "label": "c. Promote Bravatek’s product and service offerings whenever possible.",
+            "kind": "clause",
+            "page": 2,
+            "start": 378,
+            "source_heading": "c. Promote Bravatek’s product and service offerings whenever possible.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 449,
+          "end": 700,
+          "section": {
+            "section_id": "08ff77afee05:structure:s6",
+            "label": "d.",
+            "kind": "clause",
+            "page": 2,
+            "start": 449,
+            "source_heading": "d.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 700,
+          "end": 1018,
+          "section": {
+            "section_id": "08ff77afee05:structure:s7",
+            "label": "3) Obligations of the Parties",
+            "kind": "clause",
+            "page": 2,
+            "start": 700,
+            "source_heading": "3) Obligations of the Parties",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1018,
+          "end": 1129,
+          "section": {
+            "section_id": "08ff77afee05:structure:s8",
+            "label": "c.",
+            "kind": "clause",
+            "page": 2,
+            "start": 1018,
+            "source_heading": "c.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1129,
+          "end": 1226,
+          "section": {
+            "section_id": "08ff77afee05:structure:s9",
+            "label": "d.",
+            "kind": "clause",
+            "page": 2,
+            "start": 1129,
+            "source_heading": "d.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1226,
+          "end": 1481,
+          "section": {
+            "section_id": "08ff77afee05:structure:s10",
+            "label": "4) Compensation",
+            "kind": "clause",
+            "page": 2,
+            "start": 1226,
+            "source_heading": "4) Compensation",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "08ff77afee05:v2:p3:c3",
+      "contract_id": "08ff77afee05",
+      "page": 3,
+      "section": null,
+      "start": 0,
+      "end": 1799,
+      "text": "For any Product or Solution sold to any perspective clients introduced by Bravatek registered with Fazync via email to IHSI’s CEO, Devon Jones, and delivered through Bravatek or a Fazync -designated distribution affiliate(s) or sales channel(s), Bravatek will receive a lead-finder fee, to be mutually discussed and finally decided by Fazync at the range of minimum of 10% to maximum of 20% of project revenue, with an exact fee to be depending upon the overall project sales margin and cost of development and delivery of each project, payable NET 30 days after each client payment on delivered products received at Fazync bank account. 5) Confidentiality “Confidential information” shall mean any and all technical and non-technical information, documents and materials related to client projects of party and products, services and business of each of the parties. Fazync and Bravatek agree to maintain in strict confidence and not to disclose or disseminate, or to use for any purposes other than performance of the projects, the Confidential Information disclosed. The obligation of non-disclosure shall not apply to the following: a. Information at or after such time that is publicly available through no fault of either party b. Information at or after such time that is disclosed to either party by a third party entitled to disclose such information c. Information which is required by law to be disclosed to federal, state or local authorities. 6) Term of Confidentiality For a period of five (5) years after termination of this Agreement, the parties shall treat as confidential all information and take every reasonable precaution and use all reasonable efforts to prevent the unauthorized disclosure of the same. The parties agree to take all steps reasonably necessary and appropriate",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "08ff77afee05:structure:s10",
+          "label": "4) Compensation",
+          "kind": "clause",
+          "page": 2,
+          "start": 1226,
+          "source_heading": "4) Compensation",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s11",
+          "label": "5) Confidentiality",
+          "kind": "clause",
+          "page": 3,
+          "start": 638,
+          "source_heading": "5) Confidentiality",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s12",
+          "label": "c.",
+          "kind": "clause",
+          "page": 3,
+          "start": 1360,
+          "source_heading": "c.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s13",
+          "label": "6) Term of Confidentiality",
+          "kind": "clause",
+          "page": 3,
+          "start": 1456,
+          "source_heading": "6) Term of Confidentiality",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 638,
+          "section": {
+            "section_id": "08ff77afee05:structure:s10",
+            "label": "4) Compensation",
+            "kind": "clause",
+            "page": 2,
+            "start": 1226,
+            "source_heading": "4) Compensation",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 638,
+          "end": 1360,
+          "section": {
+            "section_id": "08ff77afee05:structure:s11",
+            "label": "5) Confidentiality",
+            "kind": "clause",
+            "page": 3,
+            "start": 638,
+            "source_heading": "5) Confidentiality",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1360,
+          "end": 1456,
+          "section": {
+            "section_id": "08ff77afee05:structure:s12",
+            "label": "c.",
+            "kind": "clause",
+            "page": 3,
+            "start": 1360,
+            "source_heading": "c.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1456,
+          "end": 1799,
+          "section": {
+            "section_id": "08ff77afee05:structure:s13",
+            "label": "6) Term of Confidentiality",
+            "kind": "clause",
+            "page": 3,
+            "start": 1456,
+            "source_heading": "6) Term of Confidentiality",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "08ff77afee05:v2:p3:c4",
+      "contract_id": "08ff77afee05",
+      "page": 3,
+      "section": null,
+      "start": 1449,
+      "end": 2434,
+      "text": "ities. 6) Term of Confidentiality For a period of five (5) years after termination of this Agreement, the parties shall treat as confidential all information and take every reasonable precaution and use all reasonable efforts to prevent the unauthorized disclosure of the same. The parties agree to take all steps reasonably necessary and appropriate to ensure that their employees, agents, and/or assistants treat all information as confidential and to ensure that such employees, agents, and/or assistants are familiar with and abide by the terms of this Agreement. 7) Term The term of this Agreement is twelve (12) months from the date hereof, and will be automatically renewed for one (1) additional twelve month period unless either party shall notify the other in writing of its intention not to renew. Such notice must be given ninety (90) days prior to expiration of the original term. This Agreement may also be terminated by either party upon ninety (90) days written notice.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "08ff77afee05:structure:s12",
+          "label": "c.",
+          "kind": "clause",
+          "page": 3,
+          "start": 1360,
+          "source_heading": "c.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s13",
+          "label": "6) Term of Confidentiality",
+          "kind": "clause",
+          "page": 3,
+          "start": 1456,
+          "source_heading": "6) Term of Confidentiality",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s14",
+          "label": "7) Term",
+          "kind": "clause",
+          "page": 3,
+          "start": 2017,
+          "source_heading": "7) Term",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1449,
+          "end": 1456,
+          "section": {
+            "section_id": "08ff77afee05:structure:s12",
+            "label": "c.",
+            "kind": "clause",
+            "page": 3,
+            "start": 1360,
+            "source_heading": "c.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1456,
+          "end": 2017,
+          "section": {
+            "section_id": "08ff77afee05:structure:s13",
+            "label": "6) Term of Confidentiality",
+            "kind": "clause",
+            "page": 3,
+            "start": 1456,
+            "source_heading": "6) Term of Confidentiality",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2017,
+          "end": 2434,
+          "section": {
+            "section_id": "08ff77afee05:structure:s14",
+            "label": "7) Term",
+            "kind": "clause",
+            "page": 3,
+            "start": 2017,
+            "source_heading": "7) Term",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "08ff77afee05:v2:p4:c5",
+      "contract_id": "08ff77afee05",
+      "page": 4,
+      "section": null,
+      "start": 0,
+      "end": 1727,
+      "text": "8) Notices Any notices required under this Agreement shall be delivered to: Bravatek Technologies, Inc. 2028 E. Ben White Blvd. Unit #240-2835 Austin, Texas 78741 Fazync, Inc. 2376 Gold River dr. Ranch Cordova, CA 95670 9) Governing Law This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas. 10) Indemnification Fazync shall indemnify Bravatek, its directors, officers and employees, for any and all damages, costs, expenses, and other liabilities, including reasonable attorney’s fees and court costs incurred in connection with any third-party claim, action or proceeding arising from the negligence or intentional misconduct of Fazync or breach of Fazync of any of its obligations under this Agreement. Bravatek shall indemnify Fazync, its directors, officers and employees, for any and all damages, costs, expenses, and other liabilities, including reasonable attorney’s fees and court costs, incurred in connection with any third-party claim, action or proceeding arising from the negligence or intentional misconduct of Bravatek or breach of Bravatek of any of its obligations under this Agreement. 11) Modifications No changes or modifications of this Agreement or any of its terms shall be deemed effective unless in writing and executed by the parties hereto. 12) Assignment This Agreement shall not be assignable by either party without the prior written consent of the other party. 13) Entire Agreement This Agreement represents the complete and entire understanding between the parties regarding the subject matter hereof and supersedes all prior negotiations, representations, or agreements, either written or oral, regarding this subject matter.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "08ff77afee05:structure:s15",
+          "label": "8) Notices",
+          "kind": "clause",
+          "page": 4,
+          "start": 0,
+          "source_heading": "8) Notices",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s16",
+          "label": "9) Governing Law",
+          "kind": "clause",
+          "page": 4,
+          "start": 220,
+          "source_heading": "9) Governing Law",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s17",
+          "label": "10) Indemnification",
+          "kind": "clause",
+          "page": 4,
+          "start": 360,
+          "source_heading": "10) Indemnification",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s18",
+          "label": "11) Modifications",
+          "kind": "clause",
+          "page": 4,
+          "start": 1173,
+          "source_heading": "11) Modifications",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s19",
+          "label": "12) Assignment",
+          "kind": "clause",
+          "page": 4,
+          "start": 1337,
+          "source_heading": "12) Assignment",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "08ff77afee05:structure:s20",
+          "label": "13) Entire Agreement",
+          "kind": "clause",
+          "page": 4,
+          "start": 1461,
+          "source_heading": "13) Entire Agreement",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 220,
+          "section": {
+            "section_id": "08ff77afee05:structure:s15",
+            "label": "8) Notices",
+            "kind": "clause",
+            "page": 4,
+            "start": 0,
+            "source_heading": "8) Notices",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 220,
+          "end": 360,
+          "section": {
+            "section_id": "08ff77afee05:structure:s16",
+            "label": "9) Governing Law",
+            "kind": "clause",
+            "page": 4,
+            "start": 220,
+            "source_heading": "9) Governing Law",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 360,
+          "end": 1173,
+          "section": {
+            "section_id": "08ff77afee05:structure:s17",
+            "label": "10) Indemnification",
+            "kind": "clause",
+            "page": 4,
+            "start": 360,
+            "source_heading": "10) Indemnification",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1173,
+          "end": 1337,
+          "section": {
+            "section_id": "08ff77afee05:structure:s18",
+            "label": "11) Modifications",
+            "kind": "clause",
+            "page": 4,
+            "start": 1173,
+            "source_heading": "11) Modifications",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1337,
+          "end": 1461,
+          "section": {
+            "section_id": "08ff77afee05:structure:s19",
+            "label": "12) Assignment",
+            "kind": "clause",
+            "page": 4,
+            "start": 1337,
+            "source_heading": "12) Assignment",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1461,
+          "end": 1727,
+          "section": {
+            "section_id": "08ff77afee05:structure:s20",
+            "label": "13) Entire Agreement",
+            "kind": "clause",
+            "page": 4,
+            "start": 1461,
+            "source_heading": "13) Entire Agreement",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "08ff77afee05:v2:p5:c6",
+      "contract_id": "08ff77afee05",
+      "page": 5,
+      "section": "13) Entire Agreement",
+      "start": 0,
+      "end": 283,
+      "text": "This Agreement shall not be considered accepted, approved or otherwise effective until signed by the appropriate parties. Bravatek Technologies, Inc. Fazync LLC By: By: Name: Thomas A. Cellucci Name: Devon Jones Title: CEO Title: Manager Date: January 10, 2018 Date: January 10, 2018",
+      "metadata_version": "source-structure-v1",
+      "section_status": "single_section",
+      "section_refs": [
+        {
+          "section_id": "08ff77afee05:structure:s20",
+          "label": "13) Entire Agreement",
+          "kind": "clause",
+          "page": 4,
+          "start": 1461,
+          "source_heading": "13) Entire Agreement",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 283,
+          "section": {
+            "section_id": "08ff77afee05:structure:s20",
+            "label": "13) Entire Agreement",
+            "kind": "clause",
+            "page": 4,
+            "start": 1461,
+            "source_heading": "13) Entire Agreement",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": true
+        }
+      ]
+    }
+  ]
+}

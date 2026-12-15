@@ -1,0 +1,1186 @@
+{
+  "metadata_version": "source-structure-v1",
+  "contract_id": "15c6ad275774",
+  "document_sha256": "efbc9ae8acbdbba7fb92b6a0c5f561925e08a0e92d6906591b21c39f9935e4aa",
+  "frozen_v2_nonnull_single_section": 1,
+  "pages": [
+    {
+      "page": 1,
+      "text": "EXHIBIT 10.15 CO-BRANDING AGREEMENT This Agreement is made this 21st day of January 2003 by and between Lucent Technologies Inc., a Delaware corporation having a principal place of business at 600 Mountain Avenue, Murray Hill, New Jersey 07974 (\"Lucent\") and mPhase Technologies Inc., a New Jersey corporation located at 587 Connecticut Avenue, Norwalk, Connecticut 068545 (\"mPhase\") (each individually, \"a Party\" and, collectively, \"the Parties\"}. WHEREAS, mPhase wishes to use the Lucent Technologies name and Logo and the slogan TECHNOLOGY BY LUCENT TECHNOLOGIES on printed circuit boards, product packaging and in printed marketing materials (\"Approved Uses\") in connection with its multi-access product (the \"Goods\") and Lucent wishes to permit mPhase to do so. NOW THEREFORE, the Parties, for good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, agree as follows: 1. mPhase may apply only the exact logo shown on Schedule A of this Agreement (the \"Lucent Co-Branding Logo\"} in Approved Uses for mPhase's Goods. 2. mPhase agrees to abide by the guidelines appearing on Schedule B of this Agreement specifying the dimensions, requirements and specifications, and the review process related to use of the Lucent Co-Branding Logo. mPhase understands that these guidelines may be updated from time to time and agrees to abide by those updates as well as the guidelines provided herein. 3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the sole judgment of Lucent, may adversely affect Lucent's rights to the mark shown on Schedule A or the marks and names LUCENT, LUCENT TECHNOLOGIES or LUCENT INNOVATION RING DESIGN, Lucent may upon written notification to mPhase, terminate this Agreement. 4. mPhase agrees that it acquires no rights to the Lucent Co-Branding Logo nor to the marks LUCENT, LUCENT TECHNOLOGIES or LUCENT INNOVATION RING DESIGN, by its use and that any use of the Lucent Co-Branding Logo by mPhase inures to the benefit of Lucent. 5. mPhase agrees not to adopt any designation which is confusingly similar to the Lucent Co-Branding Logo or Lucent's marks LUCENT, LUCENT TECHNOLOGIES or LUCENT INNOVATION RING DESIGN. Any attempt to do so shall be a breach of this Agreement and Lucent may terminate this Agreement without notice in the event of such a breach. 6. This Agreement shall terminate in the event of a significant change in the management or ownership of mPhase or in the event mPhase is the subject of any bankruptcy proceedings. 7. Lucent is generally aware of the current quality of mPhase's Goods. mPhase agrees to maintain the quality of its Goods associated with the Lucent Co-Branding Logo to a level of quality comparable to the current quality of their Goods. 8. If Lucent determines that mPhase's Goods are no longer maintained at the current level of quality, Lucent shall so notify mPhase, in writing, and Lucent shall have the right to terminate this Agreement. 9. mPhase agrees to allow Lucent to inspect the Approved Uses bearing the Lucent Co-Branding Logo, to ensure that those uses reviewed and approved pursuant to the procedure set forth in Schedule B continue to be in compliance with the terms of this Agreement. 10. In the event that mPhase becomes aware of any unauthorized use of the Lucent Co-Branding Logo or other Lucent marks by third parties, mPhase agrees to promptly notify Lucent and to cooperate fully, at Lucent's expense, in any enforcement of Lucent's rights against such third Source: MPHASE TECHNOLOGIES INC, 10-K, 9/11/2003",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "exhibit",
+          "label": "EXHIBIT 10.15 CO-BRANDING AGREEMENT",
+          "source_heading": "EXHIBIT 10.15 CO-BRANDING AGREEMENT"
+        },
+        {
+          "start": 912,
+          "kind": "clause",
+          "label": "1. mPhase may apply only the exact logo shown on Schedule A of this",
+          "source_heading": "1. mPhase may apply only the exact logo shown on Schedule A of this"
+        },
+        {
+          "start": 1059,
+          "kind": "clause",
+          "label": "2.",
+          "source_heading": "2."
+        },
+        {
+          "start": 1429,
+          "kind": "clause",
+          "label": "3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the",
+          "source_heading": "3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the"
+        },
+        {
+          "start": 1755,
+          "kind": "clause",
+          "label": "4.",
+          "source_heading": "4."
+        },
+        {
+          "start": 2011,
+          "kind": "clause",
+          "label": "5.",
+          "source_heading": "5."
+        },
+        {
+          "start": 2340,
+          "kind": "clause",
+          "label": "6.",
+          "source_heading": "6."
+        },
+        {
+          "start": 2521,
+          "kind": "clause",
+          "label": "7. Lucent is generally aware of the current quality of mPhase's Goods.",
+          "source_heading": "7. Lucent is generally aware of the current quality of mPhase's Goods."
+        },
+        {
+          "start": 2759,
+          "kind": "clause",
+          "label": "8. If Lucent determines that mPhase's Goods are no longer maintained at",
+          "source_heading": "8. If Lucent determines that mPhase's Goods are no longer maintained at"
+        },
+        {
+          "start": 2965,
+          "kind": "clause",
+          "label": "9.",
+          "source_heading": "9."
+        },
+        {
+          "start": 3225,
+          "kind": "clause",
+          "label": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+          "source_heading": "10. In the event that mPhase becomes aware of any unauthorized use of the"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 912,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s1",
+            "label": "EXHIBIT 10.15 CO-BRANDING AGREEMENT",
+            "kind": "exhibit",
+            "page": 1,
+            "start": 0,
+            "source_heading": "EXHIBIT 10.15 CO-BRANDING AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 912,
+          "end": 1059,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s2",
+            "label": "1. mPhase may apply only the exact logo shown on Schedule A of this",
+            "kind": "clause",
+            "page": 1,
+            "start": 912,
+            "source_heading": "1. mPhase may apply only the exact logo shown on Schedule A of this",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1059,
+          "end": 1429,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s3",
+            "label": "2.",
+            "kind": "clause",
+            "page": 1,
+            "start": 1059,
+            "source_heading": "2.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1429,
+          "end": 1755,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s4",
+            "label": "3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the",
+            "kind": "clause",
+            "page": 1,
+            "start": 1429,
+            "source_heading": "3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1755,
+          "end": 2011,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s5",
+            "label": "4.",
+            "kind": "clause",
+            "page": 1,
+            "start": 1755,
+            "source_heading": "4.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2011,
+          "end": 2340,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s6",
+            "label": "5.",
+            "kind": "clause",
+            "page": 1,
+            "start": 2011,
+            "source_heading": "5.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2340,
+          "end": 2521,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s7",
+            "label": "6.",
+            "kind": "clause",
+            "page": 1,
+            "start": 2340,
+            "source_heading": "6.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2521,
+          "end": 2759,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s8",
+            "label": "7. Lucent is generally aware of the current quality of mPhase's Goods.",
+            "kind": "clause",
+            "page": 1,
+            "start": 2521,
+            "source_heading": "7. Lucent is generally aware of the current quality of mPhase's Goods.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2759,
+          "end": 2965,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s9",
+            "label": "8. If Lucent determines that mPhase's Goods are no longer maintained at",
+            "kind": "clause",
+            "page": 1,
+            "start": 2759,
+            "source_heading": "8. If Lucent determines that mPhase's Goods are no longer maintained at",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2965,
+          "end": 3225,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s10",
+            "label": "9.",
+            "kind": "clause",
+            "page": 1,
+            "start": 2965,
+            "source_heading": "9.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 3225,
+          "end": 3553,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s11",
+            "label": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+            "kind": "clause",
+            "page": 1,
+            "start": 3225,
+            "source_heading": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "text": "parties. Nothing contained in this paragraph shall be construed to require Lucent to enforce any rights against third parties or to restrict Lucent's rights to license or consent to such third parties' use of the Lucent Co-Branding Logo or any other Lucent marks. 11. The Term of this Agreement will commence on the date above, and shall continue for a term of one (1) year. mPhase shall have the right to annually renew this agreement for a period of one year upon each annual expiration with the written consent of Lucent, which written consent shall not be unreasonably withheld. Either party wishing to terminate the Agreement must give written notice to the other party at least thirty (30) days prior to the desired date of termination. 12. Upon termination of this Agreement, mPhase shall immediately cease use of the Lucent Co-Branding Logo, provided, however, that mPhase shall have no obligation to remove such Co-Branding Logo from any Goods sold prior to the date of such termination. -2- 13. Neither Party shall be liable to the other for special, incidental, or consequential damages, even if such Party has been advised of the possibility of such damages. 14. This Agreement shall not be assigned by mPhase without the prior written consent of Lucent. 15. The validity, construction and performance of this Agreement shall be governed by the laws of the State of New York. 16. This Agreement, including the Schedules and Addenda hereto, constitutes the entire Agreement between the Parties concerning the subject matter hereof and supersedes all proposals, oral or written, all negotiations, conversations, and/or discussions between the Parties relating to this Agreement and all past courses of dealing or industry customs. IN WITNESS WHEREOF, the Parties by their duly authorized representatives, have executed this Agreement on the respective dates indicated below. Lucent Technologies Inc. mPhase, Inc. By: /s/ D. Laurence Padilla By: /s/ Ron Durando ----------------------- ---------------------- D. Laurence Padilla Ron Durando President - Chief Executive Officer Intellectual Property Business Date: 1/28/03 Date: 01/21/03 ----------------------- ---------------------- -3- Schedule A ---------- ------------------ Technology By [graphic] Lucent Technologies ------------------ -4- Source: MPHASE TECHNOLOGIES INC, 10-K, 9/11/2003",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 264,
+          "kind": "clause",
+          "label": "11.",
+          "source_heading": "11."
+        },
+        {
+          "start": 743,
+          "kind": "clause",
+          "label": "12.",
+          "source_heading": "12."
+        },
+        {
+          "start": 1001,
+          "kind": "clause",
+          "label": "13.",
+          "source_heading": "13."
+        },
+        {
+          "start": 1171,
+          "kind": "clause",
+          "label": "14.",
+          "source_heading": "14."
+        },
+        {
+          "start": 1267,
+          "kind": "clause",
+          "label": "15.",
+          "source_heading": "15."
+        },
+        {
+          "start": 1388,
+          "kind": "clause",
+          "label": "16. This Agreement, including the Schedules and Addenda hereto, constitutes",
+          "source_heading": "16. This Agreement, including the Schedules and Addenda hereto, constitutes"
+        },
+        {
+          "start": 1741,
+          "kind": "boundary",
+          "label": null,
+          "source_heading": null
+        },
+        {
+          "start": 2018,
+          "kind": "clause",
+          "label": "D. Laurence Padilla Ron Durando",
+          "source_heading": "D. Laurence Padilla Ron Durando"
+        },
+        {
+          "start": 2197,
+          "kind": "schedule",
+          "label": "Schedule A",
+          "source_heading": "Schedule A"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 264,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s11",
+            "label": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+            "kind": "clause",
+            "page": 1,
+            "start": 3225,
+            "source_heading": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 264,
+          "end": 743,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s12",
+            "label": "11.",
+            "kind": "clause",
+            "page": 2,
+            "start": 264,
+            "source_heading": "11.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 743,
+          "end": 1001,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s13",
+            "label": "12.",
+            "kind": "clause",
+            "page": 2,
+            "start": 743,
+            "source_heading": "12.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1001,
+          "end": 1171,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s14",
+            "label": "13.",
+            "kind": "clause",
+            "page": 2,
+            "start": 1001,
+            "source_heading": "13.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1171,
+          "end": 1267,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s15",
+            "label": "14.",
+            "kind": "clause",
+            "page": 2,
+            "start": 1171,
+            "source_heading": "14.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1267,
+          "end": 1388,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s16",
+            "label": "15.",
+            "kind": "clause",
+            "page": 2,
+            "start": 1267,
+            "source_heading": "15.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1388,
+          "end": 1741,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s17",
+            "label": "16. This Agreement, including the Schedules and Addenda hereto, constitutes",
+            "kind": "clause",
+            "page": 2,
+            "start": 1388,
+            "source_heading": "16. This Agreement, including the Schedules and Addenda hereto, constitutes",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1741,
+          "end": 2018,
+          "section_ref": null,
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2018,
+          "end": 2197,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s18",
+            "label": "D. Laurence Padilla Ron Durando",
+            "kind": "clause",
+            "page": 2,
+            "start": 2018,
+            "source_heading": "D. Laurence Padilla Ron Durando",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2197,
+          "end": 2353,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s19",
+            "label": "Schedule A",
+            "kind": "schedule",
+            "page": 2,
+            "start": 2197,
+            "source_heading": "Schedule A",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Schedule B ---------- Co-Branding Guidelines Control Specifications o Consistent with our guidelines, 'Bell Labs Innovations' from the Lucent Logo can never appear on co-branded offers. o The 2-logos of each company can never be combined to form a compositE logo or suggest the \"two company's\" are part of one company. o Our Logo must always maintain a staging of 1/2 the diameter of the Innovation Ring of clearspace. o The Lucent Logo may be reproduced in black or with the Innovation Ring in Lucent Red with black type. o The Lucent co-branding Art shown in Schedule A above may not be altered in any way from the form in which it is provided to mPhase by Lucent Technologies. o Since our mark is prominent, it is important that a form of each new or initial use of the Lucent Co-Branding Logo be reviewed individually prior to implementation. Although mPhase may receive Co-branding approval for one application, it has not been granted 'blanket use' of the Co-Branding Logo or the Lucent Marks on all other applications. o Samples of each new or initial use of the Lucent Co-Branding Logo should be sent to Corporate Identity, Lucent Technologies, Attn: Bob Cort, Room 3A 405, 600 Mountain Avenue, Murray Hill, NJ 07974-0636; and to Lucent Technologies Inc., Attn: Trademarks & Copyrights, Room 2F 181, 600 Mountain Avenue, Murray Hill, NJ 07974-0636 for approval prior to any use of the materials. -5- Source: MPHASE TECHNOLOGIES INC, 10-K, 9/11/2003",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "schedule",
+          "label": "Schedule B",
+          "source_heading": "Schedule B"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 1456,
+          "section_ref": {
+            "section_id": "15c6ad275774:structure:s20",
+            "label": "Schedule B",
+            "kind": "schedule",
+            "page": 3,
+            "start": 0,
+            "source_heading": "Schedule B",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "15c6ad275774:v2:p1:c0",
+      "contract_id": "15c6ad275774",
+      "page": 1,
+      "section": null,
+      "start": 0,
+      "end": 1798,
+      "text": "EXHIBIT 10.15 CO-BRANDING AGREEMENT This Agreement is made this 21st day of January 2003 by and between Lucent Technologies Inc., a Delaware corporation having a principal place of business at 600 Mountain Avenue, Murray Hill, New Jersey 07974 (\"Lucent\") and mPhase Technologies Inc., a New Jersey corporation located at 587 Connecticut Avenue, Norwalk, Connecticut 068545 (\"mPhase\") (each individually, \"a Party\" and, collectively, \"the Parties\"}. WHEREAS, mPhase wishes to use the Lucent Technologies name and Logo and the slogan TECHNOLOGY BY LUCENT TECHNOLOGIES on printed circuit boards, product packaging and in printed marketing materials (\"Approved Uses\") in connection with its multi-access product (the \"Goods\") and Lucent wishes to permit mPhase to do so. NOW THEREFORE, the Parties, for good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, agree as follows: 1. mPhase may apply only the exact logo shown on Schedule A of this Agreement (the \"Lucent Co-Branding Logo\"} in Approved Uses for mPhase's Goods. 2. mPhase agrees to abide by the guidelines appearing on Schedule B of this Agreement specifying the dimensions, requirements and specifications, and the review process related to use of the Lucent Co-Branding Logo. mPhase understands that these guidelines may be updated from time to time and agrees to abide by those updates as well as the guidelines provided herein. 3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the sole judgment of Lucent, may adversely affect Lucent's rights to the mark shown on Schedule A or the marks and names LUCENT, LUCENT TECHNOLOGIES or LUCENT INNOVATION RING DESIGN, Lucent may upon written notification to mPhase, terminate this Agreement. 4. mPhase agrees that it acquires no rights",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "15c6ad275774:structure:s1",
+          "label": "EXHIBIT 10.15 CO-BRANDING AGREEMENT",
+          "kind": "exhibit",
+          "page": 1,
+          "start": 0,
+          "source_heading": "EXHIBIT 10.15 CO-BRANDING AGREEMENT",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "15c6ad275774:structure:s2",
+          "label": "1. mPhase may apply only the exact logo shown on Schedule A of this",
+          "kind": "clause",
+          "page": 1,
+          "start": 912,
+          "source_heading": "1. mPhase may apply only the exact logo shown on Schedule A of this",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s3",
+          "label": "2.",
+          "kind": "clause",
+          "page": 1,
+          "start": 1059,
+          "source_heading": "2.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s4",
+          "label": "3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the",
+          "kind": "clause",
+          "page": 1,
+          "start": 1429,
+          "source_heading": "3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s5",
+          "label": "4.",
+          "kind": "clause",
+          "page": 1,
+          "start": 1755,
+          "source_heading": "4.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 912,
+          "section": {
+            "section_id": "15c6ad275774:structure:s1",
+            "label": "EXHIBIT 10.15 CO-BRANDING AGREEMENT",
+            "kind": "exhibit",
+            "page": 1,
+            "start": 0,
+            "source_heading": "EXHIBIT 10.15 CO-BRANDING AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 912,
+          "end": 1059,
+          "section": {
+            "section_id": "15c6ad275774:structure:s2",
+            "label": "1. mPhase may apply only the exact logo shown on Schedule A of this",
+            "kind": "clause",
+            "page": 1,
+            "start": 912,
+            "source_heading": "1. mPhase may apply only the exact logo shown on Schedule A of this",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1059,
+          "end": 1429,
+          "section": {
+            "section_id": "15c6ad275774:structure:s3",
+            "label": "2.",
+            "kind": "clause",
+            "page": 1,
+            "start": 1059,
+            "source_heading": "2.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1429,
+          "end": 1755,
+          "section": {
+            "section_id": "15c6ad275774:structure:s4",
+            "label": "3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the",
+            "kind": "clause",
+            "page": 1,
+            "start": 1429,
+            "source_heading": "3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1755,
+          "end": 1798,
+          "section": {
+            "section_id": "15c6ad275774:structure:s5",
+            "label": "4.",
+            "kind": "clause",
+            "page": 1,
+            "start": 1755,
+            "source_heading": "4.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "15c6ad275774:v2:p1:c1",
+      "contract_id": "15c6ad275774",
+      "page": 1,
+      "section": null,
+      "start": 1448,
+      "end": 3246,
+      "text": "t mPhase's use of the Lucent Co-Branding Logo, in the sole judgment of Lucent, may adversely affect Lucent's rights to the mark shown on Schedule A or the marks and names LUCENT, LUCENT TECHNOLOGIES or LUCENT INNOVATION RING DESIGN, Lucent may upon written notification to mPhase, terminate this Agreement. 4. mPhase agrees that it acquires no rights to the Lucent Co-Branding Logo nor to the marks LUCENT, LUCENT TECHNOLOGIES or LUCENT INNOVATION RING DESIGN, by its use and that any use of the Lucent Co-Branding Logo by mPhase inures to the benefit of Lucent. 5. mPhase agrees not to adopt any designation which is confusingly similar to the Lucent Co-Branding Logo or Lucent's marks LUCENT, LUCENT TECHNOLOGIES or LUCENT INNOVATION RING DESIGN. Any attempt to do so shall be a breach of this Agreement and Lucent may terminate this Agreement without notice in the event of such a breach. 6. This Agreement shall terminate in the event of a significant change in the management or ownership of mPhase or in the event mPhase is the subject of any bankruptcy proceedings. 7. Lucent is generally aware of the current quality of mPhase's Goods. mPhase agrees to maintain the quality of its Goods associated with the Lucent Co-Branding Logo to a level of quality comparable to the current quality of their Goods. 8. If Lucent determines that mPhase's Goods are no longer maintained at the current level of quality, Lucent shall so notify mPhase, in writing, and Lucent shall have the right to terminate this Agreement. 9. mPhase agrees to allow Lucent to inspect the Approved Uses bearing the Lucent Co-Branding Logo, to ensure that those uses reviewed and approved pursuant to the procedure set forth in Schedule B continue to be in compliance with the terms of this Agreement. 10. In the event that",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "15c6ad275774:structure:s4",
+          "label": "3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the",
+          "kind": "clause",
+          "page": 1,
+          "start": 1429,
+          "source_heading": "3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s5",
+          "label": "4.",
+          "kind": "clause",
+          "page": 1,
+          "start": 1755,
+          "source_heading": "4.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s6",
+          "label": "5.",
+          "kind": "clause",
+          "page": 1,
+          "start": 2011,
+          "source_heading": "5.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s7",
+          "label": "6.",
+          "kind": "clause",
+          "page": 1,
+          "start": 2340,
+          "source_heading": "6.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s8",
+          "label": "7. Lucent is generally aware of the current quality of mPhase's Goods.",
+          "kind": "clause",
+          "page": 1,
+          "start": 2521,
+          "source_heading": "7. Lucent is generally aware of the current quality of mPhase's Goods.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s9",
+          "label": "8. If Lucent determines that mPhase's Goods are no longer maintained at",
+          "kind": "clause",
+          "page": 1,
+          "start": 2759,
+          "source_heading": "8. If Lucent determines that mPhase's Goods are no longer maintained at",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s10",
+          "label": "9.",
+          "kind": "clause",
+          "page": 1,
+          "start": 2965,
+          "source_heading": "9.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s11",
+          "label": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+          "kind": "clause",
+          "page": 1,
+          "start": 3225,
+          "source_heading": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1448,
+          "end": 1755,
+          "section": {
+            "section_id": "15c6ad275774:structure:s4",
+            "label": "3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the",
+            "kind": "clause",
+            "page": 1,
+            "start": 1429,
+            "source_heading": "3. In the event that mPhase's use of the Lucent Co-Branding Logo, in the",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1755,
+          "end": 2011,
+          "section": {
+            "section_id": "15c6ad275774:structure:s5",
+            "label": "4.",
+            "kind": "clause",
+            "page": 1,
+            "start": 1755,
+            "source_heading": "4.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2011,
+          "end": 2340,
+          "section": {
+            "section_id": "15c6ad275774:structure:s6",
+            "label": "5.",
+            "kind": "clause",
+            "page": 1,
+            "start": 2011,
+            "source_heading": "5.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2340,
+          "end": 2521,
+          "section": {
+            "section_id": "15c6ad275774:structure:s7",
+            "label": "6.",
+            "kind": "clause",
+            "page": 1,
+            "start": 2340,
+            "source_heading": "6.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2521,
+          "end": 2759,
+          "section": {
+            "section_id": "15c6ad275774:structure:s8",
+            "label": "7. Lucent is generally aware of the current quality of mPhase's Goods.",
+            "kind": "clause",
+            "page": 1,
+            "start": 2521,
+            "source_heading": "7. Lucent is generally aware of the current quality of mPhase's Goods.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2759,
+          "end": 2965,
+          "section": {
+            "section_id": "15c6ad275774:structure:s9",
+            "label": "8. If Lucent determines that mPhase's Goods are no longer maintained at",
+            "kind": "clause",
+            "page": 1,
+            "start": 2759,
+            "source_heading": "8. If Lucent determines that mPhase's Goods are no longer maintained at",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2965,
+          "end": 3225,
+          "section": {
+            "section_id": "15c6ad275774:structure:s10",
+            "label": "9.",
+            "kind": "clause",
+            "page": 1,
+            "start": 2965,
+            "source_heading": "9.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 3225,
+          "end": 3246,
+          "section": {
+            "section_id": "15c6ad275774:structure:s11",
+            "label": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+            "kind": "clause",
+            "page": 1,
+            "start": 3225,
+            "source_heading": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "15c6ad275774:v2:p1:c2",
+      "contract_id": "15c6ad275774",
+      "page": 1,
+      "section": null,
+      "start": 2896,
+      "end": 3553,
+      "text": "riting, and Lucent shall have the right to terminate this Agreement. 9. mPhase agrees to allow Lucent to inspect the Approved Uses bearing the Lucent Co-Branding Logo, to ensure that those uses reviewed and approved pursuant to the procedure set forth in Schedule B continue to be in compliance with the terms of this Agreement. 10. In the event that mPhase becomes aware of any unauthorized use of the Lucent Co-Branding Logo or other Lucent marks by third parties, mPhase agrees to promptly notify Lucent and to cooperate fully, at Lucent's expense, in any enforcement of Lucent's rights against such third Source: MPHASE TECHNOLOGIES INC, 10-K, 9/11/2003",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "15c6ad275774:structure:s9",
+          "label": "8. If Lucent determines that mPhase's Goods are no longer maintained at",
+          "kind": "clause",
+          "page": 1,
+          "start": 2759,
+          "source_heading": "8. If Lucent determines that mPhase's Goods are no longer maintained at",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s10",
+          "label": "9.",
+          "kind": "clause",
+          "page": 1,
+          "start": 2965,
+          "source_heading": "9.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s11",
+          "label": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+          "kind": "clause",
+          "page": 1,
+          "start": 3225,
+          "source_heading": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 2896,
+          "end": 2965,
+          "section": {
+            "section_id": "15c6ad275774:structure:s9",
+            "label": "8. If Lucent determines that mPhase's Goods are no longer maintained at",
+            "kind": "clause",
+            "page": 1,
+            "start": 2759,
+            "source_heading": "8. If Lucent determines that mPhase's Goods are no longer maintained at",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2965,
+          "end": 3225,
+          "section": {
+            "section_id": "15c6ad275774:structure:s10",
+            "label": "9.",
+            "kind": "clause",
+            "page": 1,
+            "start": 2965,
+            "source_heading": "9.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 3225,
+          "end": 3553,
+          "section": {
+            "section_id": "15c6ad275774:structure:s11",
+            "label": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+            "kind": "clause",
+            "page": 1,
+            "start": 3225,
+            "source_heading": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "15c6ad275774:v2:p2:c3",
+      "contract_id": "15c6ad275774",
+      "page": 2,
+      "section": null,
+      "start": 0,
+      "end": 1797,
+      "text": "parties. Nothing contained in this paragraph shall be construed to require Lucent to enforce any rights against third parties or to restrict Lucent's rights to license or consent to such third parties' use of the Lucent Co-Branding Logo or any other Lucent marks. 11. The Term of this Agreement will commence on the date above, and shall continue for a term of one (1) year. mPhase shall have the right to annually renew this agreement for a period of one year upon each annual expiration with the written consent of Lucent, which written consent shall not be unreasonably withheld. Either party wishing to terminate the Agreement must give written notice to the other party at least thirty (30) days prior to the desired date of termination. 12. Upon termination of this Agreement, mPhase shall immediately cease use of the Lucent Co-Branding Logo, provided, however, that mPhase shall have no obligation to remove such Co-Branding Logo from any Goods sold prior to the date of such termination. -2- 13. Neither Party shall be liable to the other for special, incidental, or consequential damages, even if such Party has been advised of the possibility of such damages. 14. This Agreement shall not be assigned by mPhase without the prior written consent of Lucent. 15. The validity, construction and performance of this Agreement shall be governed by the laws of the State of New York. 16. This Agreement, including the Schedules and Addenda hereto, constitutes the entire Agreement between the Parties concerning the subject matter hereof and supersedes all proposals, oral or written, all negotiations, conversations, and/or discussions between the Parties relating to this Agreement and all past courses of dealing or industry customs. IN WITNESS WHEREOF, the Parties by their duly authorized",
+      "metadata_version": "source-structure-v1",
+      "section_status": "partial",
+      "section_refs": [
+        {
+          "section_id": "15c6ad275774:structure:s11",
+          "label": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+          "kind": "clause",
+          "page": 1,
+          "start": 3225,
+          "source_heading": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s12",
+          "label": "11.",
+          "kind": "clause",
+          "page": 2,
+          "start": 264,
+          "source_heading": "11.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s13",
+          "label": "12.",
+          "kind": "clause",
+          "page": 2,
+          "start": 743,
+          "source_heading": "12.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s14",
+          "label": "13.",
+          "kind": "clause",
+          "page": 2,
+          "start": 1001,
+          "source_heading": "13.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s15",
+          "label": "14.",
+          "kind": "clause",
+          "page": 2,
+          "start": 1171,
+          "source_heading": "14.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s16",
+          "label": "15.",
+          "kind": "clause",
+          "page": 2,
+          "start": 1267,
+          "source_heading": "15.",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s17",
+          "label": "16. This Agreement, including the Schedules and Addenda hereto, constitutes",
+          "kind": "clause",
+          "page": 2,
+          "start": 1388,
+          "source_heading": "16. This Agreement, including the Schedules and Addenda hereto, constitutes",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 264,
+          "section": {
+            "section_id": "15c6ad275774:structure:s11",
+            "label": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+            "kind": "clause",
+            "page": 1,
+            "start": 3225,
+            "source_heading": "10. In the event that mPhase becomes aware of any unauthorized use of the",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 264,
+          "end": 743,
+          "section": {
+            "section_id": "15c6ad275774:structure:s12",
+            "label": "11.",
+            "kind": "clause",
+            "page": 2,
+            "start": 264,
+            "source_heading": "11.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 743,
+          "end": 1001,
+          "section": {
+            "section_id": "15c6ad275774:structure:s13",
+            "label": "12.",
+            "kind": "clause",
+            "page": 2,
+            "start": 743,
+            "source_heading": "12.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1001,
+          "end": 1171,
+          "section": {
+            "section_id": "15c6ad275774:structure:s14",
+            "label": "13.",
+            "kind": "clause",
+            "page": 2,
+            "start": 1001,
+            "source_heading": "13.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1171,
+          "end": 1267,
+          "section": {
+            "section_id": "15c6ad275774:structure:s15",
+            "label": "14.",
+            "kind": "clause",
+            "page": 2,
+            "start": 1171,
+            "source_heading": "14.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1267,
+          "end": 1388,
+          "section": {
+            "section_id": "15c6ad275774:structure:s16",
+            "label": "15.",
+            "kind": "clause",
+            "page": 2,
+            "start": 1267,
+            "source_heading": "15.",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1388,
+          "end": 1741,
+          "section": {
+            "section_id": "15c6ad275774:structure:s17",
+            "label": "16. This Agreement, including the Schedules and Addenda hereto, constitutes",
+            "kind": "clause",
+            "page": 2,
+            "start": 1388,
+            "source_heading": "16. This Agreement, including the Schedules and Addenda hereto, constitutes",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1741,
+          "end": 1797,
+          "section": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "15c6ad275774:v2:p2:c4",
+      "contract_id": "15c6ad275774",
+      "page": 2,
+      "section": null,
+      "start": 1447,
+      "end": 2353,
+      "text": "eto, constitutes the entire Agreement between the Parties concerning the subject matter hereof and supersedes all proposals, oral or written, all negotiations, conversations, and/or discussions between the Parties relating to this Agreement and all past courses of dealing or industry customs. IN WITNESS WHEREOF, the Parties by their duly authorized representatives, have executed this Agreement on the respective dates indicated below. Lucent Technologies Inc. mPhase, Inc. By: /s/ D. Laurence Padilla By: /s/ Ron Durando ----------------------- ---------------------- D. Laurence Padilla Ron Durando President - Chief Executive Officer Intellectual Property Business Date: 1/28/03 Date: 01/21/03 ----------------------- ---------------------- -3- Schedule A ---------- ------------------ Technology By [graphic] Lucent Technologies ------------------ -4- Source: MPHASE TECHNOLOGIES INC, 10-K, 9/11/2003",
+      "metadata_version": "source-structure-v1",
+      "section_status": "partial",
+      "section_refs": [
+        {
+          "section_id": "15c6ad275774:structure:s17",
+          "label": "16. This Agreement, including the Schedules and Addenda hereto, constitutes",
+          "kind": "clause",
+          "page": 2,
+          "start": 1388,
+          "source_heading": "16. This Agreement, including the Schedules and Addenda hereto, constitutes",
+          "parent_section_id": "15c6ad275774:structure:s1"
+        },
+        {
+          "section_id": "15c6ad275774:structure:s18",
+          "label": "D. Laurence Padilla Ron Durando",
+          "kind": "clause",
+          "page": 2,
+          "start": 2018,
+          "source_heading": "D. Laurence Padilla Ron Durando",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "15c6ad275774:structure:s19",
+          "label": "Schedule A",
+          "kind": "schedule",
+          "page": 2,
+          "start": 2197,
+          "source_heading": "Schedule A",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1447,
+          "end": 1741,
+          "section": {
+            "section_id": "15c6ad275774:structure:s17",
+            "label": "16. This Agreement, including the Schedules and Addenda hereto, constitutes",
+            "kind": "clause",
+            "page": 2,
+            "start": 1388,
+            "source_heading": "16. This Agreement, including the Schedules and Addenda hereto, constitutes",
+            "parent_section_id": "15c6ad275774:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1741,
+          "end": 2018,
+          "section": null,
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2018,
+          "end": 2197,
+          "section": {
+            "section_id": "15c6ad275774:structure:s18",
+            "label": "D. Laurence Padilla Ron Durando",
+            "kind": "clause",
+            "page": 2,
+            "start": 2018,
+            "source_heading": "D. Laurence Padilla Ron Durando",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2197,
+          "end": 2353,
+          "section": {
+            "section_id": "15c6ad275774:structure:s19",
+            "label": "Schedule A",
+            "kind": "schedule",
+            "page": 2,
+            "start": 2197,
+            "source_heading": "Schedule A",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "15c6ad275774:v2:p3:c5",
+      "contract_id": "15c6ad275774",
+      "page": 3,
+      "section": "Schedule B",
+      "start": 0,
+      "end": 1456,
+      "text": "Schedule B ---------- Co-Branding Guidelines Control Specifications o Consistent with our guidelines, 'Bell Labs Innovations' from the Lucent Logo can never appear on co-branded offers. o The 2-logos of each company can never be combined to form a compositE logo or suggest the \"two company's\" are part of one company. o Our Logo must always maintain a staging of 1/2 the diameter of the Innovation Ring of clearspace. o The Lucent Logo may be reproduced in black or with the Innovation Ring in Lucent Red with black type. o The Lucent co-branding Art shown in Schedule A above may not be altered in any way from the form in which it is provided to mPhase by Lucent Technologies. o Since our mark is prominent, it is important that a form of each new or initial use of the Lucent Co-Branding Logo be reviewed individually prior to implementation. Although mPhase may receive Co-branding approval for one application, it has not been granted 'blanket use' of the Co-Branding Logo or the Lucent Marks on all other applications. o Samples of each new or initial use of the Lucent Co-Branding Logo should be sent to Corporate Identity, Lucent Technologies, Attn: Bob Cort, Room 3A 405, 600 Mountain Avenue, Murray Hill, NJ 07974-0636; and to Lucent Technologies Inc., Attn: Trademarks & Copyrights, Room 2F 181, 600 Mountain Avenue, Murray Hill, NJ 07974-0636 for approval prior to any use of the materials. -5- Source: MPHASE TECHNOLOGIES INC, 10-K, 9/11/2003",
+      "metadata_version": "source-structure-v1",
+      "section_status": "single_section",
+      "section_refs": [
+        {
+          "section_id": "15c6ad275774:structure:s20",
+          "label": "Schedule B",
+          "kind": "schedule",
+          "page": 3,
+          "start": 0,
+          "source_heading": "Schedule B",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 1456,
+          "section": {
+            "section_id": "15c6ad275774:structure:s20",
+            "label": "Schedule B",
+            "kind": "schedule",
+            "page": 3,
+            "start": 0,
+            "source_heading": "Schedule B",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    }
+  ]
+}

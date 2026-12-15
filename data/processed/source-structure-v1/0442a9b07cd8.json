@@ -1,0 +1,4412 @@
+{
+  "metadata_version": "source-structure-v1",
+  "contract_id": "0442a9b07cd8",
+  "document_sha256": "5f679aa2b1aa06cdca4afb1e171cb4f1cbeb45fbeb116d52d6f1b23d31df1533",
+  "frozen_v2_nonnull_single_section": 5,
+  "pages": [
+    {
+      "page": 1,
+      "text": "Exhibit 10.1 JOINT VENTURE AGREEMENT BETWEEN NOVO INTEGRATED SCIENCES INC. (“NVOS”) AND HARVEST GOLD FARMS INC. (“HGF”) FOR THE DEVELOPMENT, MANAGEMENT AND OPERATION OF HEMP FARMING AND MEDICINAL CROPS",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "exhibit",
+          "label": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+          "source_heading": "Exhibit 10.1 JOINT VENTURE AGREEMENT"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 201,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s1",
+            "label": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+            "kind": "exhibit",
+            "page": 1,
+            "start": 0,
+            "source_heading": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "text": "JOINT VENTURE AGREEMENT Dated as of December 19, 2019 This Joint Venture Agreement (the “Agreement”) is entered into between Novo Integrated Sciences Inc., a Nevada Corporation with offices located at 11120 NE 2nd Street, Suite 200, Bellevue, Washington 98004, U.S.A (herein referred to as “NVOS”) and Harvest Gold Farms Inc., a corporation organized under the laws of New Brunswick, Canada with offices located at 866 E. H. Daigle Blvd, Grand Falls, New Brunswick, E3Z 3E8, Canada (herein referred to as “HGF”). NVOS and HGF may be referred to herein collectively as the “Parties” and separately as a “Party.” RECEITALS WHEREAS, NVOS is willing to assist in development, assist in management and purchase biomass resulting from open field farming for health-related cash crops, in particular medicinal cannabis and industrial hemp; WHEREAS, NVOS is willing to develop and construct processing facilities as well as finished goods manufacturing and packaging facilities; WHEREAS, NVOS is willing to provide the Joint Venture access to its distribution pathways established either directly or indirectly through NVOS or its wholly or partially owned subsidiaries; WHEREAS, NVOS is willing to establish reasonable commercial cost bases to product processing and packaging ensuring a profitable and fully transparent Joint Venture; WHEREAS, NVOS is willing to utilize all applicable HGF tools and offerings for the purposes of developing a fully comprehensive North American business platform; WHEREAS, HGF is willing to work towards a mutually acceptable Joint Venture; WHEREAS, HGF is willing to engage to its fullest potential in the licencing, employment harvesting, legal right consulting, business development within its geographical jurisdiction; WHEREAS, HGF is willing assist in transport and distribution of raw and finished goods in both domestic and international jurisdictions; WHEREAS, HGF is willing to provide certified biomass to the JV on pre-determined, mutually agreed price per acre and participate on a net revenue split of products offered to market directly or indirectly through NVOS channels; NOW THEREFORE, the Parties agree to sign this Agreement for the purposes of developing, managing and arranging medicinal farming projects involving hemp and cannabis cash crops (hereinafter referred to as the “Primary Project”) under the following terms set out in this Agreement for the noted project (herein, referred to as the “Primary Contract”).",
+      "page_kind": "text_page",
+      "markers": [],
+      "spans": [
+        {
+          "start": 0,
+          "end": 2466,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s1",
+            "label": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+            "kind": "exhibit",
+            "page": 1,
+            "start": 0,
+            "source_heading": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": true
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "ARTICLE 1 - DEFINITIONS AND INTERPRETATION 1.1 For the purposes of this Agreement, unless the context otherwise requires, the following terms shall have the respective meanings set forth below and grammatical variations of such terms shall have corresponding meanings: (a) “Action” means any legal action, suit, claim, investigation, hearing or proceeding, including any audit, claim or assessment for Taxes or otherwise. (b) “Agreement” means this Joint Venture Agreement, dated December 19, 2019. (c) “Company” means the Joint Venture entity which will be registered and incorporated in a Canadian jurisdiction with its operating name as Novo Earth Therapeutics Inc. (d) “Cost” means cost of goods sold as defined in the financials of the Primary Project. (e) “Effective Date” is the date of the most recent final signature on this Agreement. (f) “EPC” means engineering, procurement, construction contracts. (g) “HFG” means Harvest Gold Farms Inc. (h) “Joint Venture” means a business arrangement where NVOS and HGF have agreed to pool their resources for the purpose of the Primary Project. (i) “Law” means any domestic or foreign, federal, state, provincial, municipal or local law, statute, ordinance, code, rule, or regulation having the force of law. (j) “NHL” means Novo Healthnet Limited. (k) “NVOS” means Novo Integrated Sciences Inc. (l) “Parties” means collectively, Harvest Gold Farms Inc. and Novo Integrated Sciences Inc. (m) “Party” identifies, separately, either Harvest Gold Farms Inc. or Novo Integrated Sciences Inc. (n) “Primary Contract” means the terms set out in this agreement for the Primary Project. (o) “Primary Project” means this agreement that outlines the development, management and arranging of medicinal farming projects involving hemp and cannabis cash crops. (p) “Tax(es)” means any federal, state, provincial, local or foreign tax, charge, fee, levy, custom, duty, deficiency, or other assessment of any kind or nature imposed by any Taxing Authority (including any income (net or gross), gross receipts, profits, windfall profit, sales, use, goods and services, ad valorem, franchise, license, withholding, employment, social security, workers compensation, unemployment compensation, employment, payroll, transfer, excise, import, real property, personal property, intangible property, occupancy, recording, minimum, alternative minimum, environmental or estimated tax), including any liability therefor as a transferee (including under Section 6901 of the Code or similar provision of applicable Law) or successor, as a result of Treasury Regulation Section 1.1502-6 or similar provision of applicable Law or as a result of any Tax sharing, indemnification or similar agreement, together with any interest, penalty, additions to tax or additional amount imposed with respect thereto.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "article",
+          "label": "ARTICLE 1 - DEFINITIONS AND INTERPRETATION",
+          "source_heading": "ARTICLE 1 - DEFINITIONS AND INTERPRETATION"
+        },
+        {
+          "start": 43,
+          "kind": "clause",
+          "label": "1.1",
+          "source_heading": "1.1"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s2",
+            "label": "ARTICLE 1 - DEFINITIONS AND INTERPRETATION",
+            "kind": "article",
+            "page": 3,
+            "start": 0,
+            "source_heading": "ARTICLE 1 - DEFINITIONS AND INTERPRETATION",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 43,
+          "end": 2825,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s3",
+            "label": "1.1",
+            "kind": "clause",
+            "page": 3,
+            "start": 43,
+            "source_heading": "1.1",
+            "parent_section_id": "0442a9b07cd8:structure:s2"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "(q) “Taxing Authority” means the Internal Revenue Service, the Canada Revenue Agency and any other Authority responsible for the collection, assessment or imposition of any Tax or the administration of any Law relating to any Tax. (r) “Tax Return” means any return, information return, declaration, claim for refund or credit, report or any similar statement, and any amendment thereto, including any attached schedule and supporting information, whether on a separate, consolidated, combined, unitary or other basis, that is filed or required to be filed with any Taxing Authority in connection with the determination, assessment, collection or payment of a Tax or the administration of any Law relating to any Tax. 1.2 Interpretive Provisions. Unless the express context otherwise requires: (a) the words “hereof,” “herein,” and “hereunder” and words of similar import, when used in this Agreement, shall refer to this Agreement as a whole and not to any particular provision of this Agreement; (b) terms defined in the singular shall have a comparable meaning when used in the plural, and vice versa; (c) references herein to a specific Section, Subsection, Recital, Schedule or Exhibit shall refer, respectively, to Sections, Subsections, Recitals, Schedules or Exhibits of this Agreement; (d) wherever the word “include,” “includes,” or “including” is used in this Agreement, it shall be deemed to be followed by the words “without limitation”; (e) references herein to any gender shall include each other gender; (f) references herein to any contract or agreement (including this Agreement) mean such contract or agreement as amended, supplemented or modified from time to time in accordance with the terms thereof; (g) with respect to the determination of any period of time, the word “from” means “from and including” and the words “to” and “until” each means “to and including”; (h) references herein to any Law or any license mean such Law or license as amended, modified, codified, reenacted, supplemented or superseded in whole or in part, and in effect from time to time; and (i) references herein to any Law shall be deemed also to refer to all rules and regulations promulgated thereunder.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 717,
+          "kind": "clause",
+          "label": "1.2 Interpretive Provisions",
+          "source_heading": "1.2 Interpretive Provisions"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 717,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s3",
+            "label": "1.1",
+            "kind": "clause",
+            "page": 3,
+            "start": 43,
+            "source_heading": "1.1",
+            "parent_section_id": "0442a9b07cd8:structure:s2"
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 717,
+          "end": 2204,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s4",
+            "label": "1.2 Interpretive Provisions",
+            "kind": "clause",
+            "page": 4,
+            "start": 717,
+            "source_heading": "1.2 Interpretive Provisions",
+            "parent_section_id": "0442a9b07cd8:structure:s2"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "ARTICLE 2 - ENTERPRISE NAME 2.1 The Joint Venture has been registered and incorporated in a Canadian jurisdiction mutually acceptable to both parties and will be referred to as the “Company”, the Company shall have all the liabilities of the project in relation to finance and operation with HGF having no liability in relation to the project. ARTICLE 3 - RELATIONSHIP OF PARTIES 3.1 The parties will work in a Joint Venture relationship with NVOS providing the development and operation of the project including sales and HGF providing the land, farming expertise, biomass and necessary approvals for the development of the agricultural project. ARTICLE 4 - OFFICE LOCATION 4.1 The Company shall have an office in the NVOS head office location as well as an office on the Primary Project location and if necessary, offices in international jurisdictions for the purpose of sales and promotion. ARTICLE 5 - START UP CAPITAL AND CONTRIBUTIONS 5.1 Each of the Parties shall contribute to the start-up as follows: 5.1.1 NVOS ● Complete and finalize a business plan and layout plans, a detailed procurement project binder and an implementation and roll-out plan. ● Make arrangements for construction and financing options of any facilities required for the profitable farming of medicinal crops or related facilities. ● Direct project finance model and selection of EPC and management service providers. ● Arrange for product purchase contracts. 5.1.2 HGF ● Will provide the land and approvals for greenhouse (if necessary), open field farming and other facilities as required. ● Arrange for all required titled land for greenhouses and outdoor agriculture platforms. ● Arrange for all building permits, environmental approvals and HGF internal approvals including confirmation of tax-free Company status for the duration of the proposal (if possible). ● Provide elite farming expertise for the purposes of maximizing potential profits, inclusive of harvesting techniques and process flow and engineering. ARTICLE 6 - HGF AND NVOS COMMITMENTS SCHEDULE 6.1 Upon execution of the proposal, HGF will provide necessary documentation for all land intended for use in the Primary Project including beneficial owners, addresses, and parcel size.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "article",
+          "label": "ARTICLE 2 - ENTERPRISE NAME",
+          "source_heading": "ARTICLE 2 - ENTERPRISE NAME"
+        },
+        {
+          "start": 28,
+          "kind": "clause",
+          "label": "2.1",
+          "source_heading": "2.1"
+        },
+        {
+          "start": 344,
+          "kind": "article",
+          "label": "ARTICLE 3 - RELATIONSHIP OF PARTIES",
+          "source_heading": "ARTICLE 3 - RELATIONSHIP OF PARTIES"
+        },
+        {
+          "start": 380,
+          "kind": "clause",
+          "label": "3.1",
+          "source_heading": "3.1"
+        },
+        {
+          "start": 647,
+          "kind": "article",
+          "label": "ARTICLE 4 - OFFICE LOCATION",
+          "source_heading": "ARTICLE 4 - OFFICE LOCATION"
+        },
+        {
+          "start": 675,
+          "kind": "clause",
+          "label": "4.1",
+          "source_heading": "4.1"
+        },
+        {
+          "start": 895,
+          "kind": "article",
+          "label": "ARTICLE 5 - START UP CAPITAL AND CONTRIBUTIONS",
+          "source_heading": "ARTICLE 5 - START UP CAPITAL AND CONTRIBUTIONS"
+        },
+        {
+          "start": 942,
+          "kind": "clause",
+          "label": "5.1",
+          "source_heading": "5.1"
+        },
+        {
+          "start": 1011,
+          "kind": "clause",
+          "label": "5.1.1 NVOS",
+          "source_heading": "5.1.1 NVOS"
+        },
+        {
+          "start": 1442,
+          "kind": "clause",
+          "label": "5.1.2 HGF",
+          "source_heading": "5.1.2 HGF"
+        },
+        {
+          "start": 2002,
+          "kind": "article",
+          "label": "ARTICLE 6 - HGF AND NVOS COMMITMENTS SCHEDULE",
+          "source_heading": "ARTICLE 6 - HGF AND NVOS COMMITMENTS SCHEDULE"
+        },
+        {
+          "start": 2048,
+          "kind": "clause",
+          "label": "6.1",
+          "source_heading": "6.1"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s5",
+            "label": "ARTICLE 2 - ENTERPRISE NAME",
+            "kind": "article",
+            "page": 5,
+            "start": 0,
+            "source_heading": "ARTICLE 2 - ENTERPRISE NAME",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 28,
+          "end": 344,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s6",
+            "label": "2.1",
+            "kind": "clause",
+            "page": 5,
+            "start": 28,
+            "source_heading": "2.1",
+            "parent_section_id": "0442a9b07cd8:structure:s5"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 344,
+          "end": 380,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s7",
+            "label": "ARTICLE 3 - RELATIONSHIP OF PARTIES",
+            "kind": "article",
+            "page": 5,
+            "start": 344,
+            "source_heading": "ARTICLE 3 - RELATIONSHIP OF PARTIES",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 380,
+          "end": 647,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s8",
+            "label": "3.1",
+            "kind": "clause",
+            "page": 5,
+            "start": 380,
+            "source_heading": "3.1",
+            "parent_section_id": "0442a9b07cd8:structure:s7"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 647,
+          "end": 675,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s9",
+            "label": "ARTICLE 4 - OFFICE LOCATION",
+            "kind": "article",
+            "page": 5,
+            "start": 647,
+            "source_heading": "ARTICLE 4 - OFFICE LOCATION",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 675,
+          "end": 895,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s10",
+            "label": "4.1",
+            "kind": "clause",
+            "page": 5,
+            "start": 675,
+            "source_heading": "4.1",
+            "parent_section_id": "0442a9b07cd8:structure:s9"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 895,
+          "end": 942,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s11",
+            "label": "ARTICLE 5 - START UP CAPITAL AND CONTRIBUTIONS",
+            "kind": "article",
+            "page": 5,
+            "start": 895,
+            "source_heading": "ARTICLE 5 - START UP CAPITAL AND CONTRIBUTIONS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 942,
+          "end": 1011,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s12",
+            "label": "5.1",
+            "kind": "clause",
+            "page": 5,
+            "start": 942,
+            "source_heading": "5.1",
+            "parent_section_id": "0442a9b07cd8:structure:s11"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1011,
+          "end": 1442,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s13",
+            "label": "5.1.1 NVOS",
+            "kind": "clause",
+            "page": 5,
+            "start": 1011,
+            "source_heading": "5.1.1 NVOS",
+            "parent_section_id": "0442a9b07cd8:structure:s11"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1442,
+          "end": 2002,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s14",
+            "label": "5.1.2 HGF",
+            "kind": "clause",
+            "page": 5,
+            "start": 1442,
+            "source_heading": "5.1.2 HGF",
+            "parent_section_id": "0442a9b07cd8:structure:s11"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2002,
+          "end": 2048,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s15",
+            "label": "ARTICLE 6 - HGF AND NVOS COMMITMENTS SCHEDULE",
+            "kind": "article",
+            "page": 5,
+            "start": 2002,
+            "source_heading": "ARTICLE 6 - HGF AND NVOS COMMITMENTS SCHEDULE",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2048,
+          "end": 2234,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s16",
+            "label": "6.1",
+            "kind": "clause",
+            "page": 5,
+            "start": 2048,
+            "source_heading": "6.1",
+            "parent_section_id": "0442a9b07cd8:structure:s15"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "6.2 Upon execution of the proposal, HGF will provide necessary documentation (allocated land) required for the completion of the construction and management package. 6.3 Harvesting schedule occurs as dictated by determined cash crop selection. Accompanying cash flow projections will be completed upon binding buyer contract receipt. ARTICLE 7 - PRINCIPLE AND LINE OF CREDIT RETURNS 7.1 Priority is given to all debt service requirements with principle pay-back schedule adherence based on cash flow actual conditions. Distribution to Parties as per agreement on a “last to issue” basis. ARTICLE 8 - TERM OF AGREEMENT 8.1 The initial term of this Agreement shall, unless sooner terminated by consent of all parties, expires in five (5) years from the date of Effective Date. NVOS and HGF may renew the Agreement within two (2) years of the expiry of the initial term upon mutual understanding. 8.2 It is understood that a subsequent renewal of a five (5) year term will be negotiated in good faith and shall carry terms very close to the original Agreement. 8.3 Both parties may enter into buyout negotiations with the other Party on terms agreeable to both Parties. ARTICLE 9 - OBLIGATIONS OF NVOS 9.1 To maintain all financial records of the Company and provide quarterly and annual reporting to all Company stakeholders. All records are kept under US GAAP compliance standards. 9.2 Assign and direct operational staff from onset to agreement termination. 9.3 To remunerate HGF on the basis of thirty percent (30%) of net Company income basis on an annual basis commencing 12 months after the first full 12-month revenue period. 9.4 To purchase product from the Company at a price of cost plus five percent (5%). 9.5 To issue two (2) million NVOS common stock upon successful target of twenty-five million dollars ($25M) of net profit achieved by the Company each fiscal year. NVOS common stock will be delivered to HGF via Novo Healthnet Limited (“NHL”) exchangeable preferred shares. All parties understand NVOS is a U.S. reporting publicly traded corporation and that any NVOS common shares issued, from exchanging the NHL exchangeable preferred shares, will be provided under the guiding U.S. rules and regulations. Furthermore, all parties understand these shares will carry the same rights and conditions, with no special terms or conditions, as all NVOS common shares authorized for issue under the companies’ Nevada Articles of Incorporation. Any NVOS common stock issued to HGF, on or after the date hereof, is subject to pro-rata adjustment in the event that NVOS shall, prior to the issuance date, approve any forward stock split, reverse stock split or other capitalization re-structure.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "6.2",
+          "source_heading": "6.2"
+        },
+        {
+          "start": 166,
+          "kind": "clause",
+          "label": "6.3 Harvesting schedule occurs as dictated by determined cash crop selection",
+          "source_heading": "6.3 Harvesting schedule occurs as dictated by determined cash crop selection"
+        },
+        {
+          "start": 334,
+          "kind": "article",
+          "label": "ARTICLE 7 - PRINCIPLE AND LINE OF CREDIT RETURNS",
+          "source_heading": "ARTICLE 7 - PRINCIPLE AND LINE OF CREDIT RETURNS"
+        },
+        {
+          "start": 383,
+          "kind": "clause",
+          "label": "7.1",
+          "source_heading": "7.1"
+        },
+        {
+          "start": 588,
+          "kind": "article",
+          "label": "ARTICLE 8 - TERM OF AGREEMENT",
+          "source_heading": "ARTICLE 8 - TERM OF AGREEMENT"
+        },
+        {
+          "start": 618,
+          "kind": "clause",
+          "label": "8.1",
+          "source_heading": "8.1"
+        },
+        {
+          "start": 894,
+          "kind": "clause",
+          "label": "8.2",
+          "source_heading": "8.2"
+        },
+        {
+          "start": 1058,
+          "kind": "clause",
+          "label": "8.3",
+          "source_heading": "8.3"
+        },
+        {
+          "start": 1167,
+          "kind": "article",
+          "label": "ARTICLE 9 - OBLIGATIONS OF NVOS",
+          "source_heading": "ARTICLE 9 - OBLIGATIONS OF NVOS"
+        },
+        {
+          "start": 1199,
+          "kind": "clause",
+          "label": "9.1",
+          "source_heading": "9.1"
+        },
+        {
+          "start": 1381,
+          "kind": "clause",
+          "label": "9.2 Assign and direct operational staff from onset to agreement termination.",
+          "source_heading": "9.2 Assign and direct operational staff from onset to agreement termination."
+        },
+        {
+          "start": 1458,
+          "kind": "clause",
+          "label": "9.3",
+          "source_heading": "9.3"
+        },
+        {
+          "start": 1631,
+          "kind": "clause",
+          "label": "9.4",
+          "source_heading": "9.4"
+        },
+        {
+          "start": 1715,
+          "kind": "clause",
+          "label": "9.5",
+          "source_heading": "9.5"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 166,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s17",
+            "label": "6.2",
+            "kind": "clause",
+            "page": 6,
+            "start": 0,
+            "source_heading": "6.2",
+            "parent_section_id": "0442a9b07cd8:structure:s15"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 166,
+          "end": 334,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s18",
+            "label": "6.3 Harvesting schedule occurs as dictated by determined cash crop selection",
+            "kind": "clause",
+            "page": 6,
+            "start": 166,
+            "source_heading": "6.3 Harvesting schedule occurs as dictated by determined cash crop selection",
+            "parent_section_id": "0442a9b07cd8:structure:s15"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 334,
+          "end": 383,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s19",
+            "label": "ARTICLE 7 - PRINCIPLE AND LINE OF CREDIT RETURNS",
+            "kind": "article",
+            "page": 6,
+            "start": 334,
+            "source_heading": "ARTICLE 7 - PRINCIPLE AND LINE OF CREDIT RETURNS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 383,
+          "end": 588,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s20",
+            "label": "7.1",
+            "kind": "clause",
+            "page": 6,
+            "start": 383,
+            "source_heading": "7.1",
+            "parent_section_id": "0442a9b07cd8:structure:s19"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 588,
+          "end": 618,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s21",
+            "label": "ARTICLE 8 - TERM OF AGREEMENT",
+            "kind": "article",
+            "page": 6,
+            "start": 588,
+            "source_heading": "ARTICLE 8 - TERM OF AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 618,
+          "end": 894,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s22",
+            "label": "8.1",
+            "kind": "clause",
+            "page": 6,
+            "start": 618,
+            "source_heading": "8.1",
+            "parent_section_id": "0442a9b07cd8:structure:s21"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 894,
+          "end": 1058,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s23",
+            "label": "8.2",
+            "kind": "clause",
+            "page": 6,
+            "start": 894,
+            "source_heading": "8.2",
+            "parent_section_id": "0442a9b07cd8:structure:s21"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1058,
+          "end": 1167,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s24",
+            "label": "8.3",
+            "kind": "clause",
+            "page": 6,
+            "start": 1058,
+            "source_heading": "8.3",
+            "parent_section_id": "0442a9b07cd8:structure:s21"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1167,
+          "end": 1199,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s25",
+            "label": "ARTICLE 9 - OBLIGATIONS OF NVOS",
+            "kind": "article",
+            "page": 6,
+            "start": 1167,
+            "source_heading": "ARTICLE 9 - OBLIGATIONS OF NVOS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1199,
+          "end": 1381,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s26",
+            "label": "9.1",
+            "kind": "clause",
+            "page": 6,
+            "start": 1199,
+            "source_heading": "9.1",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1381,
+          "end": 1458,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s27",
+            "label": "9.2 Assign and direct operational staff from onset to agreement termination.",
+            "kind": "clause",
+            "page": 6,
+            "start": 1381,
+            "source_heading": "9.2 Assign and direct operational staff from onset to agreement termination.",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1458,
+          "end": 1631,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s28",
+            "label": "9.3",
+            "kind": "clause",
+            "page": 6,
+            "start": 1458,
+            "source_heading": "9.3",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1631,
+          "end": 1715,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s29",
+            "label": "9.4",
+            "kind": "clause",
+            "page": 6,
+            "start": 1631,
+            "source_heading": "9.4",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1715,
+          "end": 2701,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s30",
+            "label": "9.5",
+            "kind": "clause",
+            "page": 6,
+            "start": 1715,
+            "source_heading": "9.5",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "ARTICLE 10 - OBLIGATIONS OF HGF 10.1 To assist the Company in any way deemed necessary by the Company in the marketing and sales of all cash crops associated to the Primary Project both domestically and internationally. 10.2 To maintain positive relations with agencies (government and environmental) ensuring continuing land use and development. 10.3 To promote and maintain positive public relations activities ensuring positive Company public opinion. 10.4 To grow medicinal agriculture crop at the highest standard, subject to independent third party biomass testing. 10.5 To grow in the most profitable manner while maintaining the standards of excellence required to maintain elite status. 10.6 To provide a minimum of seven thousand (7000) acres for the Primary Project to be identified by each individual lot, including size, and its placement in the annual rotation as per SCHEDULE A. ARTICLE 11 - MANAGEMENT PERSONNEL 11.1 All staffing, including but not limited to, management, specialized or general labor requirements for farming will be the sole responsibility of HGF. ARTICLE 12 - DIVIDEND DISTRIBUTIONS 12.1 The distribution will be based on NVOS audited review and will be made within three months of annual considerations on the basis of a seventy percent (70%) of net profit to NVOS and thirty percent (30%) of net profit to HGF. 12.2 The distribution will be based on NVOS audited review and will be made within three months of annual considerations. ARTICLE 13 - CURRENCY 13.1 Except where otherwise expressly provided, all amounts of monies referenced are in US dollars. ARTICLE 14 - BANKING AND ACCOUNTING 14.1 The Company will have a segregated bank account controlled by NVOS for general operating expenses and a segregated investment account for passive short-term secured investments. ARTICLE 15 - FINANCIAL STATEMENTS 15.1 The Company will prepare quarterly statements for review by the Parties, released on the 15th day of each subsequent quarter.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "article",
+          "label": "ARTICLE 10 - OBLIGATIONS OF HGF",
+          "source_heading": "ARTICLE 10 - OBLIGATIONS OF HGF"
+        },
+        {
+          "start": 32,
+          "kind": "clause",
+          "label": "10.1",
+          "source_heading": "10.1"
+        },
+        {
+          "start": 220,
+          "kind": "clause",
+          "label": "10.2",
+          "source_heading": "10.2"
+        },
+        {
+          "start": 347,
+          "kind": "clause",
+          "label": "10.3",
+          "source_heading": "10.3"
+        },
+        {
+          "start": 455,
+          "kind": "clause",
+          "label": "10.4",
+          "source_heading": "10.4"
+        },
+        {
+          "start": 572,
+          "kind": "clause",
+          "label": "10.5",
+          "source_heading": "10.5"
+        },
+        {
+          "start": 696,
+          "kind": "clause",
+          "label": "10.6",
+          "source_heading": "10.6"
+        },
+        {
+          "start": 894,
+          "kind": "article",
+          "label": "ARTICLE 11 - MANAGEMENT PERSONNEL",
+          "source_heading": "ARTICLE 11 - MANAGEMENT PERSONNEL"
+        },
+        {
+          "start": 928,
+          "kind": "clause",
+          "label": "11.1",
+          "source_heading": "11.1"
+        },
+        {
+          "start": 1083,
+          "kind": "article",
+          "label": "ARTICLE 12 - DIVIDEND DISTRIBUTIONS",
+          "source_heading": "ARTICLE 12 - DIVIDEND DISTRIBUTIONS"
+        },
+        {
+          "start": 1119,
+          "kind": "clause",
+          "label": "12.1",
+          "source_heading": "12.1"
+        },
+        {
+          "start": 1349,
+          "kind": "clause",
+          "label": "12.2",
+          "source_heading": "12.2"
+        },
+        {
+          "start": 1471,
+          "kind": "article",
+          "label": "ARTICLE 13 - CURRENCY",
+          "source_heading": "ARTICLE 13 - CURRENCY"
+        },
+        {
+          "start": 1493,
+          "kind": "clause",
+          "label": "13.1",
+          "source_heading": "13.1"
+        },
+        {
+          "start": 1593,
+          "kind": "article",
+          "label": "ARTICLE 14 - BANKING AND ACCOUNTING",
+          "source_heading": "ARTICLE 14 - BANKING AND ACCOUNTING"
+        },
+        {
+          "start": 1629,
+          "kind": "clause",
+          "label": "14.1",
+          "source_heading": "14.1"
+        },
+        {
+          "start": 1812,
+          "kind": "article",
+          "label": "ARTICLE 15 - FINANCIAL STATEMENTS",
+          "source_heading": "ARTICLE 15 - FINANCIAL STATEMENTS"
+        },
+        {
+          "start": 1846,
+          "kind": "clause",
+          "label": "15.1",
+          "source_heading": "15.1"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s31",
+            "label": "ARTICLE 10 - OBLIGATIONS OF HGF",
+            "kind": "article",
+            "page": 7,
+            "start": 0,
+            "source_heading": "ARTICLE 10 - OBLIGATIONS OF HGF",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 32,
+          "end": 220,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s32",
+            "label": "10.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 32,
+            "source_heading": "10.1",
+            "parent_section_id": "0442a9b07cd8:structure:s31"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 220,
+          "end": 347,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s33",
+            "label": "10.2",
+            "kind": "clause",
+            "page": 7,
+            "start": 220,
+            "source_heading": "10.2",
+            "parent_section_id": "0442a9b07cd8:structure:s31"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 347,
+          "end": 455,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s34",
+            "label": "10.3",
+            "kind": "clause",
+            "page": 7,
+            "start": 347,
+            "source_heading": "10.3",
+            "parent_section_id": "0442a9b07cd8:structure:s31"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 455,
+          "end": 572,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s35",
+            "label": "10.4",
+            "kind": "clause",
+            "page": 7,
+            "start": 455,
+            "source_heading": "10.4",
+            "parent_section_id": "0442a9b07cd8:structure:s31"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 572,
+          "end": 696,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s36",
+            "label": "10.5",
+            "kind": "clause",
+            "page": 7,
+            "start": 572,
+            "source_heading": "10.5",
+            "parent_section_id": "0442a9b07cd8:structure:s31"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 696,
+          "end": 894,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s37",
+            "label": "10.6",
+            "kind": "clause",
+            "page": 7,
+            "start": 696,
+            "source_heading": "10.6",
+            "parent_section_id": "0442a9b07cd8:structure:s31"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 894,
+          "end": 928,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s38",
+            "label": "ARTICLE 11 - MANAGEMENT PERSONNEL",
+            "kind": "article",
+            "page": 7,
+            "start": 894,
+            "source_heading": "ARTICLE 11 - MANAGEMENT PERSONNEL",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 928,
+          "end": 1083,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s39",
+            "label": "11.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 928,
+            "source_heading": "11.1",
+            "parent_section_id": "0442a9b07cd8:structure:s38"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1083,
+          "end": 1119,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s40",
+            "label": "ARTICLE 12 - DIVIDEND DISTRIBUTIONS",
+            "kind": "article",
+            "page": 7,
+            "start": 1083,
+            "source_heading": "ARTICLE 12 - DIVIDEND DISTRIBUTIONS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1119,
+          "end": 1349,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s41",
+            "label": "12.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 1119,
+            "source_heading": "12.1",
+            "parent_section_id": "0442a9b07cd8:structure:s40"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1349,
+          "end": 1471,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s42",
+            "label": "12.2",
+            "kind": "clause",
+            "page": 7,
+            "start": 1349,
+            "source_heading": "12.2",
+            "parent_section_id": "0442a9b07cd8:structure:s40"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1471,
+          "end": 1493,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s43",
+            "label": "ARTICLE 13 - CURRENCY",
+            "kind": "article",
+            "page": 7,
+            "start": 1471,
+            "source_heading": "ARTICLE 13 - CURRENCY",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1493,
+          "end": 1593,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s44",
+            "label": "13.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 1493,
+            "source_heading": "13.1",
+            "parent_section_id": "0442a9b07cd8:structure:s43"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1593,
+          "end": 1629,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s45",
+            "label": "ARTICLE 14 - BANKING AND ACCOUNTING",
+            "kind": "article",
+            "page": 7,
+            "start": 1593,
+            "source_heading": "ARTICLE 14 - BANKING AND ACCOUNTING",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1629,
+          "end": 1812,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s46",
+            "label": "14.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 1629,
+            "source_heading": "14.1",
+            "parent_section_id": "0442a9b07cd8:structure:s45"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1812,
+          "end": 1846,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s47",
+            "label": "ARTICLE 15 - FINANCIAL STATEMENTS",
+            "kind": "article",
+            "page": 7,
+            "start": 1812,
+            "source_heading": "ARTICLE 15 - FINANCIAL STATEMENTS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1846,
+          "end": 1976,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s48",
+            "label": "15.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 1846,
+            "source_heading": "15.1",
+            "parent_section_id": "0442a9b07cd8:structure:s47"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "15.2 The Company’s audited annual filing will be prepared in accordance to NVOS requirements for the purposes of consolidation on a US GAAP accounting basis. 15.3 The Company’s fiscal year is September 1 through August 31. ARTICLE 16 - TAXES 16.1 The Company will ensure timely remittance of all tax liabilities and ensure specific adherence to any specific tax considerations. HGF will ensure maximum tax reduction and where possible elimination of any tax consideration. ARTICLE 17 - PRESERVATION OF RECORDS 17.1 All company records will be kept for a minimum of five (5) years unless otherwise required by federal or provincial law. ARTICLE 18 - ASSIGNMENT BY NVOS 18.1 During the term of this agreement NVOS shall have the right to assign, transfer or sell all or part of its interest in the agreement upon the terms and conditions herein, subject only to prior written notice to HGF. ARTICLE 19 - ASSIGNMENT BY HGF 19.1 During the term of this agreement HGF shall have the right, upon written approval of NVOS, to assign, transfer or sell all or part of their interest in this agreement. ARTICLE 20 - BEST EFFORTS 20.1 NVOS and HGF covenant and agree to make their best efforts to fully develop the Primary Projects as well as all projects associated to this agreement as per this agreement at all times faithfully, honestly and diligently perform or cause to be performed their obligations hereunder and to continuously exert best efforts to promote and enhance the business and in that regards they hereby covenant and agree, so long as this Agreement shall remain in effect, to operate the business, as to preserve, maintain and enhance the reputation of NVOS and HGF through the Company. ARTICLE 21 - DISPUTES 21.1 The Parties shall negotiate in good faith and make every effort to settle any dispute, or claim, that may arise out of, or relate to, the Agreement. If agreement cannot be reached, an aggrieved Party shall, if he intends to proceed further in terms of Section 21.2 hereof, advise all other Parties in writing that negotiations have failed and that he intends to refer the matter to mediation in terms of Section 21.2. 21.2 Not earlier than ten (10) working days after having advised the other Party, in terms of Section 21.2, that negotiations in regard to a dispute have failed, an aggrieved Party may require that the dispute be referred, without legal representation, to mediation by a single mediator. The mediator shall be selected by agreement between the Parties. The costs of the mediation shall be borne equally by the Parties.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "15.2",
+          "source_heading": "15.2"
+        },
+        {
+          "start": 158,
+          "kind": "clause",
+          "label": "15.3 The Company’s fiscal year is September 1 through August 31.",
+          "source_heading": "15.3 The Company’s fiscal year is September 1 through August 31."
+        },
+        {
+          "start": 223,
+          "kind": "article",
+          "label": "ARTICLE 16 - TAXES",
+          "source_heading": "ARTICLE 16 - TAXES"
+        },
+        {
+          "start": 242,
+          "kind": "clause",
+          "label": "16.1",
+          "source_heading": "16.1"
+        },
+        {
+          "start": 473,
+          "kind": "article",
+          "label": "ARTICLE 17 - PRESERVATION OF RECORDS",
+          "source_heading": "ARTICLE 17 - PRESERVATION OF RECORDS"
+        },
+        {
+          "start": 510,
+          "kind": "clause",
+          "label": "17.1",
+          "source_heading": "17.1"
+        },
+        {
+          "start": 636,
+          "kind": "article",
+          "label": "ARTICLE 18 - ASSIGNMENT BY NVOS",
+          "source_heading": "ARTICLE 18 - ASSIGNMENT BY NVOS"
+        },
+        {
+          "start": 668,
+          "kind": "clause",
+          "label": "18.1",
+          "source_heading": "18.1"
+        },
+        {
+          "start": 889,
+          "kind": "article",
+          "label": "ARTICLE 19 - ASSIGNMENT BY HGF",
+          "source_heading": "ARTICLE 19 - ASSIGNMENT BY HGF"
+        },
+        {
+          "start": 920,
+          "kind": "clause",
+          "label": "19.1",
+          "source_heading": "19.1"
+        },
+        {
+          "start": 1093,
+          "kind": "article",
+          "label": "ARTICLE 20 - BEST EFFORTS",
+          "source_heading": "ARTICLE 20 - BEST EFFORTS"
+        },
+        {
+          "start": 1119,
+          "kind": "clause",
+          "label": "20.1",
+          "source_heading": "20.1"
+        },
+        {
+          "start": 1697,
+          "kind": "article",
+          "label": "ARTICLE 21 - DISPUTES",
+          "source_heading": "ARTICLE 21 - DISPUTES"
+        },
+        {
+          "start": 1719,
+          "kind": "clause",
+          "label": "21.1",
+          "source_heading": "21.1"
+        },
+        {
+          "start": 2142,
+          "kind": "clause",
+          "label": "21.2",
+          "source_heading": "21.2"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 158,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s49",
+            "label": "15.2",
+            "kind": "clause",
+            "page": 8,
+            "start": 0,
+            "source_heading": "15.2",
+            "parent_section_id": "0442a9b07cd8:structure:s47"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 158,
+          "end": 223,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s50",
+            "label": "15.3 The Company’s fiscal year is September 1 through August 31.",
+            "kind": "clause",
+            "page": 8,
+            "start": 158,
+            "source_heading": "15.3 The Company’s fiscal year is September 1 through August 31.",
+            "parent_section_id": "0442a9b07cd8:structure:s47"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 223,
+          "end": 242,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s51",
+            "label": "ARTICLE 16 - TAXES",
+            "kind": "article",
+            "page": 8,
+            "start": 223,
+            "source_heading": "ARTICLE 16 - TAXES",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 242,
+          "end": 473,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s52",
+            "label": "16.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 242,
+            "source_heading": "16.1",
+            "parent_section_id": "0442a9b07cd8:structure:s51"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 473,
+          "end": 510,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s53",
+            "label": "ARTICLE 17 - PRESERVATION OF RECORDS",
+            "kind": "article",
+            "page": 8,
+            "start": 473,
+            "source_heading": "ARTICLE 17 - PRESERVATION OF RECORDS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 510,
+          "end": 636,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s54",
+            "label": "17.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 510,
+            "source_heading": "17.1",
+            "parent_section_id": "0442a9b07cd8:structure:s53"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 636,
+          "end": 668,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s55",
+            "label": "ARTICLE 18 - ASSIGNMENT BY NVOS",
+            "kind": "article",
+            "page": 8,
+            "start": 636,
+            "source_heading": "ARTICLE 18 - ASSIGNMENT BY NVOS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 668,
+          "end": 889,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s56",
+            "label": "18.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 668,
+            "source_heading": "18.1",
+            "parent_section_id": "0442a9b07cd8:structure:s55"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 889,
+          "end": 920,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s57",
+            "label": "ARTICLE 19 - ASSIGNMENT BY HGF",
+            "kind": "article",
+            "page": 8,
+            "start": 889,
+            "source_heading": "ARTICLE 19 - ASSIGNMENT BY HGF",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 920,
+          "end": 1093,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s58",
+            "label": "19.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 920,
+            "source_heading": "19.1",
+            "parent_section_id": "0442a9b07cd8:structure:s57"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1093,
+          "end": 1119,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s59",
+            "label": "ARTICLE 20 - BEST EFFORTS",
+            "kind": "article",
+            "page": 8,
+            "start": 1093,
+            "source_heading": "ARTICLE 20 - BEST EFFORTS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1119,
+          "end": 1697,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s60",
+            "label": "20.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 1119,
+            "source_heading": "20.1",
+            "parent_section_id": "0442a9b07cd8:structure:s59"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1697,
+          "end": 1719,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s61",
+            "label": "ARTICLE 21 - DISPUTES",
+            "kind": "article",
+            "page": 8,
+            "start": 1697,
+            "source_heading": "ARTICLE 21 - DISPUTES",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1719,
+          "end": 2142,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s62",
+            "label": "21.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 1719,
+            "source_heading": "21.1",
+            "parent_section_id": "0442a9b07cd8:structure:s61"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2142,
+          "end": 2560,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s63",
+            "label": "21.2",
+            "kind": "clause",
+            "page": 8,
+            "start": 2142,
+            "source_heading": "21.2",
+            "parent_section_id": "0442a9b07cd8:structure:s61"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "The mediator shall convene a hearing of the Parties and may hold separate discussions with either Party and shall assist the Parties in reaching a mutually acceptable settlement of their differences through means of reconciliation, interpretation, clarification, suggestion and advice. The Parties shall record such agreement in writing and thereafter they shall be bound by such agreement. The mediator is authorised to end the mediation process whenever in his opinion further efforts at mediation would not contribute to a resolution of the dispute between the Parties. 21.3 Where a dispute or claim is not resolved by mediation, it shall be referred to arbitration by a single arbitrator to be selected by agreement between the Parties. The Party requiring referral to arbitration shall notify the other Party, in writing, thereof, not later than thirty (30) calendar days after the mediator has expressed his opinion, failing which the mediator’s opinion shall be deemed to have been accepted by the Parties and shall be put into effect. Arbitration shall be conducted in accordance with the provisions of the Arbitration Act No. 42 of 1965, as amended, and in accordance with such procedure as may be agreed by the Parties or, failing such agreement, in accordance with the rules for the Conduct of Arbitrations published by the Association of Arbitrators and current at the date that the arbitrator is appointed. The decisions of the arbitrator shall be final and binding on the Parties, shall be carried into immediate effect and, if necessary, be made an order of any court of competent jurisdiction. ARTICLE 22 - INDEMNIFICATION 22.1 The Parties agree to mutually defend, indemnify and save one another harmless from and against any claims, demands, actions, losses, damages, costs, charges, liabilities and any expenses, including legal fees of whatever kind arising out of or in connection with each parties’ activities conducted pursuant to this Agreement. ARTICLE 23 - CONFORMITY WITH LAWS 23.1 In this Agreement, the singular includes the plural and the masculine includes the feminine and neuter and vice versa unless the context otherwise requires. 23.2 If any provision or part of any provision in this Agreement is void for any reason or found to be unenforceable, it may be severed without affecting the validity and enforceability of the balance of the Agreement. 23.3 This Agreement binds and benefits the parties and their respective heirs, executors, administrators, personal representatives, successors and assigns. 23.4 This Agreement contains the sole and entire agreement between the parties and supersedes any and all other agreements, both verbal and written, between them.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 573,
+          "kind": "clause",
+          "label": "21.3",
+          "source_heading": "21.3"
+        },
+        {
+          "start": 1610,
+          "kind": "article",
+          "label": "ARTICLE 22 - INDEMNIFICATION",
+          "source_heading": "ARTICLE 22 - INDEMNIFICATION"
+        },
+        {
+          "start": 1639,
+          "kind": "clause",
+          "label": "22.1",
+          "source_heading": "22.1"
+        },
+        {
+          "start": 1970,
+          "kind": "article",
+          "label": "ARTICLE 23 - CONFORMITY WITH LAWS",
+          "source_heading": "ARTICLE 23 - CONFORMITY WITH LAWS"
+        },
+        {
+          "start": 2004,
+          "kind": "clause",
+          "label": "23.1",
+          "source_heading": "23.1"
+        },
+        {
+          "start": 2166,
+          "kind": "clause",
+          "label": "23.2",
+          "source_heading": "23.2"
+        },
+        {
+          "start": 2385,
+          "kind": "clause",
+          "label": "23.3",
+          "source_heading": "23.3"
+        },
+        {
+          "start": 2541,
+          "kind": "clause",
+          "label": "23.4",
+          "source_heading": "23.4"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 573,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s63",
+            "label": "21.2",
+            "kind": "clause",
+            "page": 8,
+            "start": 2142,
+            "source_heading": "21.2",
+            "parent_section_id": "0442a9b07cd8:structure:s61"
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 573,
+          "end": 1610,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s64",
+            "label": "21.3",
+            "kind": "clause",
+            "page": 9,
+            "start": 573,
+            "source_heading": "21.3",
+            "parent_section_id": "0442a9b07cd8:structure:s61"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1610,
+          "end": 1639,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s65",
+            "label": "ARTICLE 22 - INDEMNIFICATION",
+            "kind": "article",
+            "page": 9,
+            "start": 1610,
+            "source_heading": "ARTICLE 22 - INDEMNIFICATION",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1639,
+          "end": 1970,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s66",
+            "label": "22.1",
+            "kind": "clause",
+            "page": 9,
+            "start": 1639,
+            "source_heading": "22.1",
+            "parent_section_id": "0442a9b07cd8:structure:s65"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1970,
+          "end": 2004,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s67",
+            "label": "ARTICLE 23 - CONFORMITY WITH LAWS",
+            "kind": "article",
+            "page": 9,
+            "start": 1970,
+            "source_heading": "ARTICLE 23 - CONFORMITY WITH LAWS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2004,
+          "end": 2166,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s68",
+            "label": "23.1",
+            "kind": "clause",
+            "page": 9,
+            "start": 2004,
+            "source_heading": "23.1",
+            "parent_section_id": "0442a9b07cd8:structure:s67"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2166,
+          "end": 2385,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s69",
+            "label": "23.2",
+            "kind": "clause",
+            "page": 9,
+            "start": 2166,
+            "source_heading": "23.2",
+            "parent_section_id": "0442a9b07cd8:structure:s67"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2385,
+          "end": 2541,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s70",
+            "label": "23.3",
+            "kind": "clause",
+            "page": 9,
+            "start": 2385,
+            "source_heading": "23.3",
+            "parent_section_id": "0442a9b07cd8:structure:s67"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2541,
+          "end": 2703,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s71",
+            "label": "23.4",
+            "kind": "clause",
+            "page": 9,
+            "start": 2541,
+            "source_heading": "23.4",
+            "parent_section_id": "0442a9b07cd8:structure:s67"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "23.5 The parties agree that neither of them has made any representations with respect to the subject matter of this Agreement, or any representations inducing the execution and delivery hereof, except such representations as are specifically set forth herein. ARTICLE 24 - CONFIDENTIALITY 24.1 The parties shall keep confidential all business terms and conditions of this Agreement and neither shall release such information to any other party without the express written consent of the other, in the case of NVOS, it is understood that NVOS will be filing this Agreement with the Security Exchange Commission of the United States of America in a matter compliant to publicly listed company rules. ARTICLE 25 - ENTIRE AGREEMENT 25.1 No waiver or modification of this Agreement or of any covenant, condition or limitation herein contained shall be valid unless in writing and duly executed by the party to be charged therewith. 25.2 Furthermore, no evidence of any waiver or modification shall be offered or received in evidence in any proceeding, arbitration, or litigation between the parties arising out of or affecting this agreement, or the rights or obligations of any party hereunder, unless such waiver or modification is in writing, duly executed as aforesaid. 25.3 The provisions of this paragraph may not be waived as set forth herein. [Signatures Appear on Following Page]",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "23.5",
+          "source_heading": "23.5"
+        },
+        {
+          "start": 260,
+          "kind": "article",
+          "label": "ARTICLE 24 - CONFIDENTIALITY",
+          "source_heading": "ARTICLE 24 - CONFIDENTIALITY"
+        },
+        {
+          "start": 289,
+          "kind": "clause",
+          "label": "24.1",
+          "source_heading": "24.1"
+        },
+        {
+          "start": 698,
+          "kind": "article",
+          "label": "ARTICLE 25 - ENTIRE AGREEMENT",
+          "source_heading": "ARTICLE 25 - ENTIRE AGREEMENT"
+        },
+        {
+          "start": 728,
+          "kind": "clause",
+          "label": "25.1",
+          "source_heading": "25.1"
+        },
+        {
+          "start": 927,
+          "kind": "clause",
+          "label": "25.2",
+          "source_heading": "25.2"
+        },
+        {
+          "start": 1269,
+          "kind": "clause",
+          "label": "25.3 The provisions of this paragraph may not be waived as set forth herein.",
+          "source_heading": "25.3 The provisions of this paragraph may not be waived as set forth herein."
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 260,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s72",
+            "label": "23.5",
+            "kind": "clause",
+            "page": 10,
+            "start": 0,
+            "source_heading": "23.5",
+            "parent_section_id": "0442a9b07cd8:structure:s67"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 260,
+          "end": 289,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s73",
+            "label": "ARTICLE 24 - CONFIDENTIALITY",
+            "kind": "article",
+            "page": 10,
+            "start": 260,
+            "source_heading": "ARTICLE 24 - CONFIDENTIALITY",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 289,
+          "end": 698,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s74",
+            "label": "24.1",
+            "kind": "clause",
+            "page": 10,
+            "start": 289,
+            "source_heading": "24.1",
+            "parent_section_id": "0442a9b07cd8:structure:s73"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 698,
+          "end": 728,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s75",
+            "label": "ARTICLE 25 - ENTIRE AGREEMENT",
+            "kind": "article",
+            "page": 10,
+            "start": 698,
+            "source_heading": "ARTICLE 25 - ENTIRE AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 728,
+          "end": 927,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s76",
+            "label": "25.1",
+            "kind": "clause",
+            "page": 10,
+            "start": 728,
+            "source_heading": "25.1",
+            "parent_section_id": "0442a9b07cd8:structure:s75"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 927,
+          "end": 1269,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s77",
+            "label": "25.2",
+            "kind": "clause",
+            "page": 10,
+            "start": 927,
+            "source_heading": "25.2",
+            "parent_section_id": "0442a9b07cd8:structure:s75"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1269,
+          "end": 1383,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s78",
+            "label": "25.3 The provisions of this paragraph may not be waived as set forth herein.",
+            "kind": "clause",
+            "page": 10,
+            "start": 1269,
+            "source_heading": "25.3 The provisions of this paragraph may not be waived as set forth herein.",
+            "parent_section_id": "0442a9b07cd8:structure:s75"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "ARTICLE 26 - AFFIRMATION AND EXECUTION Novo Integrated Sciences Inc. By: /s/ Robert Mattacchione Name: Robert Mattacchione Title: CEO Date: December 19, 2019 Address for Notices: 119 Westcreek Drive Unit 1 Woodbridge, Ontario, Canada, L4L 9N6 Email: xxxxxxxxx@xxxxxxx.com Harvest Gold Farms Inc. By: /s/ Michael Scully Name: Michael Scully, BBA J.D. Title: President Date: December 19, 2019 Address for Notices: 866 E. H. Daigle Blvd. Grand Falls, New Brunswick, Canada, E3Z 3E8 Email: xxxxxxxxx@gmail.com",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "article",
+          "label": "ARTICLE 26 - AFFIRMATION AND EXECUTION",
+          "source_heading": "ARTICLE 26 - AFFIRMATION AND EXECUTION"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 505,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s79",
+            "label": "ARTICLE 26 - AFFIRMATION AND EXECUTION",
+            "kind": "article",
+            "page": 11,
+            "start": 0,
+            "source_heading": "ARTICLE 26 - AFFIRMATION AND EXECUTION",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "SCHEDULE A Acreage Identification for the Primary Project Disclosed in certificate of Robert Mattacchione, dated December 18, 2019.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "schedule",
+          "label": "SCHEDULE A",
+          "source_heading": "SCHEDULE A"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 131,
+          "section_ref": {
+            "section_id": "0442a9b07cd8:structure:s80",
+            "label": "SCHEDULE A",
+            "kind": "schedule",
+            "page": 12,
+            "start": 0,
+            "source_heading": "SCHEDULE A",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "",
+      "page_kind": "empty_page",
+      "markers": [],
+      "spans": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "0442a9b07cd8:v2:p1:c0",
+      "contract_id": "0442a9b07cd8",
+      "page": 1,
+      "section": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+      "start": 0,
+      "end": 201,
+      "text": "Exhibit 10.1 JOINT VENTURE AGREEMENT BETWEEN NOVO INTEGRATED SCIENCES INC. (“NVOS”) AND HARVEST GOLD FARMS INC. (“HGF”) FOR THE DEVELOPMENT, MANAGEMENT AND OPERATION OF HEMP FARMING AND MEDICINAL CROPS",
+      "metadata_version": "source-structure-v1",
+      "section_status": "single_section",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s1",
+          "label": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+          "kind": "exhibit",
+          "page": 1,
+          "start": 0,
+          "source_heading": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 201,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s1",
+            "label": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+            "kind": "exhibit",
+            "page": 1,
+            "start": 0,
+            "source_heading": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p2:c1",
+      "contract_id": "0442a9b07cd8",
+      "page": 2,
+      "section": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+      "start": 0,
+      "end": 1798,
+      "text": "JOINT VENTURE AGREEMENT Dated as of December 19, 2019 This Joint Venture Agreement (the “Agreement”) is entered into between Novo Integrated Sciences Inc., a Nevada Corporation with offices located at 11120 NE 2nd Street, Suite 200, Bellevue, Washington 98004, U.S.A (herein referred to as “NVOS”) and Harvest Gold Farms Inc., a corporation organized under the laws of New Brunswick, Canada with offices located at 866 E. H. Daigle Blvd, Grand Falls, New Brunswick, E3Z 3E8, Canada (herein referred to as “HGF”). NVOS and HGF may be referred to herein collectively as the “Parties” and separately as a “Party.” RECEITALS WHEREAS, NVOS is willing to assist in development, assist in management and purchase biomass resulting from open field farming for health-related cash crops, in particular medicinal cannabis and industrial hemp; WHEREAS, NVOS is willing to develop and construct processing facilities as well as finished goods manufacturing and packaging facilities; WHEREAS, NVOS is willing to provide the Joint Venture access to its distribution pathways established either directly or indirectly through NVOS or its wholly or partially owned subsidiaries; WHEREAS, NVOS is willing to establish reasonable commercial cost bases to product processing and packaging ensuring a profitable and fully transparent Joint Venture; WHEREAS, NVOS is willing to utilize all applicable HGF tools and offerings for the purposes of developing a fully comprehensive North American business platform; WHEREAS, HGF is willing to work towards a mutually acceptable Joint Venture; WHEREAS, HGF is willing to engage to its fullest potential in the licencing, employment harvesting, legal right consulting, business development within its geographical jurisdiction; WHEREAS, HGF is willing assist in transport and",
+      "metadata_version": "source-structure-v1",
+      "section_status": "single_section",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s1",
+          "label": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+          "kind": "exhibit",
+          "page": 1,
+          "start": 0,
+          "source_heading": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 1798,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s1",
+            "label": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+            "kind": "exhibit",
+            "page": 1,
+            "start": 0,
+            "source_heading": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": true
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p2:c2",
+      "contract_id": "0442a9b07cd8",
+      "page": 2,
+      "section": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+      "start": 1448,
+      "end": 2466,
+      "text": "ehensive North American business platform; WHEREAS, HGF is willing to work towards a mutually acceptable Joint Venture; WHEREAS, HGF is willing to engage to its fullest potential in the licencing, employment harvesting, legal right consulting, business development within its geographical jurisdiction; WHEREAS, HGF is willing assist in transport and distribution of raw and finished goods in both domestic and international jurisdictions; WHEREAS, HGF is willing to provide certified biomass to the JV on pre-determined, mutually agreed price per acre and participate on a net revenue split of products offered to market directly or indirectly through NVOS channels; NOW THEREFORE, the Parties agree to sign this Agreement for the purposes of developing, managing and arranging medicinal farming projects involving hemp and cannabis cash crops (hereinafter referred to as the “Primary Project”) under the following terms set out in this Agreement for the noted project (herein, referred to as the “Primary Contract”).",
+      "metadata_version": "source-structure-v1",
+      "section_status": "single_section",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s1",
+          "label": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+          "kind": "exhibit",
+          "page": 1,
+          "start": 0,
+          "source_heading": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1448,
+          "end": 2466,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s1",
+            "label": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+            "kind": "exhibit",
+            "page": 1,
+            "start": 0,
+            "source_heading": "Exhibit 10.1 JOINT VENTURE AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": true
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p3:c3",
+      "contract_id": "0442a9b07cd8",
+      "page": 3,
+      "section": null,
+      "start": 0,
+      "end": 1796,
+      "text": "ARTICLE 1 - DEFINITIONS AND INTERPRETATION 1.1 For the purposes of this Agreement, unless the context otherwise requires, the following terms shall have the respective meanings set forth below and grammatical variations of such terms shall have corresponding meanings: (a) “Action” means any legal action, suit, claim, investigation, hearing or proceeding, including any audit, claim or assessment for Taxes or otherwise. (b) “Agreement” means this Joint Venture Agreement, dated December 19, 2019. (c) “Company” means the Joint Venture entity which will be registered and incorporated in a Canadian jurisdiction with its operating name as Novo Earth Therapeutics Inc. (d) “Cost” means cost of goods sold as defined in the financials of the Primary Project. (e) “Effective Date” is the date of the most recent final signature on this Agreement. (f) “EPC” means engineering, procurement, construction contracts. (g) “HFG” means Harvest Gold Farms Inc. (h) “Joint Venture” means a business arrangement where NVOS and HGF have agreed to pool their resources for the purpose of the Primary Project. (i) “Law” means any domestic or foreign, federal, state, provincial, municipal or local law, statute, ordinance, code, rule, or regulation having the force of law. (j) “NHL” means Novo Healthnet Limited. (k) “NVOS” means Novo Integrated Sciences Inc. (l) “Parties” means collectively, Harvest Gold Farms Inc. and Novo Integrated Sciences Inc. (m) “Party” identifies, separately, either Harvest Gold Farms Inc. or Novo Integrated Sciences Inc. (n) “Primary Contract” means the terms set out in this agreement for the Primary Project. (o) “Primary Project” means this agreement that outlines the development, management and arranging of medicinal farming projects involving hemp and cannabis cash crops.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s2",
+          "label": "ARTICLE 1 - DEFINITIONS AND INTERPRETATION",
+          "kind": "article",
+          "page": 3,
+          "start": 0,
+          "source_heading": "ARTICLE 1 - DEFINITIONS AND INTERPRETATION",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s3",
+          "label": "1.1",
+          "kind": "clause",
+          "page": 3,
+          "start": 43,
+          "source_heading": "1.1",
+          "parent_section_id": "0442a9b07cd8:structure:s2"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 43,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s2",
+            "label": "ARTICLE 1 - DEFINITIONS AND INTERPRETATION",
+            "kind": "article",
+            "page": 3,
+            "start": 0,
+            "source_heading": "ARTICLE 1 - DEFINITIONS AND INTERPRETATION",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 43,
+          "end": 1796,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s3",
+            "label": "1.1",
+            "kind": "clause",
+            "page": 3,
+            "start": 43,
+            "source_heading": "1.1",
+            "parent_section_id": "0442a9b07cd8:structure:s2"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p3:c4",
+      "contract_id": "0442a9b07cd8",
+      "page": 3,
+      "section": "1.1",
+      "start": 1446,
+      "end": 2825,
+      "text": "ty” identifies, separately, either Harvest Gold Farms Inc. or Novo Integrated Sciences Inc. (n) “Primary Contract” means the terms set out in this agreement for the Primary Project. (o) “Primary Project” means this agreement that outlines the development, management and arranging of medicinal farming projects involving hemp and cannabis cash crops. (p) “Tax(es)” means any federal, state, provincial, local or foreign tax, charge, fee, levy, custom, duty, deficiency, or other assessment of any kind or nature imposed by any Taxing Authority (including any income (net or gross), gross receipts, profits, windfall profit, sales, use, goods and services, ad valorem, franchise, license, withholding, employment, social security, workers compensation, unemployment compensation, employment, payroll, transfer, excise, import, real property, personal property, intangible property, occupancy, recording, minimum, alternative minimum, environmental or estimated tax), including any liability therefor as a transferee (including under Section 6901 of the Code or similar provision of applicable Law) or successor, as a result of Treasury Regulation Section 1.1502-6 or similar provision of applicable Law or as a result of any Tax sharing, indemnification or similar agreement, together with any interest, penalty, additions to tax or additional amount imposed with respect thereto.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "single_section",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s3",
+          "label": "1.1",
+          "kind": "clause",
+          "page": 3,
+          "start": 43,
+          "source_heading": "1.1",
+          "parent_section_id": "0442a9b07cd8:structure:s2"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1446,
+          "end": 2825,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s3",
+            "label": "1.1",
+            "kind": "clause",
+            "page": 3,
+            "start": 43,
+            "source_heading": "1.1",
+            "parent_section_id": "0442a9b07cd8:structure:s2"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p4:c5",
+      "contract_id": "0442a9b07cd8",
+      "page": 4,
+      "section": null,
+      "start": 0,
+      "end": 1798,
+      "text": "(q) “Taxing Authority” means the Internal Revenue Service, the Canada Revenue Agency and any other Authority responsible for the collection, assessment or imposition of any Tax or the administration of any Law relating to any Tax. (r) “Tax Return” means any return, information return, declaration, claim for refund or credit, report or any similar statement, and any amendment thereto, including any attached schedule and supporting information, whether on a separate, consolidated, combined, unitary or other basis, that is filed or required to be filed with any Taxing Authority in connection with the determination, assessment, collection or payment of a Tax or the administration of any Law relating to any Tax. 1.2 Interpretive Provisions. Unless the express context otherwise requires: (a) the words “hereof,” “herein,” and “hereunder” and words of similar import, when used in this Agreement, shall refer to this Agreement as a whole and not to any particular provision of this Agreement; (b) terms defined in the singular shall have a comparable meaning when used in the plural, and vice versa; (c) references herein to a specific Section, Subsection, Recital, Schedule or Exhibit shall refer, respectively, to Sections, Subsections, Recitals, Schedules or Exhibits of this Agreement; (d) wherever the word “include,” “includes,” or “including” is used in this Agreement, it shall be deemed to be followed by the words “without limitation”; (e) references herein to any gender shall include each other gender; (f) references herein to any contract or agreement (including this Agreement) mean such contract or agreement as amended, supplemented or modified from time to time in accordance with the terms thereof; (g) with respect to the determination of any period of time, the word “from”",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s3",
+          "label": "1.1",
+          "kind": "clause",
+          "page": 3,
+          "start": 43,
+          "source_heading": "1.1",
+          "parent_section_id": "0442a9b07cd8:structure:s2"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s4",
+          "label": "1.2 Interpretive Provisions",
+          "kind": "clause",
+          "page": 4,
+          "start": 717,
+          "source_heading": "1.2 Interpretive Provisions",
+          "parent_section_id": "0442a9b07cd8:structure:s2"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 717,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s3",
+            "label": "1.1",
+            "kind": "clause",
+            "page": 3,
+            "start": 43,
+            "source_heading": "1.1",
+            "parent_section_id": "0442a9b07cd8:structure:s2"
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 717,
+          "end": 1798,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s4",
+            "label": "1.2 Interpretive Provisions",
+            "kind": "clause",
+            "page": 4,
+            "start": 717,
+            "source_heading": "1.2 Interpretive Provisions",
+            "parent_section_id": "0442a9b07cd8:structure:s2"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p4:c6",
+      "contract_id": "0442a9b07cd8",
+      "page": 4,
+      "section": "1.2 Interpretive Provisions",
+      "start": 1448,
+      "end": 2204,
+      "text": "; (e) references herein to any gender shall include each other gender; (f) references herein to any contract or agreement (including this Agreement) mean such contract or agreement as amended, supplemented or modified from time to time in accordance with the terms thereof; (g) with respect to the determination of any period of time, the word “from” means “from and including” and the words “to” and “until” each means “to and including”; (h) references herein to any Law or any license mean such Law or license as amended, modified, codified, reenacted, supplemented or superseded in whole or in part, and in effect from time to time; and (i) references herein to any Law shall be deemed also to refer to all rules and regulations promulgated thereunder.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "single_section",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s4",
+          "label": "1.2 Interpretive Provisions",
+          "kind": "clause",
+          "page": 4,
+          "start": 717,
+          "source_heading": "1.2 Interpretive Provisions",
+          "parent_section_id": "0442a9b07cd8:structure:s2"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1448,
+          "end": 2204,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s4",
+            "label": "1.2 Interpretive Provisions",
+            "kind": "clause",
+            "page": 4,
+            "start": 717,
+            "source_heading": "1.2 Interpretive Provisions",
+            "parent_section_id": "0442a9b07cd8:structure:s2"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p5:c7",
+      "contract_id": "0442a9b07cd8",
+      "page": 5,
+      "section": null,
+      "start": 0,
+      "end": 1793,
+      "text": "ARTICLE 2 - ENTERPRISE NAME 2.1 The Joint Venture has been registered and incorporated in a Canadian jurisdiction mutually acceptable to both parties and will be referred to as the “Company”, the Company shall have all the liabilities of the project in relation to finance and operation with HGF having no liability in relation to the project. ARTICLE 3 - RELATIONSHIP OF PARTIES 3.1 The parties will work in a Joint Venture relationship with NVOS providing the development and operation of the project including sales and HGF providing the land, farming expertise, biomass and necessary approvals for the development of the agricultural project. ARTICLE 4 - OFFICE LOCATION 4.1 The Company shall have an office in the NVOS head office location as well as an office on the Primary Project location and if necessary, offices in international jurisdictions for the purpose of sales and promotion. ARTICLE 5 - START UP CAPITAL AND CONTRIBUTIONS 5.1 Each of the Parties shall contribute to the start-up as follows: 5.1.1 NVOS ● Complete and finalize a business plan and layout plans, a detailed procurement project binder and an implementation and roll-out plan. ● Make arrangements for construction and financing options of any facilities required for the profitable farming of medicinal crops or related facilities. ● Direct project finance model and selection of EPC and management service providers. ● Arrange for product purchase contracts. 5.1.2 HGF ● Will provide the land and approvals for greenhouse (if necessary), open field farming and other facilities as required. ● Arrange for all required titled land for greenhouses and outdoor agriculture platforms. ● Arrange for all building permits, environmental approvals and HGF internal approvals including confirmation of tax-free Company",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s5",
+          "label": "ARTICLE 2 - ENTERPRISE NAME",
+          "kind": "article",
+          "page": 5,
+          "start": 0,
+          "source_heading": "ARTICLE 2 - ENTERPRISE NAME",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s6",
+          "label": "2.1",
+          "kind": "clause",
+          "page": 5,
+          "start": 28,
+          "source_heading": "2.1",
+          "parent_section_id": "0442a9b07cd8:structure:s5"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s7",
+          "label": "ARTICLE 3 - RELATIONSHIP OF PARTIES",
+          "kind": "article",
+          "page": 5,
+          "start": 344,
+          "source_heading": "ARTICLE 3 - RELATIONSHIP OF PARTIES",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s8",
+          "label": "3.1",
+          "kind": "clause",
+          "page": 5,
+          "start": 380,
+          "source_heading": "3.1",
+          "parent_section_id": "0442a9b07cd8:structure:s7"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s9",
+          "label": "ARTICLE 4 - OFFICE LOCATION",
+          "kind": "article",
+          "page": 5,
+          "start": 647,
+          "source_heading": "ARTICLE 4 - OFFICE LOCATION",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s10",
+          "label": "4.1",
+          "kind": "clause",
+          "page": 5,
+          "start": 675,
+          "source_heading": "4.1",
+          "parent_section_id": "0442a9b07cd8:structure:s9"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s11",
+          "label": "ARTICLE 5 - START UP CAPITAL AND CONTRIBUTIONS",
+          "kind": "article",
+          "page": 5,
+          "start": 895,
+          "source_heading": "ARTICLE 5 - START UP CAPITAL AND CONTRIBUTIONS",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s12",
+          "label": "5.1",
+          "kind": "clause",
+          "page": 5,
+          "start": 942,
+          "source_heading": "5.1",
+          "parent_section_id": "0442a9b07cd8:structure:s11"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s13",
+          "label": "5.1.1 NVOS",
+          "kind": "clause",
+          "page": 5,
+          "start": 1011,
+          "source_heading": "5.1.1 NVOS",
+          "parent_section_id": "0442a9b07cd8:structure:s11"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s14",
+          "label": "5.1.2 HGF",
+          "kind": "clause",
+          "page": 5,
+          "start": 1442,
+          "source_heading": "5.1.2 HGF",
+          "parent_section_id": "0442a9b07cd8:structure:s11"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 28,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s5",
+            "label": "ARTICLE 2 - ENTERPRISE NAME",
+            "kind": "article",
+            "page": 5,
+            "start": 0,
+            "source_heading": "ARTICLE 2 - ENTERPRISE NAME",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 28,
+          "end": 344,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s6",
+            "label": "2.1",
+            "kind": "clause",
+            "page": 5,
+            "start": 28,
+            "source_heading": "2.1",
+            "parent_section_id": "0442a9b07cd8:structure:s5"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 344,
+          "end": 380,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s7",
+            "label": "ARTICLE 3 - RELATIONSHIP OF PARTIES",
+            "kind": "article",
+            "page": 5,
+            "start": 344,
+            "source_heading": "ARTICLE 3 - RELATIONSHIP OF PARTIES",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 380,
+          "end": 647,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s8",
+            "label": "3.1",
+            "kind": "clause",
+            "page": 5,
+            "start": 380,
+            "source_heading": "3.1",
+            "parent_section_id": "0442a9b07cd8:structure:s7"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 647,
+          "end": 675,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s9",
+            "label": "ARTICLE 4 - OFFICE LOCATION",
+            "kind": "article",
+            "page": 5,
+            "start": 647,
+            "source_heading": "ARTICLE 4 - OFFICE LOCATION",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 675,
+          "end": 895,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s10",
+            "label": "4.1",
+            "kind": "clause",
+            "page": 5,
+            "start": 675,
+            "source_heading": "4.1",
+            "parent_section_id": "0442a9b07cd8:structure:s9"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 895,
+          "end": 942,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s11",
+            "label": "ARTICLE 5 - START UP CAPITAL AND CONTRIBUTIONS",
+            "kind": "article",
+            "page": 5,
+            "start": 895,
+            "source_heading": "ARTICLE 5 - START UP CAPITAL AND CONTRIBUTIONS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 942,
+          "end": 1011,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s12",
+            "label": "5.1",
+            "kind": "clause",
+            "page": 5,
+            "start": 942,
+            "source_heading": "5.1",
+            "parent_section_id": "0442a9b07cd8:structure:s11"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1011,
+          "end": 1442,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s13",
+            "label": "5.1.1 NVOS",
+            "kind": "clause",
+            "page": 5,
+            "start": 1011,
+            "source_heading": "5.1.1 NVOS",
+            "parent_section_id": "0442a9b07cd8:structure:s11"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1442,
+          "end": 1793,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s14",
+            "label": "5.1.2 HGF",
+            "kind": "clause",
+            "page": 5,
+            "start": 1442,
+            "source_heading": "5.1.2 HGF",
+            "parent_section_id": "0442a9b07cd8:structure:s11"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p5:c8",
+      "contract_id": "0442a9b07cd8",
+      "page": 5,
+      "section": null,
+      "start": 1443,
+      "end": 2234,
+      "text": ".1.2 HGF ● Will provide the land and approvals for greenhouse (if necessary), open field farming and other facilities as required. ● Arrange for all required titled land for greenhouses and outdoor agriculture platforms. ● Arrange for all building permits, environmental approvals and HGF internal approvals including confirmation of tax-free Company status for the duration of the proposal (if possible). ● Provide elite farming expertise for the purposes of maximizing potential profits, inclusive of harvesting techniques and process flow and engineering. ARTICLE 6 - HGF AND NVOS COMMITMENTS SCHEDULE 6.1 Upon execution of the proposal, HGF will provide necessary documentation for all land intended for use in the Primary Project including beneficial owners, addresses, and parcel size.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s14",
+          "label": "5.1.2 HGF",
+          "kind": "clause",
+          "page": 5,
+          "start": 1442,
+          "source_heading": "5.1.2 HGF",
+          "parent_section_id": "0442a9b07cd8:structure:s11"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s15",
+          "label": "ARTICLE 6 - HGF AND NVOS COMMITMENTS SCHEDULE",
+          "kind": "article",
+          "page": 5,
+          "start": 2002,
+          "source_heading": "ARTICLE 6 - HGF AND NVOS COMMITMENTS SCHEDULE",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s16",
+          "label": "6.1",
+          "kind": "clause",
+          "page": 5,
+          "start": 2048,
+          "source_heading": "6.1",
+          "parent_section_id": "0442a9b07cd8:structure:s15"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1443,
+          "end": 2002,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s14",
+            "label": "5.1.2 HGF",
+            "kind": "clause",
+            "page": 5,
+            "start": 1442,
+            "source_heading": "5.1.2 HGF",
+            "parent_section_id": "0442a9b07cd8:structure:s11"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2002,
+          "end": 2048,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s15",
+            "label": "ARTICLE 6 - HGF AND NVOS COMMITMENTS SCHEDULE",
+            "kind": "article",
+            "page": 5,
+            "start": 2002,
+            "source_heading": "ARTICLE 6 - HGF AND NVOS COMMITMENTS SCHEDULE",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2048,
+          "end": 2234,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s16",
+            "label": "6.1",
+            "kind": "clause",
+            "page": 5,
+            "start": 2048,
+            "source_heading": "6.1",
+            "parent_section_id": "0442a9b07cd8:structure:s15"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p6:c9",
+      "contract_id": "0442a9b07cd8",
+      "page": 6,
+      "section": null,
+      "start": 0,
+      "end": 1799,
+      "text": "6.2 Upon execution of the proposal, HGF will provide necessary documentation (allocated land) required for the completion of the construction and management package. 6.3 Harvesting schedule occurs as dictated by determined cash crop selection. Accompanying cash flow projections will be completed upon binding buyer contract receipt. ARTICLE 7 - PRINCIPLE AND LINE OF CREDIT RETURNS 7.1 Priority is given to all debt service requirements with principle pay-back schedule adherence based on cash flow actual conditions. Distribution to Parties as per agreement on a “last to issue” basis. ARTICLE 8 - TERM OF AGREEMENT 8.1 The initial term of this Agreement shall, unless sooner terminated by consent of all parties, expires in five (5) years from the date of Effective Date. NVOS and HGF may renew the Agreement within two (2) years of the expiry of the initial term upon mutual understanding. 8.2 It is understood that a subsequent renewal of a five (5) year term will be negotiated in good faith and shall carry terms very close to the original Agreement. 8.3 Both parties may enter into buyout negotiations with the other Party on terms agreeable to both Parties. ARTICLE 9 - OBLIGATIONS OF NVOS 9.1 To maintain all financial records of the Company and provide quarterly and annual reporting to all Company stakeholders. All records are kept under US GAAP compliance standards. 9.2 Assign and direct operational staff from onset to agreement termination. 9.3 To remunerate HGF on the basis of thirty percent (30%) of net Company income basis on an annual basis commencing 12 months after the first full 12-month revenue period. 9.4 To purchase product from the Company at a price of cost plus five percent (5%). 9.5 To issue two (2) million NVOS common stock upon successful target of twenty-five",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s17",
+          "label": "6.2",
+          "kind": "clause",
+          "page": 6,
+          "start": 0,
+          "source_heading": "6.2",
+          "parent_section_id": "0442a9b07cd8:structure:s15"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s18",
+          "label": "6.3 Harvesting schedule occurs as dictated by determined cash crop selection",
+          "kind": "clause",
+          "page": 6,
+          "start": 166,
+          "source_heading": "6.3 Harvesting schedule occurs as dictated by determined cash crop selection",
+          "parent_section_id": "0442a9b07cd8:structure:s15"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s19",
+          "label": "ARTICLE 7 - PRINCIPLE AND LINE OF CREDIT RETURNS",
+          "kind": "article",
+          "page": 6,
+          "start": 334,
+          "source_heading": "ARTICLE 7 - PRINCIPLE AND LINE OF CREDIT RETURNS",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s20",
+          "label": "7.1",
+          "kind": "clause",
+          "page": 6,
+          "start": 383,
+          "source_heading": "7.1",
+          "parent_section_id": "0442a9b07cd8:structure:s19"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s21",
+          "label": "ARTICLE 8 - TERM OF AGREEMENT",
+          "kind": "article",
+          "page": 6,
+          "start": 588,
+          "source_heading": "ARTICLE 8 - TERM OF AGREEMENT",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s22",
+          "label": "8.1",
+          "kind": "clause",
+          "page": 6,
+          "start": 618,
+          "source_heading": "8.1",
+          "parent_section_id": "0442a9b07cd8:structure:s21"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s23",
+          "label": "8.2",
+          "kind": "clause",
+          "page": 6,
+          "start": 894,
+          "source_heading": "8.2",
+          "parent_section_id": "0442a9b07cd8:structure:s21"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s24",
+          "label": "8.3",
+          "kind": "clause",
+          "page": 6,
+          "start": 1058,
+          "source_heading": "8.3",
+          "parent_section_id": "0442a9b07cd8:structure:s21"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s25",
+          "label": "ARTICLE 9 - OBLIGATIONS OF NVOS",
+          "kind": "article",
+          "page": 6,
+          "start": 1167,
+          "source_heading": "ARTICLE 9 - OBLIGATIONS OF NVOS",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s26",
+          "label": "9.1",
+          "kind": "clause",
+          "page": 6,
+          "start": 1199,
+          "source_heading": "9.1",
+          "parent_section_id": "0442a9b07cd8:structure:s25"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s27",
+          "label": "9.2 Assign and direct operational staff from onset to agreement termination.",
+          "kind": "clause",
+          "page": 6,
+          "start": 1381,
+          "source_heading": "9.2 Assign and direct operational staff from onset to agreement termination.",
+          "parent_section_id": "0442a9b07cd8:structure:s25"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s28",
+          "label": "9.3",
+          "kind": "clause",
+          "page": 6,
+          "start": 1458,
+          "source_heading": "9.3",
+          "parent_section_id": "0442a9b07cd8:structure:s25"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s29",
+          "label": "9.4",
+          "kind": "clause",
+          "page": 6,
+          "start": 1631,
+          "source_heading": "9.4",
+          "parent_section_id": "0442a9b07cd8:structure:s25"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s30",
+          "label": "9.5",
+          "kind": "clause",
+          "page": 6,
+          "start": 1715,
+          "source_heading": "9.5",
+          "parent_section_id": "0442a9b07cd8:structure:s25"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 166,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s17",
+            "label": "6.2",
+            "kind": "clause",
+            "page": 6,
+            "start": 0,
+            "source_heading": "6.2",
+            "parent_section_id": "0442a9b07cd8:structure:s15"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 166,
+          "end": 334,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s18",
+            "label": "6.3 Harvesting schedule occurs as dictated by determined cash crop selection",
+            "kind": "clause",
+            "page": 6,
+            "start": 166,
+            "source_heading": "6.3 Harvesting schedule occurs as dictated by determined cash crop selection",
+            "parent_section_id": "0442a9b07cd8:structure:s15"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 334,
+          "end": 383,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s19",
+            "label": "ARTICLE 7 - PRINCIPLE AND LINE OF CREDIT RETURNS",
+            "kind": "article",
+            "page": 6,
+            "start": 334,
+            "source_heading": "ARTICLE 7 - PRINCIPLE AND LINE OF CREDIT RETURNS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 383,
+          "end": 588,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s20",
+            "label": "7.1",
+            "kind": "clause",
+            "page": 6,
+            "start": 383,
+            "source_heading": "7.1",
+            "parent_section_id": "0442a9b07cd8:structure:s19"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 588,
+          "end": 618,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s21",
+            "label": "ARTICLE 8 - TERM OF AGREEMENT",
+            "kind": "article",
+            "page": 6,
+            "start": 588,
+            "source_heading": "ARTICLE 8 - TERM OF AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 618,
+          "end": 894,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s22",
+            "label": "8.1",
+            "kind": "clause",
+            "page": 6,
+            "start": 618,
+            "source_heading": "8.1",
+            "parent_section_id": "0442a9b07cd8:structure:s21"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 894,
+          "end": 1058,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s23",
+            "label": "8.2",
+            "kind": "clause",
+            "page": 6,
+            "start": 894,
+            "source_heading": "8.2",
+            "parent_section_id": "0442a9b07cd8:structure:s21"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1058,
+          "end": 1167,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s24",
+            "label": "8.3",
+            "kind": "clause",
+            "page": 6,
+            "start": 1058,
+            "source_heading": "8.3",
+            "parent_section_id": "0442a9b07cd8:structure:s21"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1167,
+          "end": 1199,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s25",
+            "label": "ARTICLE 9 - OBLIGATIONS OF NVOS",
+            "kind": "article",
+            "page": 6,
+            "start": 1167,
+            "source_heading": "ARTICLE 9 - OBLIGATIONS OF NVOS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1199,
+          "end": 1381,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s26",
+            "label": "9.1",
+            "kind": "clause",
+            "page": 6,
+            "start": 1199,
+            "source_heading": "9.1",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1381,
+          "end": 1458,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s27",
+            "label": "9.2 Assign and direct operational staff from onset to agreement termination.",
+            "kind": "clause",
+            "page": 6,
+            "start": 1381,
+            "source_heading": "9.2 Assign and direct operational staff from onset to agreement termination.",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1458,
+          "end": 1631,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s28",
+            "label": "9.3",
+            "kind": "clause",
+            "page": 6,
+            "start": 1458,
+            "source_heading": "9.3",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1631,
+          "end": 1715,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s29",
+            "label": "9.4",
+            "kind": "clause",
+            "page": 6,
+            "start": 1631,
+            "source_heading": "9.4",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1715,
+          "end": 1799,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s30",
+            "label": "9.5",
+            "kind": "clause",
+            "page": 6,
+            "start": 1715,
+            "source_heading": "9.5",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p6:c10",
+      "contract_id": "0442a9b07cd8",
+      "page": 6,
+      "section": null,
+      "start": 1449,
+      "end": 2701,
+      "text": "ination. 9.3 To remunerate HGF on the basis of thirty percent (30%) of net Company income basis on an annual basis commencing 12 months after the first full 12-month revenue period. 9.4 To purchase product from the Company at a price of cost plus five percent (5%). 9.5 To issue two (2) million NVOS common stock upon successful target of twenty-five million dollars ($25M) of net profit achieved by the Company each fiscal year. NVOS common stock will be delivered to HGF via Novo Healthnet Limited (“NHL”) exchangeable preferred shares. All parties understand NVOS is a U.S. reporting publicly traded corporation and that any NVOS common shares issued, from exchanging the NHL exchangeable preferred shares, will be provided under the guiding U.S. rules and regulations. Furthermore, all parties understand these shares will carry the same rights and conditions, with no special terms or conditions, as all NVOS common shares authorized for issue under the companies’ Nevada Articles of Incorporation. Any NVOS common stock issued to HGF, on or after the date hereof, is subject to pro-rata adjustment in the event that NVOS shall, prior to the issuance date, approve any forward stock split, reverse stock split or other capitalization re-structure.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s27",
+          "label": "9.2 Assign and direct operational staff from onset to agreement termination.",
+          "kind": "clause",
+          "page": 6,
+          "start": 1381,
+          "source_heading": "9.2 Assign and direct operational staff from onset to agreement termination.",
+          "parent_section_id": "0442a9b07cd8:structure:s25"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s28",
+          "label": "9.3",
+          "kind": "clause",
+          "page": 6,
+          "start": 1458,
+          "source_heading": "9.3",
+          "parent_section_id": "0442a9b07cd8:structure:s25"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s29",
+          "label": "9.4",
+          "kind": "clause",
+          "page": 6,
+          "start": 1631,
+          "source_heading": "9.4",
+          "parent_section_id": "0442a9b07cd8:structure:s25"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s30",
+          "label": "9.5",
+          "kind": "clause",
+          "page": 6,
+          "start": 1715,
+          "source_heading": "9.5",
+          "parent_section_id": "0442a9b07cd8:structure:s25"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1449,
+          "end": 1458,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s27",
+            "label": "9.2 Assign and direct operational staff from onset to agreement termination.",
+            "kind": "clause",
+            "page": 6,
+            "start": 1381,
+            "source_heading": "9.2 Assign and direct operational staff from onset to agreement termination.",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1458,
+          "end": 1631,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s28",
+            "label": "9.3",
+            "kind": "clause",
+            "page": 6,
+            "start": 1458,
+            "source_heading": "9.3",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1631,
+          "end": 1715,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s29",
+            "label": "9.4",
+            "kind": "clause",
+            "page": 6,
+            "start": 1631,
+            "source_heading": "9.4",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1715,
+          "end": 2701,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s30",
+            "label": "9.5",
+            "kind": "clause",
+            "page": 6,
+            "start": 1715,
+            "source_heading": "9.5",
+            "parent_section_id": "0442a9b07cd8:structure:s25"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p7:c11",
+      "contract_id": "0442a9b07cd8",
+      "page": 7,
+      "section": null,
+      "start": 0,
+      "end": 1798,
+      "text": "ARTICLE 10 - OBLIGATIONS OF HGF 10.1 To assist the Company in any way deemed necessary by the Company in the marketing and sales of all cash crops associated to the Primary Project both domestically and internationally. 10.2 To maintain positive relations with agencies (government and environmental) ensuring continuing land use and development. 10.3 To promote and maintain positive public relations activities ensuring positive Company public opinion. 10.4 To grow medicinal agriculture crop at the highest standard, subject to independent third party biomass testing. 10.5 To grow in the most profitable manner while maintaining the standards of excellence required to maintain elite status. 10.6 To provide a minimum of seven thousand (7000) acres for the Primary Project to be identified by each individual lot, including size, and its placement in the annual rotation as per SCHEDULE A. ARTICLE 11 - MANAGEMENT PERSONNEL 11.1 All staffing, including but not limited to, management, specialized or general labor requirements for farming will be the sole responsibility of HGF. ARTICLE 12 - DIVIDEND DISTRIBUTIONS 12.1 The distribution will be based on NVOS audited review and will be made within three months of annual considerations on the basis of a seventy percent (70%) of net profit to NVOS and thirty percent (30%) of net profit to HGF. 12.2 The distribution will be based on NVOS audited review and will be made within three months of annual considerations. ARTICLE 13 - CURRENCY 13.1 Except where otherwise expressly provided, all amounts of monies referenced are in US dollars. ARTICLE 14 - BANKING AND ACCOUNTING 14.1 The Company will have a segregated bank account controlled by NVOS for general operating expenses and a segregated investment account for passive short-term secured",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s31",
+          "label": "ARTICLE 10 - OBLIGATIONS OF HGF",
+          "kind": "article",
+          "page": 7,
+          "start": 0,
+          "source_heading": "ARTICLE 10 - OBLIGATIONS OF HGF",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s32",
+          "label": "10.1",
+          "kind": "clause",
+          "page": 7,
+          "start": 32,
+          "source_heading": "10.1",
+          "parent_section_id": "0442a9b07cd8:structure:s31"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s33",
+          "label": "10.2",
+          "kind": "clause",
+          "page": 7,
+          "start": 220,
+          "source_heading": "10.2",
+          "parent_section_id": "0442a9b07cd8:structure:s31"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s34",
+          "label": "10.3",
+          "kind": "clause",
+          "page": 7,
+          "start": 347,
+          "source_heading": "10.3",
+          "parent_section_id": "0442a9b07cd8:structure:s31"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s35",
+          "label": "10.4",
+          "kind": "clause",
+          "page": 7,
+          "start": 455,
+          "source_heading": "10.4",
+          "parent_section_id": "0442a9b07cd8:structure:s31"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s36",
+          "label": "10.5",
+          "kind": "clause",
+          "page": 7,
+          "start": 572,
+          "source_heading": "10.5",
+          "parent_section_id": "0442a9b07cd8:structure:s31"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s37",
+          "label": "10.6",
+          "kind": "clause",
+          "page": 7,
+          "start": 696,
+          "source_heading": "10.6",
+          "parent_section_id": "0442a9b07cd8:structure:s31"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s38",
+          "label": "ARTICLE 11 - MANAGEMENT PERSONNEL",
+          "kind": "article",
+          "page": 7,
+          "start": 894,
+          "source_heading": "ARTICLE 11 - MANAGEMENT PERSONNEL",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s39",
+          "label": "11.1",
+          "kind": "clause",
+          "page": 7,
+          "start": 928,
+          "source_heading": "11.1",
+          "parent_section_id": "0442a9b07cd8:structure:s38"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s40",
+          "label": "ARTICLE 12 - DIVIDEND DISTRIBUTIONS",
+          "kind": "article",
+          "page": 7,
+          "start": 1083,
+          "source_heading": "ARTICLE 12 - DIVIDEND DISTRIBUTIONS",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s41",
+          "label": "12.1",
+          "kind": "clause",
+          "page": 7,
+          "start": 1119,
+          "source_heading": "12.1",
+          "parent_section_id": "0442a9b07cd8:structure:s40"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s42",
+          "label": "12.2",
+          "kind": "clause",
+          "page": 7,
+          "start": 1349,
+          "source_heading": "12.2",
+          "parent_section_id": "0442a9b07cd8:structure:s40"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s43",
+          "label": "ARTICLE 13 - CURRENCY",
+          "kind": "article",
+          "page": 7,
+          "start": 1471,
+          "source_heading": "ARTICLE 13 - CURRENCY",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s44",
+          "label": "13.1",
+          "kind": "clause",
+          "page": 7,
+          "start": 1493,
+          "source_heading": "13.1",
+          "parent_section_id": "0442a9b07cd8:structure:s43"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s45",
+          "label": "ARTICLE 14 - BANKING AND ACCOUNTING",
+          "kind": "article",
+          "page": 7,
+          "start": 1593,
+          "source_heading": "ARTICLE 14 - BANKING AND ACCOUNTING",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s46",
+          "label": "14.1",
+          "kind": "clause",
+          "page": 7,
+          "start": 1629,
+          "source_heading": "14.1",
+          "parent_section_id": "0442a9b07cd8:structure:s45"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 32,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s31",
+            "label": "ARTICLE 10 - OBLIGATIONS OF HGF",
+            "kind": "article",
+            "page": 7,
+            "start": 0,
+            "source_heading": "ARTICLE 10 - OBLIGATIONS OF HGF",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 32,
+          "end": 220,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s32",
+            "label": "10.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 32,
+            "source_heading": "10.1",
+            "parent_section_id": "0442a9b07cd8:structure:s31"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 220,
+          "end": 347,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s33",
+            "label": "10.2",
+            "kind": "clause",
+            "page": 7,
+            "start": 220,
+            "source_heading": "10.2",
+            "parent_section_id": "0442a9b07cd8:structure:s31"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 347,
+          "end": 455,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s34",
+            "label": "10.3",
+            "kind": "clause",
+            "page": 7,
+            "start": 347,
+            "source_heading": "10.3",
+            "parent_section_id": "0442a9b07cd8:structure:s31"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 455,
+          "end": 572,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s35",
+            "label": "10.4",
+            "kind": "clause",
+            "page": 7,
+            "start": 455,
+            "source_heading": "10.4",
+            "parent_section_id": "0442a9b07cd8:structure:s31"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 572,
+          "end": 696,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s36",
+            "label": "10.5",
+            "kind": "clause",
+            "page": 7,
+            "start": 572,
+            "source_heading": "10.5",
+            "parent_section_id": "0442a9b07cd8:structure:s31"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 696,
+          "end": 894,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s37",
+            "label": "10.6",
+            "kind": "clause",
+            "page": 7,
+            "start": 696,
+            "source_heading": "10.6",
+            "parent_section_id": "0442a9b07cd8:structure:s31"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 894,
+          "end": 928,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s38",
+            "label": "ARTICLE 11 - MANAGEMENT PERSONNEL",
+            "kind": "article",
+            "page": 7,
+            "start": 894,
+            "source_heading": "ARTICLE 11 - MANAGEMENT PERSONNEL",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 928,
+          "end": 1083,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s39",
+            "label": "11.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 928,
+            "source_heading": "11.1",
+            "parent_section_id": "0442a9b07cd8:structure:s38"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1083,
+          "end": 1119,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s40",
+            "label": "ARTICLE 12 - DIVIDEND DISTRIBUTIONS",
+            "kind": "article",
+            "page": 7,
+            "start": 1083,
+            "source_heading": "ARTICLE 12 - DIVIDEND DISTRIBUTIONS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1119,
+          "end": 1349,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s41",
+            "label": "12.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 1119,
+            "source_heading": "12.1",
+            "parent_section_id": "0442a9b07cd8:structure:s40"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1349,
+          "end": 1471,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s42",
+            "label": "12.2",
+            "kind": "clause",
+            "page": 7,
+            "start": 1349,
+            "source_heading": "12.2",
+            "parent_section_id": "0442a9b07cd8:structure:s40"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1471,
+          "end": 1493,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s43",
+            "label": "ARTICLE 13 - CURRENCY",
+            "kind": "article",
+            "page": 7,
+            "start": 1471,
+            "source_heading": "ARTICLE 13 - CURRENCY",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1493,
+          "end": 1593,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s44",
+            "label": "13.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 1493,
+            "source_heading": "13.1",
+            "parent_section_id": "0442a9b07cd8:structure:s43"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1593,
+          "end": 1629,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s45",
+            "label": "ARTICLE 14 - BANKING AND ACCOUNTING",
+            "kind": "article",
+            "page": 7,
+            "start": 1593,
+            "source_heading": "ARTICLE 14 - BANKING AND ACCOUNTING",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1629,
+          "end": 1798,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s46",
+            "label": "14.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 1629,
+            "source_heading": "14.1",
+            "parent_section_id": "0442a9b07cd8:structure:s45"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p7:c12",
+      "contract_id": "0442a9b07cd8",
+      "page": 7,
+      "section": null,
+      "start": 1448,
+      "end": 1976,
+      "text": "annual considerations. ARTICLE 13 - CURRENCY 13.1 Except where otherwise expressly provided, all amounts of monies referenced are in US dollars. ARTICLE 14 - BANKING AND ACCOUNTING 14.1 The Company will have a segregated bank account controlled by NVOS for general operating expenses and a segregated investment account for passive short-term secured investments. ARTICLE 15 - FINANCIAL STATEMENTS 15.1 The Company will prepare quarterly statements for review by the Parties, released on the 15th day of each subsequent quarter.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s42",
+          "label": "12.2",
+          "kind": "clause",
+          "page": 7,
+          "start": 1349,
+          "source_heading": "12.2",
+          "parent_section_id": "0442a9b07cd8:structure:s40"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s43",
+          "label": "ARTICLE 13 - CURRENCY",
+          "kind": "article",
+          "page": 7,
+          "start": 1471,
+          "source_heading": "ARTICLE 13 - CURRENCY",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s44",
+          "label": "13.1",
+          "kind": "clause",
+          "page": 7,
+          "start": 1493,
+          "source_heading": "13.1",
+          "parent_section_id": "0442a9b07cd8:structure:s43"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s45",
+          "label": "ARTICLE 14 - BANKING AND ACCOUNTING",
+          "kind": "article",
+          "page": 7,
+          "start": 1593,
+          "source_heading": "ARTICLE 14 - BANKING AND ACCOUNTING",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s46",
+          "label": "14.1",
+          "kind": "clause",
+          "page": 7,
+          "start": 1629,
+          "source_heading": "14.1",
+          "parent_section_id": "0442a9b07cd8:structure:s45"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s47",
+          "label": "ARTICLE 15 - FINANCIAL STATEMENTS",
+          "kind": "article",
+          "page": 7,
+          "start": 1812,
+          "source_heading": "ARTICLE 15 - FINANCIAL STATEMENTS",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s48",
+          "label": "15.1",
+          "kind": "clause",
+          "page": 7,
+          "start": 1846,
+          "source_heading": "15.1",
+          "parent_section_id": "0442a9b07cd8:structure:s47"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1448,
+          "end": 1471,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s42",
+            "label": "12.2",
+            "kind": "clause",
+            "page": 7,
+            "start": 1349,
+            "source_heading": "12.2",
+            "parent_section_id": "0442a9b07cd8:structure:s40"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1471,
+          "end": 1493,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s43",
+            "label": "ARTICLE 13 - CURRENCY",
+            "kind": "article",
+            "page": 7,
+            "start": 1471,
+            "source_heading": "ARTICLE 13 - CURRENCY",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1493,
+          "end": 1593,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s44",
+            "label": "13.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 1493,
+            "source_heading": "13.1",
+            "parent_section_id": "0442a9b07cd8:structure:s43"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1593,
+          "end": 1629,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s45",
+            "label": "ARTICLE 14 - BANKING AND ACCOUNTING",
+            "kind": "article",
+            "page": 7,
+            "start": 1593,
+            "source_heading": "ARTICLE 14 - BANKING AND ACCOUNTING",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1629,
+          "end": 1812,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s46",
+            "label": "14.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 1629,
+            "source_heading": "14.1",
+            "parent_section_id": "0442a9b07cd8:structure:s45"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1812,
+          "end": 1846,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s47",
+            "label": "ARTICLE 15 - FINANCIAL STATEMENTS",
+            "kind": "article",
+            "page": 7,
+            "start": 1812,
+            "source_heading": "ARTICLE 15 - FINANCIAL STATEMENTS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1846,
+          "end": 1976,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s48",
+            "label": "15.1",
+            "kind": "clause",
+            "page": 7,
+            "start": 1846,
+            "source_heading": "15.1",
+            "parent_section_id": "0442a9b07cd8:structure:s47"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p8:c13",
+      "contract_id": "0442a9b07cd8",
+      "page": 8,
+      "section": null,
+      "start": 0,
+      "end": 1797,
+      "text": "15.2 The Company’s audited annual filing will be prepared in accordance to NVOS requirements for the purposes of consolidation on a US GAAP accounting basis. 15.3 The Company’s fiscal year is September 1 through August 31. ARTICLE 16 - TAXES 16.1 The Company will ensure timely remittance of all tax liabilities and ensure specific adherence to any specific tax considerations. HGF will ensure maximum tax reduction and where possible elimination of any tax consideration. ARTICLE 17 - PRESERVATION OF RECORDS 17.1 All company records will be kept for a minimum of five (5) years unless otherwise required by federal or provincial law. ARTICLE 18 - ASSIGNMENT BY NVOS 18.1 During the term of this agreement NVOS shall have the right to assign, transfer or sell all or part of its interest in the agreement upon the terms and conditions herein, subject only to prior written notice to HGF. ARTICLE 19 - ASSIGNMENT BY HGF 19.1 During the term of this agreement HGF shall have the right, upon written approval of NVOS, to assign, transfer or sell all or part of their interest in this agreement. ARTICLE 20 - BEST EFFORTS 20.1 NVOS and HGF covenant and agree to make their best efforts to fully develop the Primary Projects as well as all projects associated to this agreement as per this agreement at all times faithfully, honestly and diligently perform or cause to be performed their obligations hereunder and to continuously exert best efforts to promote and enhance the business and in that regards they hereby covenant and agree, so long as this Agreement shall remain in effect, to operate the business, as to preserve, maintain and enhance the reputation of NVOS and HGF through the Company. ARTICLE 21 - DISPUTES 21.1 The Parties shall negotiate in good faith and make every effort to settle",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s49",
+          "label": "15.2",
+          "kind": "clause",
+          "page": 8,
+          "start": 0,
+          "source_heading": "15.2",
+          "parent_section_id": "0442a9b07cd8:structure:s47"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s50",
+          "label": "15.3 The Company’s fiscal year is September 1 through August 31.",
+          "kind": "clause",
+          "page": 8,
+          "start": 158,
+          "source_heading": "15.3 The Company’s fiscal year is September 1 through August 31.",
+          "parent_section_id": "0442a9b07cd8:structure:s47"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s51",
+          "label": "ARTICLE 16 - TAXES",
+          "kind": "article",
+          "page": 8,
+          "start": 223,
+          "source_heading": "ARTICLE 16 - TAXES",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s52",
+          "label": "16.1",
+          "kind": "clause",
+          "page": 8,
+          "start": 242,
+          "source_heading": "16.1",
+          "parent_section_id": "0442a9b07cd8:structure:s51"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s53",
+          "label": "ARTICLE 17 - PRESERVATION OF RECORDS",
+          "kind": "article",
+          "page": 8,
+          "start": 473,
+          "source_heading": "ARTICLE 17 - PRESERVATION OF RECORDS",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s54",
+          "label": "17.1",
+          "kind": "clause",
+          "page": 8,
+          "start": 510,
+          "source_heading": "17.1",
+          "parent_section_id": "0442a9b07cd8:structure:s53"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s55",
+          "label": "ARTICLE 18 - ASSIGNMENT BY NVOS",
+          "kind": "article",
+          "page": 8,
+          "start": 636,
+          "source_heading": "ARTICLE 18 - ASSIGNMENT BY NVOS",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s56",
+          "label": "18.1",
+          "kind": "clause",
+          "page": 8,
+          "start": 668,
+          "source_heading": "18.1",
+          "parent_section_id": "0442a9b07cd8:structure:s55"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s57",
+          "label": "ARTICLE 19 - ASSIGNMENT BY HGF",
+          "kind": "article",
+          "page": 8,
+          "start": 889,
+          "source_heading": "ARTICLE 19 - ASSIGNMENT BY HGF",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s58",
+          "label": "19.1",
+          "kind": "clause",
+          "page": 8,
+          "start": 920,
+          "source_heading": "19.1",
+          "parent_section_id": "0442a9b07cd8:structure:s57"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s59",
+          "label": "ARTICLE 20 - BEST EFFORTS",
+          "kind": "article",
+          "page": 8,
+          "start": 1093,
+          "source_heading": "ARTICLE 20 - BEST EFFORTS",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s60",
+          "label": "20.1",
+          "kind": "clause",
+          "page": 8,
+          "start": 1119,
+          "source_heading": "20.1",
+          "parent_section_id": "0442a9b07cd8:structure:s59"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s61",
+          "label": "ARTICLE 21 - DISPUTES",
+          "kind": "article",
+          "page": 8,
+          "start": 1697,
+          "source_heading": "ARTICLE 21 - DISPUTES",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s62",
+          "label": "21.1",
+          "kind": "clause",
+          "page": 8,
+          "start": 1719,
+          "source_heading": "21.1",
+          "parent_section_id": "0442a9b07cd8:structure:s61"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 158,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s49",
+            "label": "15.2",
+            "kind": "clause",
+            "page": 8,
+            "start": 0,
+            "source_heading": "15.2",
+            "parent_section_id": "0442a9b07cd8:structure:s47"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 158,
+          "end": 223,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s50",
+            "label": "15.3 The Company’s fiscal year is September 1 through August 31.",
+            "kind": "clause",
+            "page": 8,
+            "start": 158,
+            "source_heading": "15.3 The Company’s fiscal year is September 1 through August 31.",
+            "parent_section_id": "0442a9b07cd8:structure:s47"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 223,
+          "end": 242,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s51",
+            "label": "ARTICLE 16 - TAXES",
+            "kind": "article",
+            "page": 8,
+            "start": 223,
+            "source_heading": "ARTICLE 16 - TAXES",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 242,
+          "end": 473,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s52",
+            "label": "16.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 242,
+            "source_heading": "16.1",
+            "parent_section_id": "0442a9b07cd8:structure:s51"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 473,
+          "end": 510,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s53",
+            "label": "ARTICLE 17 - PRESERVATION OF RECORDS",
+            "kind": "article",
+            "page": 8,
+            "start": 473,
+            "source_heading": "ARTICLE 17 - PRESERVATION OF RECORDS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 510,
+          "end": 636,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s54",
+            "label": "17.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 510,
+            "source_heading": "17.1",
+            "parent_section_id": "0442a9b07cd8:structure:s53"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 636,
+          "end": 668,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s55",
+            "label": "ARTICLE 18 - ASSIGNMENT BY NVOS",
+            "kind": "article",
+            "page": 8,
+            "start": 636,
+            "source_heading": "ARTICLE 18 - ASSIGNMENT BY NVOS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 668,
+          "end": 889,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s56",
+            "label": "18.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 668,
+            "source_heading": "18.1",
+            "parent_section_id": "0442a9b07cd8:structure:s55"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 889,
+          "end": 920,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s57",
+            "label": "ARTICLE 19 - ASSIGNMENT BY HGF",
+            "kind": "article",
+            "page": 8,
+            "start": 889,
+            "source_heading": "ARTICLE 19 - ASSIGNMENT BY HGF",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 920,
+          "end": 1093,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s58",
+            "label": "19.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 920,
+            "source_heading": "19.1",
+            "parent_section_id": "0442a9b07cd8:structure:s57"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1093,
+          "end": 1119,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s59",
+            "label": "ARTICLE 20 - BEST EFFORTS",
+            "kind": "article",
+            "page": 8,
+            "start": 1093,
+            "source_heading": "ARTICLE 20 - BEST EFFORTS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1119,
+          "end": 1697,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s60",
+            "label": "20.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 1119,
+            "source_heading": "20.1",
+            "parent_section_id": "0442a9b07cd8:structure:s59"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1697,
+          "end": 1719,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s61",
+            "label": "ARTICLE 21 - DISPUTES",
+            "kind": "article",
+            "page": 8,
+            "start": 1697,
+            "source_heading": "ARTICLE 21 - DISPUTES",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1719,
+          "end": 1797,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s62",
+            "label": "21.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 1719,
+            "source_heading": "21.1",
+            "parent_section_id": "0442a9b07cd8:structure:s61"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p8:c14",
+      "contract_id": "0442a9b07cd8",
+      "page": 8,
+      "section": null,
+      "start": 1447,
+      "end": 2560,
+      "text": " promote and enhance the business and in that regards they hereby covenant and agree, so long as this Agreement shall remain in effect, to operate the business, as to preserve, maintain and enhance the reputation of NVOS and HGF through the Company. ARTICLE 21 - DISPUTES 21.1 The Parties shall negotiate in good faith and make every effort to settle any dispute, or claim, that may arise out of, or relate to, the Agreement. If agreement cannot be reached, an aggrieved Party shall, if he intends to proceed further in terms of Section 21.2 hereof, advise all other Parties in writing that negotiations have failed and that he intends to refer the matter to mediation in terms of Section 21.2. 21.2 Not earlier than ten (10) working days after having advised the other Party, in terms of Section 21.2, that negotiations in regard to a dispute have failed, an aggrieved Party may require that the dispute be referred, without legal representation, to mediation by a single mediator. The mediator shall be selected by agreement between the Parties. The costs of the mediation shall be borne equally by the Parties.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s60",
+          "label": "20.1",
+          "kind": "clause",
+          "page": 8,
+          "start": 1119,
+          "source_heading": "20.1",
+          "parent_section_id": "0442a9b07cd8:structure:s59"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s61",
+          "label": "ARTICLE 21 - DISPUTES",
+          "kind": "article",
+          "page": 8,
+          "start": 1697,
+          "source_heading": "ARTICLE 21 - DISPUTES",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s62",
+          "label": "21.1",
+          "kind": "clause",
+          "page": 8,
+          "start": 1719,
+          "source_heading": "21.1",
+          "parent_section_id": "0442a9b07cd8:structure:s61"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s63",
+          "label": "21.2",
+          "kind": "clause",
+          "page": 8,
+          "start": 2142,
+          "source_heading": "21.2",
+          "parent_section_id": "0442a9b07cd8:structure:s61"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1447,
+          "end": 1697,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s60",
+            "label": "20.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 1119,
+            "source_heading": "20.1",
+            "parent_section_id": "0442a9b07cd8:structure:s59"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1697,
+          "end": 1719,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s61",
+            "label": "ARTICLE 21 - DISPUTES",
+            "kind": "article",
+            "page": 8,
+            "start": 1697,
+            "source_heading": "ARTICLE 21 - DISPUTES",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1719,
+          "end": 2142,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s62",
+            "label": "21.1",
+            "kind": "clause",
+            "page": 8,
+            "start": 1719,
+            "source_heading": "21.1",
+            "parent_section_id": "0442a9b07cd8:structure:s61"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2142,
+          "end": 2560,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s63",
+            "label": "21.2",
+            "kind": "clause",
+            "page": 8,
+            "start": 2142,
+            "source_heading": "21.2",
+            "parent_section_id": "0442a9b07cd8:structure:s61"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p9:c15",
+      "contract_id": "0442a9b07cd8",
+      "page": 9,
+      "section": null,
+      "start": 0,
+      "end": 1792,
+      "text": "The mediator shall convene a hearing of the Parties and may hold separate discussions with either Party and shall assist the Parties in reaching a mutually acceptable settlement of their differences through means of reconciliation, interpretation, clarification, suggestion and advice. The Parties shall record such agreement in writing and thereafter they shall be bound by such agreement. The mediator is authorised to end the mediation process whenever in his opinion further efforts at mediation would not contribute to a resolution of the dispute between the Parties. 21.3 Where a dispute or claim is not resolved by mediation, it shall be referred to arbitration by a single arbitrator to be selected by agreement between the Parties. The Party requiring referral to arbitration shall notify the other Party, in writing, thereof, not later than thirty (30) calendar days after the mediator has expressed his opinion, failing which the mediator’s opinion shall be deemed to have been accepted by the Parties and shall be put into effect. Arbitration shall be conducted in accordance with the provisions of the Arbitration Act No. 42 of 1965, as amended, and in accordance with such procedure as may be agreed by the Parties or, failing such agreement, in accordance with the rules for the Conduct of Arbitrations published by the Association of Arbitrators and current at the date that the arbitrator is appointed. The decisions of the arbitrator shall be final and binding on the Parties, shall be carried into immediate effect and, if necessary, be made an order of any court of competent jurisdiction. ARTICLE 22 - INDEMNIFICATION 22.1 The Parties agree to mutually defend, indemnify and save one another harmless from and against any claims, demands, actions, losses, damages, costs,",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s63",
+          "label": "21.2",
+          "kind": "clause",
+          "page": 8,
+          "start": 2142,
+          "source_heading": "21.2",
+          "parent_section_id": "0442a9b07cd8:structure:s61"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s64",
+          "label": "21.3",
+          "kind": "clause",
+          "page": 9,
+          "start": 573,
+          "source_heading": "21.3",
+          "parent_section_id": "0442a9b07cd8:structure:s61"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s65",
+          "label": "ARTICLE 22 - INDEMNIFICATION",
+          "kind": "article",
+          "page": 9,
+          "start": 1610,
+          "source_heading": "ARTICLE 22 - INDEMNIFICATION",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s66",
+          "label": "22.1",
+          "kind": "clause",
+          "page": 9,
+          "start": 1639,
+          "source_heading": "22.1",
+          "parent_section_id": "0442a9b07cd8:structure:s65"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 573,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s63",
+            "label": "21.2",
+            "kind": "clause",
+            "page": 8,
+            "start": 2142,
+            "source_heading": "21.2",
+            "parent_section_id": "0442a9b07cd8:structure:s61"
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 573,
+          "end": 1610,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s64",
+            "label": "21.3",
+            "kind": "clause",
+            "page": 9,
+            "start": 573,
+            "source_heading": "21.3",
+            "parent_section_id": "0442a9b07cd8:structure:s61"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1610,
+          "end": 1639,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s65",
+            "label": "ARTICLE 22 - INDEMNIFICATION",
+            "kind": "article",
+            "page": 9,
+            "start": 1610,
+            "source_heading": "ARTICLE 22 - INDEMNIFICATION",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1639,
+          "end": 1792,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s66",
+            "label": "22.1",
+            "kind": "clause",
+            "page": 9,
+            "start": 1639,
+            "source_heading": "22.1",
+            "parent_section_id": "0442a9b07cd8:structure:s65"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p9:c16",
+      "contract_id": "0442a9b07cd8",
+      "page": 9,
+      "section": null,
+      "start": 1442,
+      "end": 2703,
+      "text": "rbitrator shall be final and binding on the Parties, shall be carried into immediate effect and, if necessary, be made an order of any court of competent jurisdiction. ARTICLE 22 - INDEMNIFICATION 22.1 The Parties agree to mutually defend, indemnify and save one another harmless from and against any claims, demands, actions, losses, damages, costs, charges, liabilities and any expenses, including legal fees of whatever kind arising out of or in connection with each parties’ activities conducted pursuant to this Agreement. ARTICLE 23 - CONFORMITY WITH LAWS 23.1 In this Agreement, the singular includes the plural and the masculine includes the feminine and neuter and vice versa unless the context otherwise requires. 23.2 If any provision or part of any provision in this Agreement is void for any reason or found to be unenforceable, it may be severed without affecting the validity and enforceability of the balance of the Agreement. 23.3 This Agreement binds and benefits the parties and their respective heirs, executors, administrators, personal representatives, successors and assigns. 23.4 This Agreement contains the sole and entire agreement between the parties and supersedes any and all other agreements, both verbal and written, between them.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s64",
+          "label": "21.3",
+          "kind": "clause",
+          "page": 9,
+          "start": 573,
+          "source_heading": "21.3",
+          "parent_section_id": "0442a9b07cd8:structure:s61"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s65",
+          "label": "ARTICLE 22 - INDEMNIFICATION",
+          "kind": "article",
+          "page": 9,
+          "start": 1610,
+          "source_heading": "ARTICLE 22 - INDEMNIFICATION",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s66",
+          "label": "22.1",
+          "kind": "clause",
+          "page": 9,
+          "start": 1639,
+          "source_heading": "22.1",
+          "parent_section_id": "0442a9b07cd8:structure:s65"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s67",
+          "label": "ARTICLE 23 - CONFORMITY WITH LAWS",
+          "kind": "article",
+          "page": 9,
+          "start": 1970,
+          "source_heading": "ARTICLE 23 - CONFORMITY WITH LAWS",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s68",
+          "label": "23.1",
+          "kind": "clause",
+          "page": 9,
+          "start": 2004,
+          "source_heading": "23.1",
+          "parent_section_id": "0442a9b07cd8:structure:s67"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s69",
+          "label": "23.2",
+          "kind": "clause",
+          "page": 9,
+          "start": 2166,
+          "source_heading": "23.2",
+          "parent_section_id": "0442a9b07cd8:structure:s67"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s70",
+          "label": "23.3",
+          "kind": "clause",
+          "page": 9,
+          "start": 2385,
+          "source_heading": "23.3",
+          "parent_section_id": "0442a9b07cd8:structure:s67"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s71",
+          "label": "23.4",
+          "kind": "clause",
+          "page": 9,
+          "start": 2541,
+          "source_heading": "23.4",
+          "parent_section_id": "0442a9b07cd8:structure:s67"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1442,
+          "end": 1610,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s64",
+            "label": "21.3",
+            "kind": "clause",
+            "page": 9,
+            "start": 573,
+            "source_heading": "21.3",
+            "parent_section_id": "0442a9b07cd8:structure:s61"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1610,
+          "end": 1639,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s65",
+            "label": "ARTICLE 22 - INDEMNIFICATION",
+            "kind": "article",
+            "page": 9,
+            "start": 1610,
+            "source_heading": "ARTICLE 22 - INDEMNIFICATION",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1639,
+          "end": 1970,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s66",
+            "label": "22.1",
+            "kind": "clause",
+            "page": 9,
+            "start": 1639,
+            "source_heading": "22.1",
+            "parent_section_id": "0442a9b07cd8:structure:s65"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1970,
+          "end": 2004,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s67",
+            "label": "ARTICLE 23 - CONFORMITY WITH LAWS",
+            "kind": "article",
+            "page": 9,
+            "start": 1970,
+            "source_heading": "ARTICLE 23 - CONFORMITY WITH LAWS",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2004,
+          "end": 2166,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s68",
+            "label": "23.1",
+            "kind": "clause",
+            "page": 9,
+            "start": 2004,
+            "source_heading": "23.1",
+            "parent_section_id": "0442a9b07cd8:structure:s67"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2166,
+          "end": 2385,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s69",
+            "label": "23.2",
+            "kind": "clause",
+            "page": 9,
+            "start": 2166,
+            "source_heading": "23.2",
+            "parent_section_id": "0442a9b07cd8:structure:s67"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2385,
+          "end": 2541,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s70",
+            "label": "23.3",
+            "kind": "clause",
+            "page": 9,
+            "start": 2385,
+            "source_heading": "23.3",
+            "parent_section_id": "0442a9b07cd8:structure:s67"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2541,
+          "end": 2703,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s71",
+            "label": "23.4",
+            "kind": "clause",
+            "page": 9,
+            "start": 2541,
+            "source_heading": "23.4",
+            "parent_section_id": "0442a9b07cd8:structure:s67"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p10:c17",
+      "contract_id": "0442a9b07cd8",
+      "page": 10,
+      "section": null,
+      "start": 0,
+      "end": 1383,
+      "text": "23.5 The parties agree that neither of them has made any representations with respect to the subject matter of this Agreement, or any representations inducing the execution and delivery hereof, except such representations as are specifically set forth herein. ARTICLE 24 - CONFIDENTIALITY 24.1 The parties shall keep confidential all business terms and conditions of this Agreement and neither shall release such information to any other party without the express written consent of the other, in the case of NVOS, it is understood that NVOS will be filing this Agreement with the Security Exchange Commission of the United States of America in a matter compliant to publicly listed company rules. ARTICLE 25 - ENTIRE AGREEMENT 25.1 No waiver or modification of this Agreement or of any covenant, condition or limitation herein contained shall be valid unless in writing and duly executed by the party to be charged therewith. 25.2 Furthermore, no evidence of any waiver or modification shall be offered or received in evidence in any proceeding, arbitration, or litigation between the parties arising out of or affecting this agreement, or the rights or obligations of any party hereunder, unless such waiver or modification is in writing, duly executed as aforesaid. 25.3 The provisions of this paragraph may not be waived as set forth herein. [Signatures Appear on Following Page]",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s72",
+          "label": "23.5",
+          "kind": "clause",
+          "page": 10,
+          "start": 0,
+          "source_heading": "23.5",
+          "parent_section_id": "0442a9b07cd8:structure:s67"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s73",
+          "label": "ARTICLE 24 - CONFIDENTIALITY",
+          "kind": "article",
+          "page": 10,
+          "start": 260,
+          "source_heading": "ARTICLE 24 - CONFIDENTIALITY",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s74",
+          "label": "24.1",
+          "kind": "clause",
+          "page": 10,
+          "start": 289,
+          "source_heading": "24.1",
+          "parent_section_id": "0442a9b07cd8:structure:s73"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s75",
+          "label": "ARTICLE 25 - ENTIRE AGREEMENT",
+          "kind": "article",
+          "page": 10,
+          "start": 698,
+          "source_heading": "ARTICLE 25 - ENTIRE AGREEMENT",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s76",
+          "label": "25.1",
+          "kind": "clause",
+          "page": 10,
+          "start": 728,
+          "source_heading": "25.1",
+          "parent_section_id": "0442a9b07cd8:structure:s75"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s77",
+          "label": "25.2",
+          "kind": "clause",
+          "page": 10,
+          "start": 927,
+          "source_heading": "25.2",
+          "parent_section_id": "0442a9b07cd8:structure:s75"
+        },
+        {
+          "section_id": "0442a9b07cd8:structure:s78",
+          "label": "25.3 The provisions of this paragraph may not be waived as set forth herein.",
+          "kind": "clause",
+          "page": 10,
+          "start": 1269,
+          "source_heading": "25.3 The provisions of this paragraph may not be waived as set forth herein.",
+          "parent_section_id": "0442a9b07cd8:structure:s75"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 260,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s72",
+            "label": "23.5",
+            "kind": "clause",
+            "page": 10,
+            "start": 0,
+            "source_heading": "23.5",
+            "parent_section_id": "0442a9b07cd8:structure:s67"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 260,
+          "end": 289,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s73",
+            "label": "ARTICLE 24 - CONFIDENTIALITY",
+            "kind": "article",
+            "page": 10,
+            "start": 260,
+            "source_heading": "ARTICLE 24 - CONFIDENTIALITY",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 289,
+          "end": 698,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s74",
+            "label": "24.1",
+            "kind": "clause",
+            "page": 10,
+            "start": 289,
+            "source_heading": "24.1",
+            "parent_section_id": "0442a9b07cd8:structure:s73"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 698,
+          "end": 728,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s75",
+            "label": "ARTICLE 25 - ENTIRE AGREEMENT",
+            "kind": "article",
+            "page": 10,
+            "start": 698,
+            "source_heading": "ARTICLE 25 - ENTIRE AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 728,
+          "end": 927,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s76",
+            "label": "25.1",
+            "kind": "clause",
+            "page": 10,
+            "start": 728,
+            "source_heading": "25.1",
+            "parent_section_id": "0442a9b07cd8:structure:s75"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 927,
+          "end": 1269,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s77",
+            "label": "25.2",
+            "kind": "clause",
+            "page": 10,
+            "start": 927,
+            "source_heading": "25.2",
+            "parent_section_id": "0442a9b07cd8:structure:s75"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1269,
+          "end": 1383,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s78",
+            "label": "25.3 The provisions of this paragraph may not be waived as set forth herein.",
+            "kind": "clause",
+            "page": 10,
+            "start": 1269,
+            "source_heading": "25.3 The provisions of this paragraph may not be waived as set forth herein.",
+            "parent_section_id": "0442a9b07cd8:structure:s75"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p11:c18",
+      "contract_id": "0442a9b07cd8",
+      "page": 11,
+      "section": "ARTICLE 26 - AFFIRMATION AND EXECUTION",
+      "start": 0,
+      "end": 505,
+      "text": "ARTICLE 26 - AFFIRMATION AND EXECUTION Novo Integrated Sciences Inc. By: /s/ Robert Mattacchione Name: Robert Mattacchione Title: CEO Date: December 19, 2019 Address for Notices: 119 Westcreek Drive Unit 1 Woodbridge, Ontario, Canada, L4L 9N6 Email: xxxxxxxxx@xxxxxxx.com Harvest Gold Farms Inc. By: /s/ Michael Scully Name: Michael Scully, BBA J.D. Title: President Date: December 19, 2019 Address for Notices: 866 E. H. Daigle Blvd. Grand Falls, New Brunswick, Canada, E3Z 3E8 Email: xxxxxxxxx@gmail.com",
+      "metadata_version": "source-structure-v1",
+      "section_status": "single_section",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s79",
+          "label": "ARTICLE 26 - AFFIRMATION AND EXECUTION",
+          "kind": "article",
+          "page": 11,
+          "start": 0,
+          "source_heading": "ARTICLE 26 - AFFIRMATION AND EXECUTION",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 505,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s79",
+            "label": "ARTICLE 26 - AFFIRMATION AND EXECUTION",
+            "kind": "article",
+            "page": 11,
+            "start": 0,
+            "source_heading": "ARTICLE 26 - AFFIRMATION AND EXECUTION",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "0442a9b07cd8:v2:p12:c19",
+      "contract_id": "0442a9b07cd8",
+      "page": 12,
+      "section": "SCHEDULE A",
+      "start": 0,
+      "end": 131,
+      "text": "SCHEDULE A Acreage Identification for the Primary Project Disclosed in certificate of Robert Mattacchione, dated December 18, 2019.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "single_section",
+      "section_refs": [
+        {
+          "section_id": "0442a9b07cd8:structure:s80",
+          "label": "SCHEDULE A",
+          "kind": "schedule",
+          "page": 12,
+          "start": 0,
+          "source_heading": "SCHEDULE A",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 131,
+          "section": {
+            "section_id": "0442a9b07cd8:structure:s80",
+            "label": "SCHEDULE A",
+            "kind": "schedule",
+            "page": 12,
+            "start": 0,
+            "source_heading": "SCHEDULE A",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    }
+  ]
+}

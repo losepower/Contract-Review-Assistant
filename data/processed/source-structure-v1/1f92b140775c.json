@@ -1,0 +1,2272 @@
+{
+  "metadata_version": "source-structure-v1",
+  "contract_id": "1f92b140775c",
+  "document_sha256": "e18f3010b7df2b9e14692a8c4293e197aadb457455b87ef418c0035b402fa1a3",
+  "frozen_v2_nonnull_single_section": 1,
+  "pages": [
+    {
+      "page": 1,
+      "text": "COOPERATION AGREEMENT made by and between HPIL ENERGYTECH Inc. and GINARES GROUP AG January 5, 2015",
+      "page_kind": "text_page",
+      "markers": [],
+      "spans": [
+        {
+          "start": 0,
+          "end": 99,
+          "section_ref": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Table of Contents 1. Term........................................................................................................................................... 2 2. Goals And Objectives................................................................................................................ 2 3. Obligations Of The Parties........................................................................................................ 3 4. Confidentiality........................................................................................................................... 3 5. Relation Of The Parties............................................................................................................. 3 6. Closing....................................................................................................................................... 3 7. Representations, Warranties, And Covenants Of GINARES.................................................... 3 8. Representations, Warranties, And Covenants Of HPIL ET...................................................... 4 9. GINARES’s Indemnity.............................................................................................................. 5 10. HPIL ET’s Indemnity............................................................................................................... 5 11. Payment Of Expenses................................................................................................................ 5 12. Approval Of Counsel................................................................................................................. 5 13. Notices....................................................................................................................................... 6 14. Additional Undertakings............................................................................................................ 6 15. Compliance With The Foreign Corrupt Practices Act And Export Control And Antiboycott Laws........................................................................................................................................... 7 16. Arbitration.................................................................................................................................. 7 17. Governing Law.......................................................................................................................... 7 18. Binding Effect............................................................................................................................ 7 19. Counterparts............................................................................................................................... 7 20. No Reliance............................................................................................................................... 8 21. Early Termination...................................................................................................................... 8 22. Captions..................................................................................................................................... 8 23. Entire Agreement....................................................................................................................... 8 1",
+      "page_kind": "table_of_contents",
+      "markers": [],
+      "spans": [
+        {
+          "start": 0,
+          "end": 3325,
+          "section_ref": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "COOPERATION AGREEMENT THIS COOPERATION AGREEMENT (“Agreement”) is signed this 5 th day of January, 2015 (the “Closing Date”), by and between HPIL ENERGYTECH Inc. , a Nevada (USA) corporation (hereafter “HPIL ET”) and GINARES GROUP AG , a private company domiciled in Switzerland (hereafter “GINARES”). R E C I T A L S: The following is a recital of facts underlying this Agreement: A. HPIL ET is focused on investing in both private and public companies in the energy business sector. HPIL ET does not restrict its potential candidate target companies to any specific geographical location and thus acquires various types of business in the energy sector. HPIL ET is active with the acquisitions of intellectual properties and technologies in the energy sector. B. HPIL ET is a wholly owned subsidiary of HPIL Holding, a Nevada (USA) corporation and a worldwide diversified investing holding company. HPIL Holding is a US Public and SEC reporting company. C. GINARES is an operating international Swiss holding corporation that provides global and independent renewable energy solutions, in particular related to its NCT technology (Natural Conversion Technology), a catalytic conversion compression to convert general organic waste (MSW - Municipal Solid Waste) and all kinds of biomass into liquid fuel energy (such as kerosene and/or diesel) as well as the further production of electricity, that it has an energy efficiency rate and no toxic chemical byproducts. D. GINARES operates, and has always operated, according to all regulations in force and is fully respectful of the environment. GINARES periodically evaluates it’s conformity to applicable regulations and obtains the necessary permits, clearances and certificates. NOW, THEREFORE, HPIL ET and GINARES (hereafter the “Party” or collectively the “Parties”) in consideration of and in reliance upon the representations, warranties, covenants and agreements contained herein, hereby agree to cooperate together to expand the GINARES projects and bind themselves to undertake this Agreement under the following terms and conditions: 1. Term The term of this Agreement shall be one (1) year unless terminated earlier in accordance with the terms of this Agreement (the \"Term\"). 2. Goals And Objectives The Parties are working cooperatively to develop and cooperate to expand the GINARES projects. The Parties agree to develop a list of target cooperation projects and common goals, and consequent agreements if required, within six (6) Months of signing this Agreement. 2",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 956,
+          "kind": "clause",
+          "label": "C.",
+          "source_heading": "C."
+        },
+        {
+          "start": 1467,
+          "kind": "clause",
+          "label": "D.",
+          "source_heading": "D."
+        },
+        {
+          "start": 2095,
+          "kind": "clause",
+          "label": "1. Term",
+          "source_heading": "1. Term"
+        },
+        {
+          "start": 2239,
+          "kind": "clause",
+          "label": "2. Goals And Objectives",
+          "source_heading": "2. Goals And Objectives"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 956,
+          "section_ref": null,
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 956,
+          "end": 1467,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s1",
+            "label": "C.",
+            "kind": "clause",
+            "page": 3,
+            "start": 956,
+            "source_heading": "C.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1467,
+          "end": 2095,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s2",
+            "label": "D.",
+            "kind": "clause",
+            "page": 3,
+            "start": 1467,
+            "source_heading": "D.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2095,
+          "end": 2239,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s3",
+            "label": "1. Term",
+            "kind": "clause",
+            "page": 3,
+            "start": 2095,
+            "source_heading": "1. Term",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2239,
+          "end": 2532,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s4",
+            "label": "2. Goals And Objectives",
+            "kind": "clause",
+            "page": 3,
+            "start": 2239,
+            "source_heading": "2. Goals And Objectives",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "3. Obligations Of The Parties 3.1. HPIL ET’s obligations under this Agreement are to: (i) Follow up on developments regarding GINARES; (ii) Work with GINARES as appropriate. 3.2. GINARES’s obligations under this Agreement are to: (i) Keep HPIL ET aware of developments regarding GINARES; (ii) Work with HPIL ET as appropriate. 4. Confidentiality Subject to sub-clause below, each Party shall treat as strictly confidential all information received or obtained as a result of entering into or performing this Agreement. Each Party may disclose information which would otherwise be confidential if and to the extent: (i) required by the law of any relevant jurisdiction; (ii) the information has come into the public domain through no fault of that Party; or (iii) the other Party has given prior written approval to the disclosure, provided that any such information disclosed shall be disclosed only after consultation with and notice to the other Party. 5. Relation Of The Parties The nature of relationship between the Parties is that of two independent contractor's working together to achieve common goals. There is no payment or compensation contemplated under this Agreement. 6. Closing The closing of this Agreement shall take place at the offices of HPIL ET, 7075 Gratiot Road, Suite One, Saginaw, Michigan 48609 (United States of America), or other mutually agreed upon location. 7. Representations, Warranties, And Covenants Of GINARES GINARES hereby represents, warrants, and covenants to HPIL ET that: 7.1. Authorization This Agreement constitutes a valid and legally binding obligation of GINARES, enforceable in accordance with its terms, except (i) as limited by applicable bankruptcy, insolvency, reorganization, moratorium and other laws of general application affecting enforcement of creditors’ rights generally and (ii) as limited by laws relating to the availability of specific performance, injunctive relief or other equitable remedies. 3",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "3. Obligations Of The Parties",
+          "source_heading": "3. Obligations Of The Parties"
+        },
+        {
+          "start": 30,
+          "kind": "clause",
+          "label": "3.1. HPIL ET’s obligations under this Agreement are to:",
+          "source_heading": "3.1. HPIL ET’s obligations under this Agreement are to:"
+        },
+        {
+          "start": 174,
+          "kind": "clause",
+          "label": "3.2. GINARES’s obligations under this Agreement are to:",
+          "source_heading": "3.2. GINARES’s obligations under this Agreement are to:"
+        },
+        {
+          "start": 327,
+          "kind": "clause",
+          "label": "4. Confidentiality",
+          "source_heading": "4. Confidentiality"
+        },
+        {
+          "start": 955,
+          "kind": "clause",
+          "label": "5. Relation Of The Parties",
+          "source_heading": "5. Relation Of The Parties"
+        },
+        {
+          "start": 1182,
+          "kind": "clause",
+          "label": "6. Closing",
+          "source_heading": "6. Closing"
+        },
+        {
+          "start": 1389,
+          "kind": "clause",
+          "label": "7. Representations, Warranties, And Covenants Of GINARES",
+          "source_heading": "7. Representations, Warranties, And Covenants Of GINARES"
+        },
+        {
+          "start": 1514,
+          "kind": "clause",
+          "label": "7.1. Authorization",
+          "source_heading": "7.1. Authorization"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s5",
+            "label": "3. Obligations Of The Parties",
+            "kind": "clause",
+            "page": 4,
+            "start": 0,
+            "source_heading": "3. Obligations Of The Parties",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 30,
+          "end": 174,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s6",
+            "label": "3.1. HPIL ET’s obligations under this Agreement are to:",
+            "kind": "clause",
+            "page": 4,
+            "start": 30,
+            "source_heading": "3.1. HPIL ET’s obligations under this Agreement are to:",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 174,
+          "end": 327,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s7",
+            "label": "3.2. GINARES’s obligations under this Agreement are to:",
+            "kind": "clause",
+            "page": 4,
+            "start": 174,
+            "source_heading": "3.2. GINARES’s obligations under this Agreement are to:",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 327,
+          "end": 955,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s8",
+            "label": "4. Confidentiality",
+            "kind": "clause",
+            "page": 4,
+            "start": 327,
+            "source_heading": "4. Confidentiality",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 955,
+          "end": 1182,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s9",
+            "label": "5. Relation Of The Parties",
+            "kind": "clause",
+            "page": 4,
+            "start": 955,
+            "source_heading": "5. Relation Of The Parties",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1182,
+          "end": 1389,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s10",
+            "label": "6. Closing",
+            "kind": "clause",
+            "page": 4,
+            "start": 1182,
+            "source_heading": "6. Closing",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1389,
+          "end": 1514,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s11",
+            "label": "7. Representations, Warranties, And Covenants Of GINARES",
+            "kind": "clause",
+            "page": 4,
+            "start": 1389,
+            "source_heading": "7. Representations, Warranties, And Covenants Of GINARES",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1514,
+          "end": 1961,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s12",
+            "label": "7.1. Authorization",
+            "kind": "clause",
+            "page": 4,
+            "start": 1514,
+            "source_heading": "7.1. Authorization",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "7.2. Consents To GINARES’s knowledge, no consent, approval, order or authorization of, or registration, qualification, designation, declaration or filing with, any federal, state or local governmental authority on the part of GINARES is required in connection with the consummation of the transactions contemplated by this Agreement. 7.3. Compliance With Other Instruments The execution, delivery and performance of this Agreement contemplated hereby will not result in a violation of, or default under, any instrument, judgment, order, writ, decree or contract known to GINARES, or an event that results in the creation of any lien, charge or encumbrance upon the Agreement. 7.4. Litigation There is no action, suit, proceeding or investigation pending or, to GINARES’s knowledge, currently threatened that questions the validity of this Agreement, or the right of GINARES to enter into this Agreement. 8. Representations, Warranties, And Covenants Of HPIL ET 8.1. Authorization This Agreement constitutes a valid and legally binding obligation of HPIL ET, enforceable in accordance with its terms, except (i) as limited by applicable bankruptcy, insolvency, reorganization, moratorium and other laws of general application affecting enforcement of creditors’ rights generally and (ii) as limited by laws relating to the availability of specific performance, injunctive relief or other equitable remedies. 8.2. Consents To HPIL ET’s knowledge, no consent, approval, order or authorization of, or registration, qualification, designation, declaration or filing with, any federal, state or local governmental authority on the part of HPIL ET is required in connection with the consummation of the transactions contemplated by this Agreement. 8.3. Compliance With Other Instruments The execution, delivery and performance of this Agreement contemplated hereby will not result in a violation of, or default under, any instrument, judgment, order, writ, decree or contract known to HPIL ET, or an event that results in the creation of any lien, charge or encumbrance upon the Agreement. 8.4. Litigation There is no action, suit, proceeding or investigation pending or, to HPIL ET’s knowledge, currently threatened that questions the validity of this Agreement, or the right of HPIL ET to enter into this Agreement. 4",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "7.2. Consents",
+          "source_heading": "7.2. Consents"
+        },
+        {
+          "start": 334,
+          "kind": "clause",
+          "label": "7.3. Compliance With Other Instruments",
+          "source_heading": "7.3. Compliance With Other Instruments"
+        },
+        {
+          "start": 676,
+          "kind": "clause",
+          "label": "7.4. Litigation",
+          "source_heading": "7.4. Litigation"
+        },
+        {
+          "start": 904,
+          "kind": "clause",
+          "label": "8. Representations, Warranties, And Covenants Of HPIL ET",
+          "source_heading": "8. Representations, Warranties, And Covenants Of HPIL ET"
+        },
+        {
+          "start": 961,
+          "kind": "clause",
+          "label": "8.1. Authorization",
+          "source_heading": "8.1. Authorization"
+        },
+        {
+          "start": 1407,
+          "kind": "clause",
+          "label": "8.2. Consents",
+          "source_heading": "8.2. Consents"
+        },
+        {
+          "start": 1741,
+          "kind": "clause",
+          "label": "8.3. Compliance With Other Instruments",
+          "source_heading": "8.3. Compliance With Other Instruments"
+        },
+        {
+          "start": 2083,
+          "kind": "clause",
+          "label": "8.4. Litigation",
+          "source_heading": "8.4. Litigation"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 334,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s13",
+            "label": "7.2. Consents",
+            "kind": "clause",
+            "page": 5,
+            "start": 0,
+            "source_heading": "7.2. Consents",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 334,
+          "end": 676,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s14",
+            "label": "7.3. Compliance With Other Instruments",
+            "kind": "clause",
+            "page": 5,
+            "start": 334,
+            "source_heading": "7.3. Compliance With Other Instruments",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 676,
+          "end": 904,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s15",
+            "label": "7.4. Litigation",
+            "kind": "clause",
+            "page": 5,
+            "start": 676,
+            "source_heading": "7.4. Litigation",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 904,
+          "end": 961,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s16",
+            "label": "8. Representations, Warranties, And Covenants Of HPIL ET",
+            "kind": "clause",
+            "page": 5,
+            "start": 904,
+            "source_heading": "8. Representations, Warranties, And Covenants Of HPIL ET",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 961,
+          "end": 1407,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s17",
+            "label": "8.1. Authorization",
+            "kind": "clause",
+            "page": 5,
+            "start": 961,
+            "source_heading": "8.1. Authorization",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1407,
+          "end": 1741,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s18",
+            "label": "8.2. Consents",
+            "kind": "clause",
+            "page": 5,
+            "start": 1407,
+            "source_heading": "8.2. Consents",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1741,
+          "end": 2083,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s19",
+            "label": "8.3. Compliance With Other Instruments",
+            "kind": "clause",
+            "page": 5,
+            "start": 1741,
+            "source_heading": "8.3. Compliance With Other Instruments",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2083,
+          "end": 2312,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s20",
+            "label": "8.4. Litigation",
+            "kind": "clause",
+            "page": 5,
+            "start": 2083,
+            "source_heading": "8.4. Litigation",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "9. GINARES’s Indemnity 9.1. HPIL ET shall indemnify, defend, and hold harmless GINARES from, against and with respect to any claim, liability, obligations, loss, damage, assessment, judgment, cost and expense (including, without limitation, reasonable attorneys’ and accountants’ fees and costs and expenses reasonably incurred in investigating, preparing, defending against or prosecuting any litigation or claim, action, suit, proceeding or demand) or any kind or character (collectively, “Losses”) arising out of or in any manner, incident, relating or attributable to: any inaccuracy in any representation or breach of warranty of GINARES contained in this Agreement and (ii) any failure by HPIL ET to perform or observe, or to have performed or observed in full any covenant, agreement or condition to be performed or observed by HPIL ET under this Agreement or any of the other agreements or instruments executed and delivered by HPIL ET on the Closing Date. 9.2. GINARES agrees that the sole and exclusive remedy for money damages related to this Agreement and the transactions contemplated hereby shall be the rights to indemnification set forth in this Section 9. 10. HPIL ET’s Indemnity 10.1. GINARES shall indemnify, defend, and hold harmless HPIL ET from, against and with respect to any claim, liability, obligations, loss, damage, assessment, judgment, cost and expense (including, without limitation, reasonable attorneys’ and accountants’ fees and costs and expenses reasonably incurred in investigating, preparing, defending against or prosecuting any litigation or claim, action, suit, proceeding or demand) or any kind or character (collectively, “Losses”) arising out of or in any manner, incident, relating or attributable to: any inaccuracy in any representation or breach of warranty of HPIL ET contained in this Agreement and (ii) any failure by GINARES to perform or observe, or to have performed or observed, in full any covenant, agreement or condition to be performed or observed by GINARES under this Agreement or any of the other agreements or instruments executed and delivered by GINARES on the Closing Date. 10.2. HPIL ET agrees that the sole and exclusive remedy for money damages relating to this Agreement and the transactions contemplated hereby shall be the rights to indemnification set forth in this Section 10. 11. Payment Of Expenses Each of the Parties shall pay their own expenses associated with this Agreement and the transactions contemplated herein. 12. Approval Of Counsel All instruments or documents to be delivered by any Party to this Agreement shall be in form and content reasonably satisfactory to the counsel for the Party receiving such instrument or document. 5",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "9. GINARES’s Indemnity",
+          "source_heading": "9. GINARES’s Indemnity"
+        },
+        {
+          "start": 23,
+          "kind": "clause",
+          "label": "9.1.",
+          "source_heading": "9.1."
+        },
+        {
+          "start": 965,
+          "kind": "clause",
+          "label": "9.2.",
+          "source_heading": "9.2."
+        },
+        {
+          "start": 1173,
+          "kind": "clause",
+          "label": "10. HPIL ET’s Indemnity",
+          "source_heading": "10. HPIL ET’s Indemnity"
+        },
+        {
+          "start": 1197,
+          "kind": "clause",
+          "label": "10.1.",
+          "source_heading": "10.1."
+        },
+        {
+          "start": 2141,
+          "kind": "clause",
+          "label": "10.2.",
+          "source_heading": "10.2."
+        },
+        {
+          "start": 2352,
+          "kind": "clause",
+          "label": "11. Payment Of Expenses",
+          "source_heading": "11. Payment Of Expenses"
+        },
+        {
+          "start": 2498,
+          "kind": "clause",
+          "label": "12. Approval Of Counsel",
+          "source_heading": "12. Approval Of Counsel"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s21",
+            "label": "9. GINARES’s Indemnity",
+            "kind": "clause",
+            "page": 6,
+            "start": 0,
+            "source_heading": "9. GINARES’s Indemnity",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 23,
+          "end": 965,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s22",
+            "label": "9.1.",
+            "kind": "clause",
+            "page": 6,
+            "start": 23,
+            "source_heading": "9.1.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 965,
+          "end": 1173,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s23",
+            "label": "9.2.",
+            "kind": "clause",
+            "page": 6,
+            "start": 965,
+            "source_heading": "9.2.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1173,
+          "end": 1197,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s24",
+            "label": "10. HPIL ET’s Indemnity",
+            "kind": "clause",
+            "page": 6,
+            "start": 1173,
+            "source_heading": "10. HPIL ET’s Indemnity",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1197,
+          "end": 2141,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s25",
+            "label": "10.1.",
+            "kind": "clause",
+            "page": 6,
+            "start": 1197,
+            "source_heading": "10.1.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2141,
+          "end": 2352,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s26",
+            "label": "10.2.",
+            "kind": "clause",
+            "page": 6,
+            "start": 2141,
+            "source_heading": "10.2.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2352,
+          "end": 2498,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s27",
+            "label": "11. Payment Of Expenses",
+            "kind": "clause",
+            "page": 6,
+            "start": 2352,
+            "source_heading": "11. Payment Of Expenses",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2498,
+          "end": 2720,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s28",
+            "label": "12. Approval Of Counsel",
+            "kind": "clause",
+            "page": 6,
+            "start": 2498,
+            "source_heading": "12. Approval Of Counsel",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "13. Notices All notices and other communications required or permitted hereunder shall be in writing and shall be deemed to have been duly given (a) when delivered in person, (b) five (5) business days after being sent by registered or certified mail, return receipt requested, postage prepaid, (c) when dispatched by electronic facsimile transmission (with confirmation of successful transmission), or (d) one (1) business day after having been dispatched by an internationally recognized overnight courier service, in each case to the appropriate Party at the address or facsimile number specified below: If to HPIL ET: HPIL ENERGYTECH Inc. Attn.: Louis Bertoli, President and CEO 7075 Gratiot Road, Suite One Saginaw, Michigan 48609 United States of America Facsimile No.: 001(248)750-1016 with a copy (which shall not constitute notice) to the following e-mail addresses: info@hpilenergytech.com If to the GINARES: GINARES GROUP AG Attn.: Peter Zu Sayn-Wittgenstein, President and CEO Churerstrasse 47 Pfaeffikon 8808 Switzerland Facsimile No.: +41(55)511-0810 with a copy (which shall not constitute notice) to the following e-mail address: info@ginares.com Any Party hereto may change its address or facsimile number for the purposes of this Section 13 by giving notice as provided herein. 14. Additional Undertakings The Parties shall hereafter each take those actions and execute and deliver those documents and instruments as shall be reasonably necessary in order to fulfill the intent and purpose of this Agreement, and shall cooperate in any filing, registration, investigation or other activity that shall be required or shall occur as a result of or in connection with this transaction. 6",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "13. Notices",
+          "source_heading": "13. Notices"
+        },
+        {
+          "start": 1296,
+          "kind": "clause",
+          "label": "14. Additional Undertakings",
+          "source_heading": "14. Additional Undertakings"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 1296,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s29",
+            "label": "13. Notices",
+            "kind": "clause",
+            "page": 7,
+            "start": 0,
+            "source_heading": "13. Notices",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1296,
+          "end": 1702,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s30",
+            "label": "14. Additional Undertakings",
+            "kind": "clause",
+            "page": 7,
+            "start": 1296,
+            "source_heading": "14. Additional Undertakings",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "15. Compliance With The Foreign Corrupt Practices Act And Export Control And Antiboycott Laws Neither GINARES or HPIL ET or any representative of GINARES or HPIL ET in its capacity as such has violated the Foreign Corrupt Practices Act or the anticorruption laws of any jurisdiction where GINARES or HPIL ET does business. Each of GINARES and HPIL ET has at all times complied with all legal requirements relating to export control and trade sanctions or embargoes. Either GINARES or HPIL ET have violated the antiboycott prohibitions contained in 50 U.S.C. Sections 2401 et seq. or taken any action that can be penalized under Section 999 of the Internal Revenue Code of 1986, as amended. 16. Arbitration Any and all disputes or controversies between the Parties arising out of or in connection with this Agreement shall be finally settled by arbitration in accordance with the Rules of Arbitration of the International Chamber of Commerce; provided, a Party may seek a temporary restraining order, preliminary injunction, or other provisional judicial relief if in its judgment such action is necessary to avoid irreparable damage or to preserve the status quo. Despite any such action for provisional relief, the Parties will continue to participate in good faith in the procedures specified in this Section 16. Each Party shall appoint one arbitrator who shall mutually appoint a third arbitrator who shall be the sole arbitrator for the proceeding. The arbitration shall be held, and any award shall be rendered, in Paris (France), in the English language. The award may include reimbursement of the costs of the arbitration (including, without limitation, reasonable attorney fees) to the prevailing Party or a portion of such costs as determined by the arbitrator. An award of the arbitrator shall be final and binding on the Parties and judgment upon the award rendered by the arbitrator may be entered by any court having jurisdiction. 17. Governing Law This Agreement and its application and interpretation will be governed exclusively by its terms and the laws of the State of Nevada (USA), and excluding any conflicts of law provisions which would require the application of any law other than Nevada. 18. Binding Effect All of the terms and provisions of this Agreement by or for the benefit of the Parties shall be binding upon and inure to the benefit of their successors, assigns, heirs and personal representatives. The rights and obligations provided by this Agreement shall not be assignable by any Party. Except as expressly provided herein, nothing herein is intended to confer upon any person, other than the Parties and their successors, any rights or remedies under or by reason of this Agreement. 19. Counterparts This Agreement may be executed simultaneously in two or more counterparts, each of which shall be deemed an original, but all of which together shall constitute one and the same Agreement. 7",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "15.",
+          "source_heading": "15."
+        },
+        {
+          "start": 690,
+          "kind": "clause",
+          "label": "16. Arbitration",
+          "source_heading": "16. Arbitration"
+        },
+        {
+          "start": 1945,
+          "kind": "clause",
+          "label": "17. Governing Law",
+          "source_heading": "17. Governing Law"
+        },
+        {
+          "start": 2214,
+          "kind": "clause",
+          "label": "18. Binding Effect",
+          "source_heading": "18. Binding Effect"
+        },
+        {
+          "start": 2722,
+          "kind": "clause",
+          "label": "19. Counterparts",
+          "source_heading": "19. Counterparts"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 690,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s31",
+            "label": "15.",
+            "kind": "clause",
+            "page": 8,
+            "start": 0,
+            "source_heading": "15.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 690,
+          "end": 1945,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s32",
+            "label": "16. Arbitration",
+            "kind": "clause",
+            "page": 8,
+            "start": 690,
+            "source_heading": "16. Arbitration",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1945,
+          "end": 2214,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s33",
+            "label": "17. Governing Law",
+            "kind": "clause",
+            "page": 8,
+            "start": 1945,
+            "source_heading": "17. Governing Law",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2214,
+          "end": 2722,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s34",
+            "label": "18. Binding Effect",
+            "kind": "clause",
+            "page": 8,
+            "start": 2214,
+            "source_heading": "18. Binding Effect",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2722,
+          "end": 2929,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s35",
+            "label": "19. Counterparts",
+            "kind": "clause",
+            "page": 8,
+            "start": 2722,
+            "source_heading": "19. Counterparts",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "20. No Reliance No third party is entitled to rely on any of the representations, warranties and agreements contained in this Agreement. The Parties assume no liability to any third party because of any reliance on the representations, warranties and agreements contained in this Agreement. 21. Early Termination The Parties may terminate its performance of related obligations under this Agreement within thirty (30) days of receipt by the Party of written termination notice. 22. Captions Captions to sections and subsections of this Agreement have been included solely for the sake of convenient reference and are entirely without substantive effect. 23. Entire Agreement This Agreement constitutes the entire agreement among the Parties pertaining to the subject matter hereof and supersedes all prior and contemporaneous agreements, understandings, negotiations and discussions, whether oral or written, of the Parties and there are no warranties, representations or other agreements between the Parties in connection with the subject matter hereof except as set forth specifically herein. No amendment, supplement, modification, waiver or termination of this Agreement shall be implied or be binding (including, without limitation, any alleged waiver based on a Party’s knowledge of any inaccuracy in any representation or warranty contained herein) unless in writing and signed by the Party against which such amendment, supplement, modification, waiver or termination is asserted. No waiver of any of the provisions of this Agreement shall be deemed or shall constitute a waiver of any other provision hereof (whether or not similar), nor shall such waiver constitute a continuing waiver unless otherwise expressly therein provided. THIS COOPERATION AGREEMENT has been entered into as of the date first set forth above. GINARES : GINARES GROUP AG, a private company domiciled in Switzerland. By: /s/ Peter Zu Sayn-Wittgenstein ​​. Peter Zu Sayn- Wittgenstein As: President and CEO HPIL ET : HPIL ENERGYTECH Inc., a Nevada (USA) corporation. By: /s/ Louis Bertoli ​​ . Louis Bertoli As: President and CEO 8",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "20. No Reliance",
+          "source_heading": "20. No Reliance"
+        },
+        {
+          "start": 291,
+          "kind": "clause",
+          "label": "21. Early Termination",
+          "source_heading": "21. Early Termination"
+        },
+        {
+          "start": 478,
+          "kind": "clause",
+          "label": "22. Captions",
+          "source_heading": "22. Captions"
+        },
+        {
+          "start": 654,
+          "kind": "clause",
+          "label": "23. Entire Agreement",
+          "source_heading": "23. Entire Agreement"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 291,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s36",
+            "label": "20. No Reliance",
+            "kind": "clause",
+            "page": 9,
+            "start": 0,
+            "source_heading": "20. No Reliance",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 291,
+          "end": 478,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s37",
+            "label": "21. Early Termination",
+            "kind": "clause",
+            "page": 9,
+            "start": 291,
+            "source_heading": "21. Early Termination",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 478,
+          "end": 654,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s38",
+            "label": "22. Captions",
+            "kind": "clause",
+            "page": 9,
+            "start": 478,
+            "source_heading": "22. Captions",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 654,
+          "end": 2113,
+          "section_ref": {
+            "section_id": "1f92b140775c:structure:s39",
+            "label": "23. Entire Agreement",
+            "kind": "clause",
+            "page": 9,
+            "start": 654,
+            "source_heading": "23. Entire Agreement",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "1f92b140775c:v2:p1:c0",
+      "contract_id": "1f92b140775c",
+      "page": 1,
+      "section": null,
+      "start": 0,
+      "end": 99,
+      "text": "COOPERATION AGREEMENT made by and between HPIL ENERGYTECH Inc. and GINARES GROUP AG January 5, 2015",
+      "metadata_version": "source-structure-v1",
+      "section_status": "unknown",
+      "section_refs": [],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 99,
+          "section": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p2:c1",
+      "contract_id": "1f92b140775c",
+      "page": 2,
+      "section": null,
+      "start": 0,
+      "end": 1796,
+      "text": "Table of Contents 1. Term........................................................................................................................................... 2 2. Goals And Objectives................................................................................................................ 2 3. Obligations Of The Parties........................................................................................................ 3 4. Confidentiality........................................................................................................................... 3 5. Relation Of The Parties............................................................................................................. 3 6. Closing....................................................................................................................................... 3 7. Representations, Warranties, And Covenants Of GINARES.................................................... 3 8. Representations, Warranties, And Covenants Of HPIL ET...................................................... 4 9. GINARES’s Indemnity.............................................................................................................. 5 10. HPIL ET’s Indemnity............................................................................................................... 5 11. Payment Of Expenses................................................................................................................ 5 12. Approval Of Counsel................................................................................................................. 5 13. Notices....................................................................................................................................... 6 14.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "unknown",
+      "section_refs": [],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 1796,
+          "section": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p2:c2",
+      "contract_id": "1f92b140775c",
+      "page": 2,
+      "section": null,
+      "start": 1446,
+      "end": 3192,
+      "text": "........................................................ 5 12. Approval Of Counsel................................................................................................................. 5 13. Notices....................................................................................................................................... 6 14. Additional Undertakings............................................................................................................ 6 15. Compliance With The Foreign Corrupt Practices Act And Export Control And Antiboycott Laws........................................................................................................................................... 7 16. Arbitration.................................................................................................................................. 7 17. Governing Law.......................................................................................................................... 7 18. Binding Effect............................................................................................................................ 7 19. Counterparts............................................................................................................................... 7 20. No Reliance............................................................................................................................... 8 21. Early Termination...................................................................................................................... 8 22. Captions..................................................................................................................................... 8 23. Entire",
+      "metadata_version": "source-structure-v1",
+      "section_status": "unknown",
+      "section_refs": [],
+      "section_spans": [
+        {
+          "start": 1446,
+          "end": 3192,
+          "section": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p2:c3",
+      "contract_id": "1f92b140775c",
+      "page": 2,
+      "section": null,
+      "start": 2842,
+      "end": 3325,
+      "text": "............................................... 8 21. Early Termination...................................................................................................................... 8 22. Captions..................................................................................................................................... 8 23. Entire Agreement....................................................................................................................... 8 1",
+      "metadata_version": "source-structure-v1",
+      "section_status": "unknown",
+      "section_refs": [],
+      "section_spans": [
+        {
+          "start": 2842,
+          "end": 3325,
+          "section": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p3:c4",
+      "contract_id": "1f92b140775c",
+      "page": 3,
+      "section": null,
+      "start": 0,
+      "end": 1793,
+      "text": "COOPERATION AGREEMENT THIS COOPERATION AGREEMENT (“Agreement”) is signed this 5 th day of January, 2015 (the “Closing Date”), by and between HPIL ENERGYTECH Inc. , a Nevada (USA) corporation (hereafter “HPIL ET”) and GINARES GROUP AG , a private company domiciled in Switzerland (hereafter “GINARES”). R E C I T A L S: The following is a recital of facts underlying this Agreement: A. HPIL ET is focused on investing in both private and public companies in the energy business sector. HPIL ET does not restrict its potential candidate target companies to any specific geographical location and thus acquires various types of business in the energy sector. HPIL ET is active with the acquisitions of intellectual properties and technologies in the energy sector. B. HPIL ET is a wholly owned subsidiary of HPIL Holding, a Nevada (USA) corporation and a worldwide diversified investing holding company. HPIL Holding is a US Public and SEC reporting company. C. GINARES is an operating international Swiss holding corporation that provides global and independent renewable energy solutions, in particular related to its NCT technology (Natural Conversion Technology), a catalytic conversion compression to convert general organic waste (MSW - Municipal Solid Waste) and all kinds of biomass into liquid fuel energy (such as kerosene and/or diesel) as well as the further production of electricity, that it has an energy efficiency rate and no toxic chemical byproducts. D. GINARES operates, and has always operated, according to all regulations in force and is fully respectful of the environment. GINARES periodically evaluates it’s conformity to applicable regulations and obtains the necessary permits, clearances and certificates. NOW, THEREFORE, HPIL ET and GINARES (hereafter the “Party” or",
+      "metadata_version": "source-structure-v1",
+      "section_status": "partial",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s1",
+          "label": "C.",
+          "kind": "clause",
+          "page": 3,
+          "start": 956,
+          "source_heading": "C.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s2",
+          "label": "D.",
+          "kind": "clause",
+          "page": 3,
+          "start": 1467,
+          "source_heading": "D.",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 956,
+          "section": null,
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 956,
+          "end": 1467,
+          "section": {
+            "section_id": "1f92b140775c:structure:s1",
+            "label": "C.",
+            "kind": "clause",
+            "page": 3,
+            "start": 956,
+            "source_heading": "C.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1467,
+          "end": 1793,
+          "section": {
+            "section_id": "1f92b140775c:structure:s2",
+            "label": "D.",
+            "kind": "clause",
+            "page": 3,
+            "start": 1467,
+            "source_heading": "D.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p3:c5",
+      "contract_id": "1f92b140775c",
+      "page": 3,
+      "section": null,
+      "start": 1443,
+      "end": 2532,
+      "text": "ic chemical byproducts. D. GINARES operates, and has always operated, according to all regulations in force and is fully respectful of the environment. GINARES periodically evaluates it’s conformity to applicable regulations and obtains the necessary permits, clearances and certificates. NOW, THEREFORE, HPIL ET and GINARES (hereafter the “Party” or collectively the “Parties”) in consideration of and in reliance upon the representations, warranties, covenants and agreements contained herein, hereby agree to cooperate together to expand the GINARES projects and bind themselves to undertake this Agreement under the following terms and conditions: 1. Term The term of this Agreement shall be one (1) year unless terminated earlier in accordance with the terms of this Agreement (the \"Term\"). 2. Goals And Objectives The Parties are working cooperatively to develop and cooperate to expand the GINARES projects. The Parties agree to develop a list of target cooperation projects and common goals, and consequent agreements if required, within six (6) Months of signing this Agreement. 2",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s1",
+          "label": "C.",
+          "kind": "clause",
+          "page": 3,
+          "start": 956,
+          "source_heading": "C.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s2",
+          "label": "D.",
+          "kind": "clause",
+          "page": 3,
+          "start": 1467,
+          "source_heading": "D.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s3",
+          "label": "1. Term",
+          "kind": "clause",
+          "page": 3,
+          "start": 2095,
+          "source_heading": "1. Term",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s4",
+          "label": "2. Goals And Objectives",
+          "kind": "clause",
+          "page": 3,
+          "start": 2239,
+          "source_heading": "2. Goals And Objectives",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1443,
+          "end": 1467,
+          "section": {
+            "section_id": "1f92b140775c:structure:s1",
+            "label": "C.",
+            "kind": "clause",
+            "page": 3,
+            "start": 956,
+            "source_heading": "C.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1467,
+          "end": 2095,
+          "section": {
+            "section_id": "1f92b140775c:structure:s2",
+            "label": "D.",
+            "kind": "clause",
+            "page": 3,
+            "start": 1467,
+            "source_heading": "D.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2095,
+          "end": 2239,
+          "section": {
+            "section_id": "1f92b140775c:structure:s3",
+            "label": "1. Term",
+            "kind": "clause",
+            "page": 3,
+            "start": 2095,
+            "source_heading": "1. Term",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2239,
+          "end": 2532,
+          "section": {
+            "section_id": "1f92b140775c:structure:s4",
+            "label": "2. Goals And Objectives",
+            "kind": "clause",
+            "page": 3,
+            "start": 2239,
+            "source_heading": "2. Goals And Objectives",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p4:c6",
+      "contract_id": "1f92b140775c",
+      "page": 4,
+      "section": null,
+      "start": 0,
+      "end": 1799,
+      "text": "3. Obligations Of The Parties 3.1. HPIL ET’s obligations under this Agreement are to: (i) Follow up on developments regarding GINARES; (ii) Work with GINARES as appropriate. 3.2. GINARES’s obligations under this Agreement are to: (i) Keep HPIL ET aware of developments regarding GINARES; (ii) Work with HPIL ET as appropriate. 4. Confidentiality Subject to sub-clause below, each Party shall treat as strictly confidential all information received or obtained as a result of entering into or performing this Agreement. Each Party may disclose information which would otherwise be confidential if and to the extent: (i) required by the law of any relevant jurisdiction; (ii) the information has come into the public domain through no fault of that Party; or (iii) the other Party has given prior written approval to the disclosure, provided that any such information disclosed shall be disclosed only after consultation with and notice to the other Party. 5. Relation Of The Parties The nature of relationship between the Parties is that of two independent contractor's working together to achieve common goals. There is no payment or compensation contemplated under this Agreement. 6. Closing The closing of this Agreement shall take place at the offices of HPIL ET, 7075 Gratiot Road, Suite One, Saginaw, Michigan 48609 (United States of America), or other mutually agreed upon location. 7. Representations, Warranties, And Covenants Of GINARES GINARES hereby represents, warrants, and covenants to HPIL ET that: 7.1. Authorization This Agreement constitutes a valid and legally binding obligation of GINARES, enforceable in accordance with its terms, except (i) as limited by applicable bankruptcy, insolvency, reorganization, moratorium and other laws of general application affecting enforcement",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s5",
+          "label": "3. Obligations Of The Parties",
+          "kind": "clause",
+          "page": 4,
+          "start": 0,
+          "source_heading": "3. Obligations Of The Parties",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s6",
+          "label": "3.1. HPIL ET’s obligations under this Agreement are to:",
+          "kind": "clause",
+          "page": 4,
+          "start": 30,
+          "source_heading": "3.1. HPIL ET’s obligations under this Agreement are to:",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s7",
+          "label": "3.2. GINARES’s obligations under this Agreement are to:",
+          "kind": "clause",
+          "page": 4,
+          "start": 174,
+          "source_heading": "3.2. GINARES’s obligations under this Agreement are to:",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s8",
+          "label": "4. Confidentiality",
+          "kind": "clause",
+          "page": 4,
+          "start": 327,
+          "source_heading": "4. Confidentiality",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s9",
+          "label": "5. Relation Of The Parties",
+          "kind": "clause",
+          "page": 4,
+          "start": 955,
+          "source_heading": "5. Relation Of The Parties",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s10",
+          "label": "6. Closing",
+          "kind": "clause",
+          "page": 4,
+          "start": 1182,
+          "source_heading": "6. Closing",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s11",
+          "label": "7. Representations, Warranties, And Covenants Of GINARES",
+          "kind": "clause",
+          "page": 4,
+          "start": 1389,
+          "source_heading": "7. Representations, Warranties, And Covenants Of GINARES",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s12",
+          "label": "7.1. Authorization",
+          "kind": "clause",
+          "page": 4,
+          "start": 1514,
+          "source_heading": "7.1. Authorization",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 30,
+          "section": {
+            "section_id": "1f92b140775c:structure:s5",
+            "label": "3. Obligations Of The Parties",
+            "kind": "clause",
+            "page": 4,
+            "start": 0,
+            "source_heading": "3. Obligations Of The Parties",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 30,
+          "end": 174,
+          "section": {
+            "section_id": "1f92b140775c:structure:s6",
+            "label": "3.1. HPIL ET’s obligations under this Agreement are to:",
+            "kind": "clause",
+            "page": 4,
+            "start": 30,
+            "source_heading": "3.1. HPIL ET’s obligations under this Agreement are to:",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 174,
+          "end": 327,
+          "section": {
+            "section_id": "1f92b140775c:structure:s7",
+            "label": "3.2. GINARES’s obligations under this Agreement are to:",
+            "kind": "clause",
+            "page": 4,
+            "start": 174,
+            "source_heading": "3.2. GINARES’s obligations under this Agreement are to:",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 327,
+          "end": 955,
+          "section": {
+            "section_id": "1f92b140775c:structure:s8",
+            "label": "4. Confidentiality",
+            "kind": "clause",
+            "page": 4,
+            "start": 327,
+            "source_heading": "4. Confidentiality",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 955,
+          "end": 1182,
+          "section": {
+            "section_id": "1f92b140775c:structure:s9",
+            "label": "5. Relation Of The Parties",
+            "kind": "clause",
+            "page": 4,
+            "start": 955,
+            "source_heading": "5. Relation Of The Parties",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1182,
+          "end": 1389,
+          "section": {
+            "section_id": "1f92b140775c:structure:s10",
+            "label": "6. Closing",
+            "kind": "clause",
+            "page": 4,
+            "start": 1182,
+            "source_heading": "6. Closing",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1389,
+          "end": 1514,
+          "section": {
+            "section_id": "1f92b140775c:structure:s11",
+            "label": "7. Representations, Warranties, And Covenants Of GINARES",
+            "kind": "clause",
+            "page": 4,
+            "start": 1389,
+            "source_heading": "7. Representations, Warranties, And Covenants Of GINARES",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1514,
+          "end": 1799,
+          "section": {
+            "section_id": "1f92b140775c:structure:s12",
+            "label": "7.1. Authorization",
+            "kind": "clause",
+            "page": 4,
+            "start": 1514,
+            "source_heading": "7.1. Authorization",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p4:c7",
+      "contract_id": "1f92b140775c",
+      "page": 4,
+      "section": null,
+      "start": 1449,
+      "end": 1961,
+      "text": "ARES hereby represents, warrants, and covenants to HPIL ET that: 7.1. Authorization This Agreement constitutes a valid and legally binding obligation of GINARES, enforceable in accordance with its terms, except (i) as limited by applicable bankruptcy, insolvency, reorganization, moratorium and other laws of general application affecting enforcement of creditors’ rights generally and (ii) as limited by laws relating to the availability of specific performance, injunctive relief or other equitable remedies. 3",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s11",
+          "label": "7. Representations, Warranties, And Covenants Of GINARES",
+          "kind": "clause",
+          "page": 4,
+          "start": 1389,
+          "source_heading": "7. Representations, Warranties, And Covenants Of GINARES",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s12",
+          "label": "7.1. Authorization",
+          "kind": "clause",
+          "page": 4,
+          "start": 1514,
+          "source_heading": "7.1. Authorization",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1449,
+          "end": 1514,
+          "section": {
+            "section_id": "1f92b140775c:structure:s11",
+            "label": "7. Representations, Warranties, And Covenants Of GINARES",
+            "kind": "clause",
+            "page": 4,
+            "start": 1389,
+            "source_heading": "7. Representations, Warranties, And Covenants Of GINARES",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1514,
+          "end": 1961,
+          "section": {
+            "section_id": "1f92b140775c:structure:s12",
+            "label": "7.1. Authorization",
+            "kind": "clause",
+            "page": 4,
+            "start": 1514,
+            "source_heading": "7.1. Authorization",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p5:c8",
+      "contract_id": "1f92b140775c",
+      "page": 5,
+      "section": null,
+      "start": 0,
+      "end": 1794,
+      "text": "7.2. Consents To GINARES’s knowledge, no consent, approval, order or authorization of, or registration, qualification, designation, declaration or filing with, any federal, state or local governmental authority on the part of GINARES is required in connection with the consummation of the transactions contemplated by this Agreement. 7.3. Compliance With Other Instruments The execution, delivery and performance of this Agreement contemplated hereby will not result in a violation of, or default under, any instrument, judgment, order, writ, decree or contract known to GINARES, or an event that results in the creation of any lien, charge or encumbrance upon the Agreement. 7.4. Litigation There is no action, suit, proceeding or investigation pending or, to GINARES’s knowledge, currently threatened that questions the validity of this Agreement, or the right of GINARES to enter into this Agreement. 8. Representations, Warranties, And Covenants Of HPIL ET 8.1. Authorization This Agreement constitutes a valid and legally binding obligation of HPIL ET, enforceable in accordance with its terms, except (i) as limited by applicable bankruptcy, insolvency, reorganization, moratorium and other laws of general application affecting enforcement of creditors’ rights generally and (ii) as limited by laws relating to the availability of specific performance, injunctive relief or other equitable remedies. 8.2. Consents To HPIL ET’s knowledge, no consent, approval, order or authorization of, or registration, qualification, designation, declaration or filing with, any federal, state or local governmental authority on the part of HPIL ET is required in connection with the consummation of the transactions contemplated by this Agreement. 8.3. Compliance With Other Instruments The execution,",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s13",
+          "label": "7.2. Consents",
+          "kind": "clause",
+          "page": 5,
+          "start": 0,
+          "source_heading": "7.2. Consents",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s14",
+          "label": "7.3. Compliance With Other Instruments",
+          "kind": "clause",
+          "page": 5,
+          "start": 334,
+          "source_heading": "7.3. Compliance With Other Instruments",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s15",
+          "label": "7.4. Litigation",
+          "kind": "clause",
+          "page": 5,
+          "start": 676,
+          "source_heading": "7.4. Litigation",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s16",
+          "label": "8. Representations, Warranties, And Covenants Of HPIL ET",
+          "kind": "clause",
+          "page": 5,
+          "start": 904,
+          "source_heading": "8. Representations, Warranties, And Covenants Of HPIL ET",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s17",
+          "label": "8.1. Authorization",
+          "kind": "clause",
+          "page": 5,
+          "start": 961,
+          "source_heading": "8.1. Authorization",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s18",
+          "label": "8.2. Consents",
+          "kind": "clause",
+          "page": 5,
+          "start": 1407,
+          "source_heading": "8.2. Consents",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s19",
+          "label": "8.3. Compliance With Other Instruments",
+          "kind": "clause",
+          "page": 5,
+          "start": 1741,
+          "source_heading": "8.3. Compliance With Other Instruments",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 334,
+          "section": {
+            "section_id": "1f92b140775c:structure:s13",
+            "label": "7.2. Consents",
+            "kind": "clause",
+            "page": 5,
+            "start": 0,
+            "source_heading": "7.2. Consents",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 334,
+          "end": 676,
+          "section": {
+            "section_id": "1f92b140775c:structure:s14",
+            "label": "7.3. Compliance With Other Instruments",
+            "kind": "clause",
+            "page": 5,
+            "start": 334,
+            "source_heading": "7.3. Compliance With Other Instruments",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 676,
+          "end": 904,
+          "section": {
+            "section_id": "1f92b140775c:structure:s15",
+            "label": "7.4. Litigation",
+            "kind": "clause",
+            "page": 5,
+            "start": 676,
+            "source_heading": "7.4. Litigation",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 904,
+          "end": 961,
+          "section": {
+            "section_id": "1f92b140775c:structure:s16",
+            "label": "8. Representations, Warranties, And Covenants Of HPIL ET",
+            "kind": "clause",
+            "page": 5,
+            "start": 904,
+            "source_heading": "8. Representations, Warranties, And Covenants Of HPIL ET",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 961,
+          "end": 1407,
+          "section": {
+            "section_id": "1f92b140775c:structure:s17",
+            "label": "8.1. Authorization",
+            "kind": "clause",
+            "page": 5,
+            "start": 961,
+            "source_heading": "8.1. Authorization",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1407,
+          "end": 1741,
+          "section": {
+            "section_id": "1f92b140775c:structure:s18",
+            "label": "8.2. Consents",
+            "kind": "clause",
+            "page": 5,
+            "start": 1407,
+            "source_heading": "8.2. Consents",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1741,
+          "end": 1794,
+          "section": {
+            "section_id": "1f92b140775c:structure:s19",
+            "label": "8.3. Compliance With Other Instruments",
+            "kind": "clause",
+            "page": 5,
+            "start": 1741,
+            "source_heading": "8.3. Compliance With Other Instruments",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p5:c9",
+      "contract_id": "1f92b140775c",
+      "page": 5,
+      "section": null,
+      "start": 1444,
+      "end": 2312,
+      "text": " no consent, approval, order or authorization of, or registration, qualification, designation, declaration or filing with, any federal, state or local governmental authority on the part of HPIL ET is required in connection with the consummation of the transactions contemplated by this Agreement. 8.3. Compliance With Other Instruments The execution, delivery and performance of this Agreement contemplated hereby will not result in a violation of, or default under, any instrument, judgment, order, writ, decree or contract known to HPIL ET, or an event that results in the creation of any lien, charge or encumbrance upon the Agreement. 8.4. Litigation There is no action, suit, proceeding or investigation pending or, to HPIL ET’s knowledge, currently threatened that questions the validity of this Agreement, or the right of HPIL ET to enter into this Agreement. 4",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s18",
+          "label": "8.2. Consents",
+          "kind": "clause",
+          "page": 5,
+          "start": 1407,
+          "source_heading": "8.2. Consents",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s19",
+          "label": "8.3. Compliance With Other Instruments",
+          "kind": "clause",
+          "page": 5,
+          "start": 1741,
+          "source_heading": "8.3. Compliance With Other Instruments",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s20",
+          "label": "8.4. Litigation",
+          "kind": "clause",
+          "page": 5,
+          "start": 2083,
+          "source_heading": "8.4. Litigation",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1444,
+          "end": 1741,
+          "section": {
+            "section_id": "1f92b140775c:structure:s18",
+            "label": "8.2. Consents",
+            "kind": "clause",
+            "page": 5,
+            "start": 1407,
+            "source_heading": "8.2. Consents",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1741,
+          "end": 2083,
+          "section": {
+            "section_id": "1f92b140775c:structure:s19",
+            "label": "8.3. Compliance With Other Instruments",
+            "kind": "clause",
+            "page": 5,
+            "start": 1741,
+            "source_heading": "8.3. Compliance With Other Instruments",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2083,
+          "end": 2312,
+          "section": {
+            "section_id": "1f92b140775c:structure:s20",
+            "label": "8.4. Litigation",
+            "kind": "clause",
+            "page": 5,
+            "start": 2083,
+            "source_heading": "8.4. Litigation",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p6:c10",
+      "contract_id": "1f92b140775c",
+      "page": 6,
+      "section": null,
+      "start": 0,
+      "end": 1797,
+      "text": "9. GINARES’s Indemnity 9.1. HPIL ET shall indemnify, defend, and hold harmless GINARES from, against and with respect to any claim, liability, obligations, loss, damage, assessment, judgment, cost and expense (including, without limitation, reasonable attorneys’ and accountants’ fees and costs and expenses reasonably incurred in investigating, preparing, defending against or prosecuting any litigation or claim, action, suit, proceeding or demand) or any kind or character (collectively, “Losses”) arising out of or in any manner, incident, relating or attributable to: any inaccuracy in any representation or breach of warranty of GINARES contained in this Agreement and (ii) any failure by HPIL ET to perform or observe, or to have performed or observed in full any covenant, agreement or condition to be performed or observed by HPIL ET under this Agreement or any of the other agreements or instruments executed and delivered by HPIL ET on the Closing Date. 9.2. GINARES agrees that the sole and exclusive remedy for money damages related to this Agreement and the transactions contemplated hereby shall be the rights to indemnification set forth in this Section 9. 10. HPIL ET’s Indemnity 10.1. GINARES shall indemnify, defend, and hold harmless HPIL ET from, against and with respect to any claim, liability, obligations, loss, damage, assessment, judgment, cost and expense (including, without limitation, reasonable attorneys’ and accountants’ fees and costs and expenses reasonably incurred in investigating, preparing, defending against or prosecuting any litigation or claim, action, suit, proceeding or demand) or any kind or character (collectively, “Losses”) arising out of or in any manner, incident, relating or attributable to: any inaccuracy in any representation or breach of",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s21",
+          "label": "9. GINARES’s Indemnity",
+          "kind": "clause",
+          "page": 6,
+          "start": 0,
+          "source_heading": "9. GINARES’s Indemnity",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s22",
+          "label": "9.1.",
+          "kind": "clause",
+          "page": 6,
+          "start": 23,
+          "source_heading": "9.1.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s23",
+          "label": "9.2.",
+          "kind": "clause",
+          "page": 6,
+          "start": 965,
+          "source_heading": "9.2.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s24",
+          "label": "10. HPIL ET’s Indemnity",
+          "kind": "clause",
+          "page": 6,
+          "start": 1173,
+          "source_heading": "10. HPIL ET’s Indemnity",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s25",
+          "label": "10.1.",
+          "kind": "clause",
+          "page": 6,
+          "start": 1197,
+          "source_heading": "10.1.",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 23,
+          "section": {
+            "section_id": "1f92b140775c:structure:s21",
+            "label": "9. GINARES’s Indemnity",
+            "kind": "clause",
+            "page": 6,
+            "start": 0,
+            "source_heading": "9. GINARES’s Indemnity",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 23,
+          "end": 965,
+          "section": {
+            "section_id": "1f92b140775c:structure:s22",
+            "label": "9.1.",
+            "kind": "clause",
+            "page": 6,
+            "start": 23,
+            "source_heading": "9.1.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 965,
+          "end": 1173,
+          "section": {
+            "section_id": "1f92b140775c:structure:s23",
+            "label": "9.2.",
+            "kind": "clause",
+            "page": 6,
+            "start": 965,
+            "source_heading": "9.2.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1173,
+          "end": 1197,
+          "section": {
+            "section_id": "1f92b140775c:structure:s24",
+            "label": "10. HPIL ET’s Indemnity",
+            "kind": "clause",
+            "page": 6,
+            "start": 1173,
+            "source_heading": "10. HPIL ET’s Indemnity",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1197,
+          "end": 1797,
+          "section": {
+            "section_id": "1f92b140775c:structure:s25",
+            "label": "10.1.",
+            "kind": "clause",
+            "page": 6,
+            "start": 1197,
+            "source_heading": "10.1.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p6:c11",
+      "contract_id": "1f92b140775c",
+      "page": 6,
+      "section": null,
+      "start": 1447,
+      "end": 2720,
+      "text": "ntants’ fees and costs and expenses reasonably incurred in investigating, preparing, defending against or prosecuting any litigation or claim, action, suit, proceeding or demand) or any kind or character (collectively, “Losses”) arising out of or in any manner, incident, relating or attributable to: any inaccuracy in any representation or breach of warranty of HPIL ET contained in this Agreement and (ii) any failure by GINARES to perform or observe, or to have performed or observed, in full any covenant, agreement or condition to be performed or observed by GINARES under this Agreement or any of the other agreements or instruments executed and delivered by GINARES on the Closing Date. 10.2. HPIL ET agrees that the sole and exclusive remedy for money damages relating to this Agreement and the transactions contemplated hereby shall be the rights to indemnification set forth in this Section 10. 11. Payment Of Expenses Each of the Parties shall pay their own expenses associated with this Agreement and the transactions contemplated herein. 12. Approval Of Counsel All instruments or documents to be delivered by any Party to this Agreement shall be in form and content reasonably satisfactory to the counsel for the Party receiving such instrument or document. 5",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s25",
+          "label": "10.1.",
+          "kind": "clause",
+          "page": 6,
+          "start": 1197,
+          "source_heading": "10.1.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s26",
+          "label": "10.2.",
+          "kind": "clause",
+          "page": 6,
+          "start": 2141,
+          "source_heading": "10.2.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s27",
+          "label": "11. Payment Of Expenses",
+          "kind": "clause",
+          "page": 6,
+          "start": 2352,
+          "source_heading": "11. Payment Of Expenses",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s28",
+          "label": "12. Approval Of Counsel",
+          "kind": "clause",
+          "page": 6,
+          "start": 2498,
+          "source_heading": "12. Approval Of Counsel",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1447,
+          "end": 2141,
+          "section": {
+            "section_id": "1f92b140775c:structure:s25",
+            "label": "10.1.",
+            "kind": "clause",
+            "page": 6,
+            "start": 1197,
+            "source_heading": "10.1.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2141,
+          "end": 2352,
+          "section": {
+            "section_id": "1f92b140775c:structure:s26",
+            "label": "10.2.",
+            "kind": "clause",
+            "page": 6,
+            "start": 2141,
+            "source_heading": "10.2.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2352,
+          "end": 2498,
+          "section": {
+            "section_id": "1f92b140775c:structure:s27",
+            "label": "11. Payment Of Expenses",
+            "kind": "clause",
+            "page": 6,
+            "start": 2352,
+            "source_heading": "11. Payment Of Expenses",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2498,
+          "end": 2720,
+          "section": {
+            "section_id": "1f92b140775c:structure:s28",
+            "label": "12. Approval Of Counsel",
+            "kind": "clause",
+            "page": 6,
+            "start": 2498,
+            "source_heading": "12. Approval Of Counsel",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p7:c12",
+      "contract_id": "1f92b140775c",
+      "page": 7,
+      "section": null,
+      "start": 0,
+      "end": 1702,
+      "text": "13. Notices All notices and other communications required or permitted hereunder shall be in writing and shall be deemed to have been duly given (a) when delivered in person, (b) five (5) business days after being sent by registered or certified mail, return receipt requested, postage prepaid, (c) when dispatched by electronic facsimile transmission (with confirmation of successful transmission), or (d) one (1) business day after having been dispatched by an internationally recognized overnight courier service, in each case to the appropriate Party at the address or facsimile number specified below: If to HPIL ET: HPIL ENERGYTECH Inc. Attn.: Louis Bertoli, President and CEO 7075 Gratiot Road, Suite One Saginaw, Michigan 48609 United States of America Facsimile No.: 001(248)750-1016 with a copy (which shall not constitute notice) to the following e-mail addresses: info@hpilenergytech.com If to the GINARES: GINARES GROUP AG Attn.: Peter Zu Sayn-Wittgenstein, President and CEO Churerstrasse 47 Pfaeffikon 8808 Switzerland Facsimile No.: +41(55)511-0810 with a copy (which shall not constitute notice) to the following e-mail address: info@ginares.com Any Party hereto may change its address or facsimile number for the purposes of this Section 13 by giving notice as provided herein. 14. Additional Undertakings The Parties shall hereafter each take those actions and execute and deliver those documents and instruments as shall be reasonably necessary in order to fulfill the intent and purpose of this Agreement, and shall cooperate in any filing, registration, investigation or other activity that shall be required or shall occur as a result of or in connection with this transaction. 6",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s29",
+          "label": "13. Notices",
+          "kind": "clause",
+          "page": 7,
+          "start": 0,
+          "source_heading": "13. Notices",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s30",
+          "label": "14. Additional Undertakings",
+          "kind": "clause",
+          "page": 7,
+          "start": 1296,
+          "source_heading": "14. Additional Undertakings",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 1296,
+          "section": {
+            "section_id": "1f92b140775c:structure:s29",
+            "label": "13. Notices",
+            "kind": "clause",
+            "page": 7,
+            "start": 0,
+            "source_heading": "13. Notices",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1296,
+          "end": 1702,
+          "section": {
+            "section_id": "1f92b140775c:structure:s30",
+            "label": "14. Additional Undertakings",
+            "kind": "clause",
+            "page": 7,
+            "start": 1296,
+            "source_heading": "14. Additional Undertakings",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p8:c13",
+      "contract_id": "1f92b140775c",
+      "page": 8,
+      "section": null,
+      "start": 0,
+      "end": 1798,
+      "text": "15. Compliance With The Foreign Corrupt Practices Act And Export Control And Antiboycott Laws Neither GINARES or HPIL ET or any representative of GINARES or HPIL ET in its capacity as such has violated the Foreign Corrupt Practices Act or the anticorruption laws of any jurisdiction where GINARES or HPIL ET does business. Each of GINARES and HPIL ET has at all times complied with all legal requirements relating to export control and trade sanctions or embargoes. Either GINARES or HPIL ET have violated the antiboycott prohibitions contained in 50 U.S.C. Sections 2401 et seq. or taken any action that can be penalized under Section 999 of the Internal Revenue Code of 1986, as amended. 16. Arbitration Any and all disputes or controversies between the Parties arising out of or in connection with this Agreement shall be finally settled by arbitration in accordance with the Rules of Arbitration of the International Chamber of Commerce; provided, a Party may seek a temporary restraining order, preliminary injunction, or other provisional judicial relief if in its judgment such action is necessary to avoid irreparable damage or to preserve the status quo. Despite any such action for provisional relief, the Parties will continue to participate in good faith in the procedures specified in this Section 16. Each Party shall appoint one arbitrator who shall mutually appoint a third arbitrator who shall be the sole arbitrator for the proceeding. The arbitration shall be held, and any award shall be rendered, in Paris (France), in the English language. The award may include reimbursement of the costs of the arbitration (including, without limitation, reasonable attorney fees) to the prevailing Party or a portion of such costs as determined by the arbitrator. An award of the arbitrator",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s31",
+          "label": "15.",
+          "kind": "clause",
+          "page": 8,
+          "start": 0,
+          "source_heading": "15.",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s32",
+          "label": "16. Arbitration",
+          "kind": "clause",
+          "page": 8,
+          "start": 690,
+          "source_heading": "16. Arbitration",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 690,
+          "section": {
+            "section_id": "1f92b140775c:structure:s31",
+            "label": "15.",
+            "kind": "clause",
+            "page": 8,
+            "start": 0,
+            "source_heading": "15.",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 690,
+          "end": 1798,
+          "section": {
+            "section_id": "1f92b140775c:structure:s32",
+            "label": "16. Arbitration",
+            "kind": "clause",
+            "page": 8,
+            "start": 690,
+            "source_heading": "16. Arbitration",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p8:c14",
+      "contract_id": "1f92b140775c",
+      "page": 8,
+      "section": null,
+      "start": 1448,
+      "end": 2929,
+      "text": "ding. The arbitration shall be held, and any award shall be rendered, in Paris (France), in the English language. The award may include reimbursement of the costs of the arbitration (including, without limitation, reasonable attorney fees) to the prevailing Party or a portion of such costs as determined by the arbitrator. An award of the arbitrator shall be final and binding on the Parties and judgment upon the award rendered by the arbitrator may be entered by any court having jurisdiction. 17. Governing Law This Agreement and its application and interpretation will be governed exclusively by its terms and the laws of the State of Nevada (USA), and excluding any conflicts of law provisions which would require the application of any law other than Nevada. 18. Binding Effect All of the terms and provisions of this Agreement by or for the benefit of the Parties shall be binding upon and inure to the benefit of their successors, assigns, heirs and personal representatives. The rights and obligations provided by this Agreement shall not be assignable by any Party. Except as expressly provided herein, nothing herein is intended to confer upon any person, other than the Parties and their successors, any rights or remedies under or by reason of this Agreement. 19. Counterparts This Agreement may be executed simultaneously in two or more counterparts, each of which shall be deemed an original, but all of which together shall constitute one and the same Agreement. 7",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s32",
+          "label": "16. Arbitration",
+          "kind": "clause",
+          "page": 8,
+          "start": 690,
+          "source_heading": "16. Arbitration",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s33",
+          "label": "17. Governing Law",
+          "kind": "clause",
+          "page": 8,
+          "start": 1945,
+          "source_heading": "17. Governing Law",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s34",
+          "label": "18. Binding Effect",
+          "kind": "clause",
+          "page": 8,
+          "start": 2214,
+          "source_heading": "18. Binding Effect",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s35",
+          "label": "19. Counterparts",
+          "kind": "clause",
+          "page": 8,
+          "start": 2722,
+          "source_heading": "19. Counterparts",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1448,
+          "end": 1945,
+          "section": {
+            "section_id": "1f92b140775c:structure:s32",
+            "label": "16. Arbitration",
+            "kind": "clause",
+            "page": 8,
+            "start": 690,
+            "source_heading": "16. Arbitration",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1945,
+          "end": 2214,
+          "section": {
+            "section_id": "1f92b140775c:structure:s33",
+            "label": "17. Governing Law",
+            "kind": "clause",
+            "page": 8,
+            "start": 1945,
+            "source_heading": "17. Governing Law",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2214,
+          "end": 2722,
+          "section": {
+            "section_id": "1f92b140775c:structure:s34",
+            "label": "18. Binding Effect",
+            "kind": "clause",
+            "page": 8,
+            "start": 2214,
+            "source_heading": "18. Binding Effect",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2722,
+          "end": 2929,
+          "section": {
+            "section_id": "1f92b140775c:structure:s35",
+            "label": "19. Counterparts",
+            "kind": "clause",
+            "page": 8,
+            "start": 2722,
+            "source_heading": "19. Counterparts",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p9:c15",
+      "contract_id": "1f92b140775c",
+      "page": 9,
+      "section": null,
+      "start": 0,
+      "end": 1799,
+      "text": "20. No Reliance No third party is entitled to rely on any of the representations, warranties and agreements contained in this Agreement. The Parties assume no liability to any third party because of any reliance on the representations, warranties and agreements contained in this Agreement. 21. Early Termination The Parties may terminate its performance of related obligations under this Agreement within thirty (30) days of receipt by the Party of written termination notice. 22. Captions Captions to sections and subsections of this Agreement have been included solely for the sake of convenient reference and are entirely without substantive effect. 23. Entire Agreement This Agreement constitutes the entire agreement among the Parties pertaining to the subject matter hereof and supersedes all prior and contemporaneous agreements, understandings, negotiations and discussions, whether oral or written, of the Parties and there are no warranties, representations or other agreements between the Parties in connection with the subject matter hereof except as set forth specifically herein. No amendment, supplement, modification, waiver or termination of this Agreement shall be implied or be binding (including, without limitation, any alleged waiver based on a Party’s knowledge of any inaccuracy in any representation or warranty contained herein) unless in writing and signed by the Party against which such amendment, supplement, modification, waiver or termination is asserted. No waiver of any of the provisions of this Agreement shall be deemed or shall constitute a waiver of any other provision hereof (whether or not similar), nor shall such waiver constitute a continuing waiver unless otherwise expressly therein provided. THIS COOPERATION AGREEMENT has been entered into as of the",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s36",
+          "label": "20. No Reliance",
+          "kind": "clause",
+          "page": 9,
+          "start": 0,
+          "source_heading": "20. No Reliance",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s37",
+          "label": "21. Early Termination",
+          "kind": "clause",
+          "page": 9,
+          "start": 291,
+          "source_heading": "21. Early Termination",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s38",
+          "label": "22. Captions",
+          "kind": "clause",
+          "page": 9,
+          "start": 478,
+          "source_heading": "22. Captions",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "1f92b140775c:structure:s39",
+          "label": "23. Entire Agreement",
+          "kind": "clause",
+          "page": 9,
+          "start": 654,
+          "source_heading": "23. Entire Agreement",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 291,
+          "section": {
+            "section_id": "1f92b140775c:structure:s36",
+            "label": "20. No Reliance",
+            "kind": "clause",
+            "page": 9,
+            "start": 0,
+            "source_heading": "20. No Reliance",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 291,
+          "end": 478,
+          "section": {
+            "section_id": "1f92b140775c:structure:s37",
+            "label": "21. Early Termination",
+            "kind": "clause",
+            "page": 9,
+            "start": 291,
+            "source_heading": "21. Early Termination",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 478,
+          "end": 654,
+          "section": {
+            "section_id": "1f92b140775c:structure:s38",
+            "label": "22. Captions",
+            "kind": "clause",
+            "page": 9,
+            "start": 478,
+            "source_heading": "22. Captions",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 654,
+          "end": 1799,
+          "section": {
+            "section_id": "1f92b140775c:structure:s39",
+            "label": "23. Entire Agreement",
+            "kind": "clause",
+            "page": 9,
+            "start": 654,
+            "source_heading": "23. Entire Agreement",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "1f92b140775c:v2:p9:c16",
+      "contract_id": "1f92b140775c",
+      "page": 9,
+      "section": "23. Entire Agreement",
+      "start": 1449,
+      "end": 2113,
+      "text": "ion, waiver or termination is asserted. No waiver of any of the provisions of this Agreement shall be deemed or shall constitute a waiver of any other provision hereof (whether or not similar), nor shall such waiver constitute a continuing waiver unless otherwise expressly therein provided. THIS COOPERATION AGREEMENT has been entered into as of the date first set forth above. GINARES : GINARES GROUP AG, a private company domiciled in Switzerland. By: /s/ Peter Zu Sayn-Wittgenstein ​​. Peter Zu Sayn- Wittgenstein As: President and CEO HPIL ET : HPIL ENERGYTECH Inc., a Nevada (USA) corporation. By: /s/ Louis Bertoli ​​ . Louis Bertoli As: President and CEO 8",
+      "metadata_version": "source-structure-v1",
+      "section_status": "single_section",
+      "section_refs": [
+        {
+          "section_id": "1f92b140775c:structure:s39",
+          "label": "23. Entire Agreement",
+          "kind": "clause",
+          "page": 9,
+          "start": 654,
+          "source_heading": "23. Entire Agreement",
+          "parent_section_id": null
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1449,
+          "end": 2113,
+          "section": {
+            "section_id": "1f92b140775c:structure:s39",
+            "label": "23. Entire Agreement",
+            "kind": "clause",
+            "page": 9,
+            "start": 654,
+            "source_heading": "23. Entire Agreement",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    }
+  ]
+}

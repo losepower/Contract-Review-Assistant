@@ -1,0 +1,2343 @@
+{
+  "metadata_version": "source-structure-v1",
+  "contract_id": "062938077753",
+  "document_sha256": "810079a0c81dd298527b7cce01325e460f867d7a7684e2b14c54aafba340c847",
+  "frozen_v2_nonnull_single_section": 4,
+  "pages": [
+    {
+      "page": 1,
+      "text": "EXHIBIT 10.9 DISTRIBUTOR AGREEMENT This Distributor Agreement (the ‘Agreement’) dated [*] is between Lucid Inc., a New York corporation, having a principal place of business at 2320 Brighton Henrietta T/L Road, Rochester NY 14623 And [*] (‘Distributor’) For good and valuable consideration, the parties hereby agree: 1. Appointment A) Lucid appoints the Distributor and the Distributor accepts appointment as an exclusive authorized Lucid Distributor. The Distributor will be entitled to purchase certain Lucid products and resell them to End User customers within the following market segments: - hospital and medical research centres, including but not limited to dermatology, pathology, plastic surgery and mohs surgery departments, clinical research centres, small animal research facilities, cosmetic and cosmeceutical companies. B) The relationship of the parties under this Agreement is that of independent contractors and nothing contained herein shall be construed as creating any partnership, joint venture or agency relationship between the Distributor and Lucid. Under no circumstances shall any employees of one party be deemed the employees of the other for any purpose. The Distributor shall not have the authority to assume or create any obligation, or make any representation of any kind on behalf of Lucid. 2. Term A) The initial term of this Agreement shall be three (3) calendar years from the Agreement date. After the initial term, unless terminated, this Agreement will automatically renew for periods of one (1) calendar year each. 3. Products A) Lucid agrees to sell the following products to the Distributor: - VivaScope in-vivo Confocal Microscope Model VS1500 VivaScope ex-vivo Confocal Microscope Model VS2500 VivaSCOPE in-vivo Confocal Microscope Model VS3000 B) Further products manufactured by Lucid will be discussed with the Distributor and by agreement will be added to this Agreement.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "exhibit",
+          "label": "EXHIBIT 10.9 DISTRIBUTOR AGREEMENT",
+          "source_heading": "EXHIBIT 10.9 DISTRIBUTOR AGREEMENT"
+        },
+        {
+          "start": 317,
+          "kind": "clause",
+          "label": "1. Appointment",
+          "source_heading": "1. Appointment"
+        },
+        {
+          "start": 1325,
+          "kind": "clause",
+          "label": "2. Term",
+          "source_heading": "2. Term"
+        },
+        {
+          "start": 1556,
+          "kind": "clause",
+          "label": "3. Products",
+          "source_heading": "3. Products"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 317,
+          "section_ref": {
+            "section_id": "062938077753:structure:s1",
+            "label": "EXHIBIT 10.9 DISTRIBUTOR AGREEMENT",
+            "kind": "exhibit",
+            "page": 1,
+            "start": 0,
+            "source_heading": "EXHIBIT 10.9 DISTRIBUTOR AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 317,
+          "end": 1325,
+          "section_ref": {
+            "section_id": "062938077753:structure:s2",
+            "label": "1. Appointment",
+            "kind": "clause",
+            "page": 1,
+            "start": 317,
+            "source_heading": "1. Appointment",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1325,
+          "end": 1556,
+          "section_ref": {
+            "section_id": "062938077753:structure:s3",
+            "label": "2. Term",
+            "kind": "clause",
+            "page": 1,
+            "start": 1325,
+            "source_heading": "2. Term",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1556,
+          "end": 1920,
+          "section_ref": {
+            "section_id": "062938077753:structure:s4",
+            "label": "3. Products",
+            "kind": "clause",
+            "page": 1,
+            "start": 1556,
+            "source_heading": "3. Products",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "text": "4. Territory A) The Distributor is appointed as an exclusive Distributor within the following territories: [*]. B) The Distributor agrees to act as a Distributor for Lucid within the above Territories and not to solicit any sales of the Product(s) outside the above Territories. 5. Duties of The Distributor A) The Distributor will use his best efforts to actively promote and sell the Product to all relevant End Users within all relevant market segments within the Territory. B) The Distributor agrees to undertake detailed sales demonstrations of the Product(s) to potential End Users within all relevant market segments within the Territory. C) The Distributor agrees to allow the End User to undertake sales evaluations (trials) of the product(s), using the Distributor ’s own Demonstration Equipment as necessary. D) The Distributor agrees to promote the Product(s) at all relevant trade shows, seminars and exhibitions held within the Territory. Lucid may, at it’s discretion, and in co -ordination with the Distributor when Lucid deems it necessary, at its own expense and in its own name, engage in advertising activities of or hold or participate in exhibitions of the Product in the Territory. E) The Distributors will not develop, manufacture or sell any equipment or service, which in any way can be considered to be competitive to the equipment or service offered by Lucid to the Distributor as Product. Lucid reserves the right to inform the Distributor from time to time of specific products and companies that Lucid considers to be competitive. A competitive product includes, but is not limited to, any product that would infringe any claim of any Lucid owned or licensed patent issued or pending worldwide, whether or not corresponding patent claims are in force in the Distributors territory or the sale of which would restrict sale of Lucid product. F) The Distributor will provide to the End User, full installation and customer training of the Product(s).",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "4. Territory",
+          "source_heading": "4. Territory"
+        },
+        {
+          "start": 279,
+          "kind": "clause",
+          "label": "5. Duties of The Distributor",
+          "source_heading": "5. Duties of The Distributor"
+        },
+        {
+          "start": 646,
+          "kind": "clause",
+          "label": "C)",
+          "source_heading": "C)"
+        },
+        {
+          "start": 820,
+          "kind": "clause",
+          "label": "D)",
+          "source_heading": "D)"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 279,
+          "section_ref": {
+            "section_id": "062938077753:structure:s5",
+            "label": "4. Territory",
+            "kind": "clause",
+            "page": 2,
+            "start": 0,
+            "source_heading": "4. Territory",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 279,
+          "end": 646,
+          "section_ref": {
+            "section_id": "062938077753:structure:s6",
+            "label": "5. Duties of The Distributor",
+            "kind": "clause",
+            "page": 2,
+            "start": 279,
+            "source_heading": "5. Duties of The Distributor",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 646,
+          "end": 820,
+          "section_ref": {
+            "section_id": "062938077753:structure:s7",
+            "label": "C)",
+            "kind": "clause",
+            "page": 2,
+            "start": 646,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 820,
+          "end": 1978,
+          "section_ref": {
+            "section_id": "062938077753:structure:s8",
+            "label": "D)",
+            "kind": "clause",
+            "page": 2,
+            "start": 820,
+            "source_heading": "D)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "6. Personnel A) The Distributor will employ as a minimum one full-time Lucid dedicated Product Manager sales professional, giving one hundred per cent of their time to the promotion and sale of Lucid products. 7. Demonstration Equipment A) The Distributor agrees to purchase demonstration products as new products are released subject to special pricing. The Distributor agrees to use the demonstration equipment for the duties as noted in 5 A, B, C, D as above and not to re -sell this demonstration equipment to End Users. 8. Training A) The Distributor agrees to have all sales professionals employed on Lucid products undergo sales training at an agreed location and to a level approved by Lucid. B) The Distributor agrees to allow Lucid to accompany the Distributor sales professionals during sales calls within the Territory as required. C) The Distributor agrees to allow Lucid to participate in sales meetings for training purposes, held within the Distributor ’s facility. 9. Information A) The Distributor will supply to Lucid, on a monthly basis, a detailed listing of all sales prospects within the Territory. A sales prospect is considered by Lucid to be any End User who has expressed an interest in purchasing Lucid products. B) The Distributor agrees to supply to Lucid on a monthly basis a detailed sales forecast, highlighting potential order dates of product. C) The Distributor agrees to supply to Lucid, from time to time, with any competitive data emanating from the Territory. D) The Distributor agrees to supply Lucid, on an annual basis, with a detailed sales plan for the Product(s), broken down by sales for each individual country within the Territory. Any country or part of the territory that does not meet the sales expectations as forecasted by the Distributor will be subject to review by Lucid and may subsequently be removed from the Territory. The first sales plan will be presented to Lucid within three (3) months of the signing of this agreement and annual sales plans will be due on November 30 each year.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "6. Personnel",
+          "source_heading": "6. Personnel"
+        },
+        {
+          "start": 210,
+          "kind": "clause",
+          "label": "7. Demonstration Equipment",
+          "source_heading": "7. Demonstration Equipment"
+        },
+        {
+          "start": 525,
+          "kind": "clause",
+          "label": "8. Training",
+          "source_heading": "8. Training"
+        },
+        {
+          "start": 844,
+          "kind": "clause",
+          "label": "C)",
+          "source_heading": "C)"
+        },
+        {
+          "start": 982,
+          "kind": "clause",
+          "label": "9. Information",
+          "source_heading": "9. Information"
+        },
+        {
+          "start": 1379,
+          "kind": "clause",
+          "label": "C)",
+          "source_heading": "C)"
+        },
+        {
+          "start": 1500,
+          "kind": "clause",
+          "label": "D)",
+          "source_heading": "D)"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 210,
+          "section_ref": {
+            "section_id": "062938077753:structure:s9",
+            "label": "6. Personnel",
+            "kind": "clause",
+            "page": 3,
+            "start": 0,
+            "source_heading": "6. Personnel",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 210,
+          "end": 525,
+          "section_ref": {
+            "section_id": "062938077753:structure:s10",
+            "label": "7. Demonstration Equipment",
+            "kind": "clause",
+            "page": 3,
+            "start": 210,
+            "source_heading": "7. Demonstration Equipment",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 525,
+          "end": 844,
+          "section_ref": {
+            "section_id": "062938077753:structure:s11",
+            "label": "8. Training",
+            "kind": "clause",
+            "page": 3,
+            "start": 525,
+            "source_heading": "8. Training",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 844,
+          "end": 982,
+          "section_ref": {
+            "section_id": "062938077753:structure:s12",
+            "label": "C)",
+            "kind": "clause",
+            "page": 3,
+            "start": 844,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 982,
+          "end": 1379,
+          "section_ref": {
+            "section_id": "062938077753:structure:s13",
+            "label": "9. Information",
+            "kind": "clause",
+            "page": 3,
+            "start": 982,
+            "source_heading": "9. Information",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1379,
+          "end": 1500,
+          "section_ref": {
+            "section_id": "062938077753:structure:s14",
+            "label": "C)",
+            "kind": "clause",
+            "page": 3,
+            "start": 1379,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1500,
+          "end": 2045,
+          "section_ref": {
+            "section_id": "062938077753:structure:s15",
+            "label": "D)",
+            "kind": "clause",
+            "page": 3,
+            "start": 1500,
+            "source_heading": "D)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "E) The distributor agrees to keep Lucid informed of details of forthcoming and installed units together with customer details including customer name, address and email details at a level sufficient to fulfil all requirements of US Government Export Administration Regulations and Lucid quality audits. 10. Sub-Distribution The Distributor shall not be entitled to engage sub -distributors or any other third party as his sub -agent for sales of the Product, without having obtained Lucid ’s prior written approval. Such approval shall not be unreasonably withheld. 11. Intellectual Property A) Lucid is the sole owner of all trademark symbols and logos under which the products will be sold. Lucid agrees that the Distributor may use the appropriate trademarks to promote the sale of products in the Territory. Such use is only with Lucid ’s permission and must be related to the sale of Lucid products. The Distributor acquires no rights to Lucid trademarks by selling Lucid products. The Distributor may not use Lucid trademarks, symbols or logos as part of its business or corporate names. B) The Distributor will assist Lucid in protecting Lucid ’s patents, copyright, trademarks and logos. The Distributor will inform Lucid of any known or suspected violations of Lucid ’s patents, copyright, trademarks, symbols and logos. If Lucid requests, the Distributor will assist in protecting such intellectual property from infringement. 12. Duties of Lucid A) Lucid will supply to the Distributor, free of any charge, reasonable quantities of Product datasheets. B) Lucid will supply to the Distributor, free of charge, images of skin in vivo. Lucid will make every reasonable effort to supply images of skin to the Distributor, which are required by the Distributor for a particular End User application. C) Lucid will make available free of charge to the Distributor the services of at least one suitable sales professional. D) Lucid will make available free of charge to the Distributor the services of at least one Clinical Research Engineer. This person will normally reside at Lucid’s USA Headquarters but may from time to time assist the Distributor within the Territory.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 303,
+          "kind": "clause",
+          "label": "10. Sub-Distribution",
+          "source_heading": "10. Sub-Distribution"
+        },
+        {
+          "start": 566,
+          "kind": "clause",
+          "label": "11. Intellectual Property",
+          "source_heading": "11. Intellectual Property"
+        },
+        {
+          "start": 1437,
+          "kind": "clause",
+          "label": "12. Duties of Lucid",
+          "source_heading": "12. Duties of Lucid"
+        },
+        {
+          "start": 1806,
+          "kind": "clause",
+          "label": "C)",
+          "source_heading": "C)"
+        },
+        {
+          "start": 1927,
+          "kind": "clause",
+          "label": "D)",
+          "source_heading": "D)"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 303,
+          "section_ref": {
+            "section_id": "062938077753:structure:s15",
+            "label": "D)",
+            "kind": "clause",
+            "page": 3,
+            "start": 1500,
+            "source_heading": "D)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 303,
+          "end": 566,
+          "section_ref": {
+            "section_id": "062938077753:structure:s16",
+            "label": "10. Sub-Distribution",
+            "kind": "clause",
+            "page": 4,
+            "start": 303,
+            "source_heading": "10. Sub-Distribution",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 566,
+          "end": 1437,
+          "section_ref": {
+            "section_id": "062938077753:structure:s17",
+            "label": "11. Intellectual Property",
+            "kind": "clause",
+            "page": 4,
+            "start": 566,
+            "source_heading": "11. Intellectual Property",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1437,
+          "end": 1806,
+          "section_ref": {
+            "section_id": "062938077753:structure:s18",
+            "label": "12. Duties of Lucid",
+            "kind": "clause",
+            "page": 4,
+            "start": 1437,
+            "source_heading": "12. Duties of Lucid",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1806,
+          "end": 1927,
+          "section_ref": {
+            "section_id": "062938077753:structure:s19",
+            "label": "C)",
+            "kind": "clause",
+            "page": 4,
+            "start": 1806,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1927,
+          "end": 2178,
+          "section_ref": {
+            "section_id": "062938077753:structure:s20",
+            "label": "D)",
+            "kind": "clause",
+            "page": 4,
+            "start": 1927,
+            "source_heading": "D)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "E) Lucid will make its facility in the USA available, from time to time, to the Distributor and the Distributor’s sales force for sales training purposes. Lucid will also offer this service to the Distributor for the introduction of potential End Users from the Territory. 13. Prices, Terms & Conditions of Sale A) The Distributor may purchase Products from Lucid at the price published by Lucid, from time to time, in the International Distributor price list (attached). Lucid agrees to allow the Distributor a discount of thirty (30) per cent against the published International Distributor price list. B) All orders from the Distributor to Lucid will be subject to Lucid’s standard terms and conditions of sale. C) All prices are quoted by Lucid in US Dollars and are sold Ex Works, becoming the Distributor ’s property when despatched from the Lucid facility. 14. Minimum Purchase Obligation The Distributor agrees to purchase from Lucid minimum agreed quantity of product in the first, second and third years of the Agreement, excluding demonstration product. These quantities to be agreed by both parties in the initial detailed sales plan noted in clause 9D and amended with further agreement in subsequent annual sales plans 15. PAYMENT TERMS The Distributor agrees to abide by Lucid ’s standard payment terms, which are as follows; One Hundred (100) per cent of order value by sixty ( 90 ) day irrevocable letter of credit when order is placed on Lucid. 16. TERMINATION A) Either party may terminate this agreement by giving written Notice to the other party if: i) The other party fails to perform or satisfy any of the conditions, covenants or obligations of this Agreement. ii) The other party files or has filed against it, a petition seeking relief under any bankruptcy, insolvency, reorganisation, moratorium, liquidation or similar law affecting creditors’ rights B) In addition, Lucid may terminate this agreement by giving the Distributor Written Notice if there is any change of control, ownership or management of the Distributor.",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 273,
+          "kind": "clause",
+          "label": "13. Prices, Terms & Conditions of Sale",
+          "source_heading": "13. Prices, Terms & Conditions of Sale"
+        },
+        {
+          "start": 715,
+          "kind": "clause",
+          "label": "C)",
+          "source_heading": "C)"
+        },
+        {
+          "start": 864,
+          "kind": "clause",
+          "label": "14. Minimum Purchase Obligation",
+          "source_heading": "14. Minimum Purchase Obligation"
+        },
+        {
+          "start": 1233,
+          "kind": "clause",
+          "label": "15. PAYMENT TERMS",
+          "source_heading": "15. PAYMENT TERMS"
+        },
+        {
+          "start": 1463,
+          "kind": "clause",
+          "label": "16. TERMINATION",
+          "source_heading": "16. TERMINATION"
+        },
+        {
+          "start": 1572,
+          "kind": "clause",
+          "label": "i)",
+          "source_heading": "i)"
+        },
+        {
+          "start": 1686,
+          "kind": "clause",
+          "label": "ii)",
+          "source_heading": "ii)"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 273,
+          "section_ref": {
+            "section_id": "062938077753:structure:s20",
+            "label": "D)",
+            "kind": "clause",
+            "page": 4,
+            "start": 1927,
+            "source_heading": "D)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 273,
+          "end": 715,
+          "section_ref": {
+            "section_id": "062938077753:structure:s21",
+            "label": "13. Prices, Terms & Conditions of Sale",
+            "kind": "clause",
+            "page": 5,
+            "start": 273,
+            "source_heading": "13. Prices, Terms & Conditions of Sale",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 715,
+          "end": 864,
+          "section_ref": {
+            "section_id": "062938077753:structure:s22",
+            "label": "C)",
+            "kind": "clause",
+            "page": 5,
+            "start": 715,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 864,
+          "end": 1233,
+          "section_ref": {
+            "section_id": "062938077753:structure:s23",
+            "label": "14. Minimum Purchase Obligation",
+            "kind": "clause",
+            "page": 5,
+            "start": 864,
+            "source_heading": "14. Minimum Purchase Obligation",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1233,
+          "end": 1463,
+          "section_ref": {
+            "section_id": "062938077753:structure:s24",
+            "label": "15. PAYMENT TERMS",
+            "kind": "clause",
+            "page": 5,
+            "start": 1233,
+            "source_heading": "15. PAYMENT TERMS",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1463,
+          "end": 1572,
+          "section_ref": {
+            "section_id": "062938077753:structure:s25",
+            "label": "16. TERMINATION",
+            "kind": "clause",
+            "page": 5,
+            "start": 1463,
+            "source_heading": "16. TERMINATION",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1572,
+          "end": 1686,
+          "section_ref": {
+            "section_id": "062938077753:structure:s26",
+            "label": "i)",
+            "kind": "clause",
+            "page": 5,
+            "start": 1572,
+            "source_heading": "i)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1686,
+          "end": 2050,
+          "section_ref": {
+            "section_id": "062938077753:structure:s27",
+            "label": "ii)",
+            "kind": "clause",
+            "page": 5,
+            "start": 1686,
+            "source_heading": "ii)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "C) Either party may terminate this agreement by providing Ninety days Written Notice. 17. EFFECT OF TERMINATION A) Upon the termination of this Agreement: 1. The Distributor shall terminate any registration it has made as a Lucid Distributor. 2. Distributor will immediately return any samples, sales literature, promotional materials and other documents supplied to the Distributor free of charge from Lucid. 3. Any right to use Lucid patents, copyrights, trademarks, symbols and logos shall immediately cease. B) If this Agreement is terminated Lucid shall not be liable for any incidental, indirect; special punitive of consequential damages of any kind, including any perceived or real market development costs. 18. Incident and Traceability Reporting A) DISTRIBUTOR will IMMEDIATELY report via telephone communication to Lucid any incidents that involve the use of PRODUCTS sold by the DISTRIBUTOR to end users that affect patient safety or well -being (an “INCIDENT”). Such oral incident reporting will be followed immediately by a written incident report that documents the detailed conditions that resulted in the INCIDENT and Distributor shall thereafter co -operate with Lucid in the investigation of any and all conditions that led to, or resulted from the INCIDENT. B) DISTRIBUTOR will routinely, but not less than annually, report in writing to Lucid, documenting the end users to which PRODUCTS have been sold, including the address, telephone number and name of a person who is the primary emergency contact. Lucid will use this information in the event of Lucid issuing a product recall of the PRODUCT for safety or other reasons. If such an event occurs, and upon Lucid ’s request, the DISTRIBUTOR will immediately provide Lucid with the names, addresses, telephone numbers and emergency contact personnel of any end user sites not previously reported to Lucid. 19. LIMITATION OF LIABILITY A) Lucid does not guarantee delivery of Product by any particular date. If Lucid accepts Distributor ’s order and fails to deliver ordered products, Distributors sole remedy will be limited to refund of money paid to Lucid for any undelivered products. B) Lucid will not have any liability or responsibility to Distributor or any other person or entity for any consequential, indirect, special, punitive or incidental damages or lost profits, whether foreseeable or unforeseeable, based on",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "clause",
+          "label": "C)",
+          "source_heading": "C)"
+        },
+        {
+          "start": 86,
+          "kind": "clause",
+          "label": "17. EFFECT OF TERMINATION",
+          "source_heading": "17. EFFECT OF TERMINATION"
+        },
+        {
+          "start": 155,
+          "kind": "clause",
+          "label": "1.",
+          "source_heading": "1."
+        },
+        {
+          "start": 243,
+          "kind": "clause",
+          "label": "2.",
+          "source_heading": "2."
+        },
+        {
+          "start": 410,
+          "kind": "clause",
+          "label": "3.",
+          "source_heading": "3."
+        },
+        {
+          "start": 716,
+          "kind": "clause",
+          "label": "18. Incident and Traceability Reporting",
+          "source_heading": "18. Incident and Traceability Reporting"
+        },
+        {
+          "start": 1879,
+          "kind": "clause",
+          "label": "19. LIMITATION OF LIABILITY",
+          "source_heading": "19. LIMITATION OF LIABILITY"
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 86,
+          "section_ref": {
+            "section_id": "062938077753:structure:s28",
+            "label": "C)",
+            "kind": "clause",
+            "page": 6,
+            "start": 0,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 86,
+          "end": 155,
+          "section_ref": {
+            "section_id": "062938077753:structure:s29",
+            "label": "17. EFFECT OF TERMINATION",
+            "kind": "clause",
+            "page": 6,
+            "start": 86,
+            "source_heading": "17. EFFECT OF TERMINATION",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 155,
+          "end": 243,
+          "section_ref": {
+            "section_id": "062938077753:structure:s30",
+            "label": "1.",
+            "kind": "clause",
+            "page": 6,
+            "start": 155,
+            "source_heading": "1.",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 243,
+          "end": 410,
+          "section_ref": {
+            "section_id": "062938077753:structure:s31",
+            "label": "2.",
+            "kind": "clause",
+            "page": 6,
+            "start": 243,
+            "source_heading": "2.",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 410,
+          "end": 716,
+          "section_ref": {
+            "section_id": "062938077753:structure:s32",
+            "label": "3.",
+            "kind": "clause",
+            "page": 6,
+            "start": 410,
+            "source_heading": "3.",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 716,
+          "end": 1879,
+          "section_ref": {
+            "section_id": "062938077753:structure:s33",
+            "label": "18. Incident and Traceability Reporting",
+            "kind": "clause",
+            "page": 6,
+            "start": 716,
+            "source_heading": "18. Incident and Traceability Reporting",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1879,
+          "end": 2396,
+          "section_ref": {
+            "section_id": "062938077753:structure:s34",
+            "label": "19. LIMITATION OF LIABILITY",
+            "kind": "clause",
+            "page": 6,
+            "start": 1879,
+            "source_heading": "19. LIMITATION OF LIABILITY",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "claims of Distributor or Distributor’s customers (including but not limited to, claims for loss of data, goodwill, profits, use of money or use of product, interruption in use or availability of data stoppage or other work or impairment or assets) arising out of breach or failure of express or implied warranty, breach of contract, misrepresentation, negligence, strict liability in tort or otherwise, except only in the case of death or personal injury where and to the extent that applicable law requires such liability. In no event will the aggregate liability incurred by Lucid in any action or proceeding exceed the total amount actually paid to Lucid by Distributor for the purchase of the products that actually caused the damage or loss. 20. Governing Law A) This Agreement shall be governed by and interpreted in accordance with the laws of the State of New York, USA without regard to conflict of laws principles. 21. NOTICE A) All notices required herein ( “NOTICE”) shall be given in English language. Notices must be sent postage pre -paid, and (a) delivered personally against written receipt (b) transmitted via facsimile or (c) sent by nationally recognised overnight courier service, or (d) sent via first class certified mail, return receipt requested, to the address listed above. Any change of addresser fax number must be designated in writing and served in accordance with this Section. Notice shall be effective (a) upon receipt if personally delivered (b) upon confirmation of transmission if sent via facsimile and (c) two (2) business days after deposit with the courier or an official depository of the US Post Office, if sent via recognised overnight courier of via Certified Mail, as the case may be. 22 ENTIRE AGREEMENT: A) This Agreement, including the Price List attached hereto, as amended from time to time, constitutes the entire understanding between the parties with respect to the subject matter of this Agreement and supersedes and replaces all previous proposals, both oral and written, negotiations, representations, commitments, writings, contracts, agreements and all other communications between the two parties. Signatures on the next page",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 747,
+          "kind": "clause",
+          "label": "20. Governing Law",
+          "source_heading": "20. Governing Law"
+        },
+        {
+          "start": 925,
+          "kind": "clause",
+          "label": "21. NOTICE",
+          "source_heading": "21. NOTICE"
+        },
+        {
+          "start": 1731,
+          "kind": "clause",
+          "label": "22 ENTIRE AGREEMENT:",
+          "source_heading": "22 ENTIRE AGREEMENT:"
+        },
+        {
+          "start": 2158,
+          "kind": "boundary",
+          "label": null,
+          "source_heading": null
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 747,
+          "section_ref": {
+            "section_id": "062938077753:structure:s34",
+            "label": "19. LIMITATION OF LIABILITY",
+            "kind": "clause",
+            "page": 6,
+            "start": 1879,
+            "source_heading": "19. LIMITATION OF LIABILITY",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 747,
+          "end": 925,
+          "section_ref": {
+            "section_id": "062938077753:structure:s35",
+            "label": "20. Governing Law",
+            "kind": "clause",
+            "page": 7,
+            "start": 747,
+            "source_heading": "20. Governing Law",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 925,
+          "end": 1731,
+          "section_ref": {
+            "section_id": "062938077753:structure:s36",
+            "label": "21. NOTICE",
+            "kind": "clause",
+            "page": 7,
+            "start": 925,
+            "source_heading": "21. NOTICE",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1731,
+          "end": 2158,
+          "section_ref": {
+            "section_id": "062938077753:structure:s37",
+            "label": "22 ENTIRE AGREEMENT:",
+            "kind": "clause",
+            "page": 7,
+            "start": 1731,
+            "source_heading": "22 ENTIRE AGREEMENT:",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2158,
+          "end": 2185,
+          "section_ref": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "IN WITNESS WHEREOF, the parties have duly executed this Agreement on the date first above written. LUCID Inc. [*] By By Marcy K. Davis-McHugh [*] TITLE TITLE: Corporate Vice President DATE [*] DATE: [*] SIGNATURE SIGNATURE",
+      "page_kind": "text_page",
+      "markers": [
+        {
+          "start": 0,
+          "kind": "boundary",
+          "label": null,
+          "source_heading": null
+        }
+      ],
+      "spans": [
+        {
+          "start": 0,
+          "end": 222,
+          "section_ref": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "062938077753:v2:p1:c0",
+      "contract_id": "062938077753",
+      "page": 1,
+      "section": null,
+      "start": 0,
+      "end": 1792,
+      "text": "EXHIBIT 10.9 DISTRIBUTOR AGREEMENT This Distributor Agreement (the ‘Agreement’) dated [*] is between Lucid Inc., a New York corporation, having a principal place of business at 2320 Brighton Henrietta T/L Road, Rochester NY 14623 And [*] (‘Distributor’) For good and valuable consideration, the parties hereby agree: 1. Appointment A) Lucid appoints the Distributor and the Distributor accepts appointment as an exclusive authorized Lucid Distributor. The Distributor will be entitled to purchase certain Lucid products and resell them to End User customers within the following market segments: - hospital and medical research centres, including but not limited to dermatology, pathology, plastic surgery and mohs surgery departments, clinical research centres, small animal research facilities, cosmetic and cosmeceutical companies. B) The relationship of the parties under this Agreement is that of independent contractors and nothing contained herein shall be construed as creating any partnership, joint venture or agency relationship between the Distributor and Lucid. Under no circumstances shall any employees of one party be deemed the employees of the other for any purpose. The Distributor shall not have the authority to assume or create any obligation, or make any representation of any kind on behalf of Lucid. 2. Term A) The initial term of this Agreement shall be three (3) calendar years from the Agreement date. After the initial term, unless terminated, this Agreement will automatically renew for periods of one (1) calendar year each. 3. Products A) Lucid agrees to sell the following products to the Distributor: - VivaScope in-vivo Confocal Microscope Model VS1500 VivaScope ex-vivo Confocal Microscope Model VS2500 VivaSCOPE in-vivo Confocal Microscope Model VS3000 B)",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s1",
+          "label": "EXHIBIT 10.9 DISTRIBUTOR AGREEMENT",
+          "kind": "exhibit",
+          "page": 1,
+          "start": 0,
+          "source_heading": "EXHIBIT 10.9 DISTRIBUTOR AGREEMENT",
+          "parent_section_id": null
+        },
+        {
+          "section_id": "062938077753:structure:s2",
+          "label": "1. Appointment",
+          "kind": "clause",
+          "page": 1,
+          "start": 317,
+          "source_heading": "1. Appointment",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s3",
+          "label": "2. Term",
+          "kind": "clause",
+          "page": 1,
+          "start": 1325,
+          "source_heading": "2. Term",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s4",
+          "label": "3. Products",
+          "kind": "clause",
+          "page": 1,
+          "start": 1556,
+          "source_heading": "3. Products",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 317,
+          "section": {
+            "section_id": "062938077753:structure:s1",
+            "label": "EXHIBIT 10.9 DISTRIBUTOR AGREEMENT",
+            "kind": "exhibit",
+            "page": 1,
+            "start": 0,
+            "source_heading": "EXHIBIT 10.9 DISTRIBUTOR AGREEMENT",
+            "parent_section_id": null
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 317,
+          "end": 1325,
+          "section": {
+            "section_id": "062938077753:structure:s2",
+            "label": "1. Appointment",
+            "kind": "clause",
+            "page": 1,
+            "start": 317,
+            "source_heading": "1. Appointment",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1325,
+          "end": 1556,
+          "section": {
+            "section_id": "062938077753:structure:s3",
+            "label": "2. Term",
+            "kind": "clause",
+            "page": 1,
+            "start": 1325,
+            "source_heading": "2. Term",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1556,
+          "end": 1792,
+          "section": {
+            "section_id": "062938077753:structure:s4",
+            "label": "3. Products",
+            "kind": "clause",
+            "page": 1,
+            "start": 1556,
+            "source_heading": "3. Products",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p1:c1",
+      "contract_id": "062938077753",
+      "page": 1,
+      "section": null,
+      "start": 1442,
+      "end": 1920,
+      "text": "itial term, unless terminated, this Agreement will automatically renew for periods of one (1) calendar year each. 3. Products A) Lucid agrees to sell the following products to the Distributor: - VivaScope in-vivo Confocal Microscope Model VS1500 VivaScope ex-vivo Confocal Microscope Model VS2500 VivaSCOPE in-vivo Confocal Microscope Model VS3000 B) Further products manufactured by Lucid will be discussed with the Distributor and by agreement will be added to this Agreement.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s3",
+          "label": "2. Term",
+          "kind": "clause",
+          "page": 1,
+          "start": 1325,
+          "source_heading": "2. Term",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s4",
+          "label": "3. Products",
+          "kind": "clause",
+          "page": 1,
+          "start": 1556,
+          "source_heading": "3. Products",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1442,
+          "end": 1556,
+          "section": {
+            "section_id": "062938077753:structure:s3",
+            "label": "2. Term",
+            "kind": "clause",
+            "page": 1,
+            "start": 1325,
+            "source_heading": "2. Term",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1556,
+          "end": 1920,
+          "section": {
+            "section_id": "062938077753:structure:s4",
+            "label": "3. Products",
+            "kind": "clause",
+            "page": 1,
+            "start": 1556,
+            "source_heading": "3. Products",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p2:c2",
+      "contract_id": "062938077753",
+      "page": 2,
+      "section": null,
+      "start": 0,
+      "end": 1788,
+      "text": "4. Territory A) The Distributor is appointed as an exclusive Distributor within the following territories: [*]. B) The Distributor agrees to act as a Distributor for Lucid within the above Territories and not to solicit any sales of the Product(s) outside the above Territories. 5. Duties of The Distributor A) The Distributor will use his best efforts to actively promote and sell the Product to all relevant End Users within all relevant market segments within the Territory. B) The Distributor agrees to undertake detailed sales demonstrations of the Product(s) to potential End Users within all relevant market segments within the Territory. C) The Distributor agrees to allow the End User to undertake sales evaluations (trials) of the product(s), using the Distributor ’s own Demonstration Equipment as necessary. D) The Distributor agrees to promote the Product(s) at all relevant trade shows, seminars and exhibitions held within the Territory. Lucid may, at it’s discretion, and in co -ordination with the Distributor when Lucid deems it necessary, at its own expense and in its own name, engage in advertising activities of or hold or participate in exhibitions of the Product in the Territory. E) The Distributors will not develop, manufacture or sell any equipment or service, which in any way can be considered to be competitive to the equipment or service offered by Lucid to the Distributor as Product. Lucid reserves the right to inform the Distributor from time to time of specific products and companies that Lucid considers to be competitive. A competitive product includes, but is not limited to, any product that would infringe any claim of any Lucid owned or licensed patent issued or pending worldwide, whether or not corresponding patent claims are in force in the",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s5",
+          "label": "4. Territory",
+          "kind": "clause",
+          "page": 2,
+          "start": 0,
+          "source_heading": "4. Territory",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s6",
+          "label": "5. Duties of The Distributor",
+          "kind": "clause",
+          "page": 2,
+          "start": 279,
+          "source_heading": "5. Duties of The Distributor",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s7",
+          "label": "C)",
+          "kind": "clause",
+          "page": 2,
+          "start": 646,
+          "source_heading": "C)",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s8",
+          "label": "D)",
+          "kind": "clause",
+          "page": 2,
+          "start": 820,
+          "source_heading": "D)",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 279,
+          "section": {
+            "section_id": "062938077753:structure:s5",
+            "label": "4. Territory",
+            "kind": "clause",
+            "page": 2,
+            "start": 0,
+            "source_heading": "4. Territory",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 279,
+          "end": 646,
+          "section": {
+            "section_id": "062938077753:structure:s6",
+            "label": "5. Duties of The Distributor",
+            "kind": "clause",
+            "page": 2,
+            "start": 279,
+            "source_heading": "5. Duties of The Distributor",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 646,
+          "end": 820,
+          "section": {
+            "section_id": "062938077753:structure:s7",
+            "label": "C)",
+            "kind": "clause",
+            "page": 2,
+            "start": 646,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 820,
+          "end": 1788,
+          "section": {
+            "section_id": "062938077753:structure:s8",
+            "label": "D)",
+            "kind": "clause",
+            "page": 2,
+            "start": 820,
+            "source_heading": "D)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p2:c3",
+      "contract_id": "062938077753",
+      "page": 2,
+      "section": "D)",
+      "start": 1438,
+      "end": 1978,
+      "text": "ight to inform the Distributor from time to time of specific products and companies that Lucid considers to be competitive. A competitive product includes, but is not limited to, any product that would infringe any claim of any Lucid owned or licensed patent issued or pending worldwide, whether or not corresponding patent claims are in force in the Distributors territory or the sale of which would restrict sale of Lucid product. F) The Distributor will provide to the End User, full installation and customer training of the Product(s).",
+      "metadata_version": "source-structure-v1",
+      "section_status": "single_section",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s8",
+          "label": "D)",
+          "kind": "clause",
+          "page": 2,
+          "start": 820,
+          "source_heading": "D)",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1438,
+          "end": 1978,
+          "section": {
+            "section_id": "062938077753:structure:s8",
+            "label": "D)",
+            "kind": "clause",
+            "page": 2,
+            "start": 820,
+            "source_heading": "D)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p3:c4",
+      "contract_id": "062938077753",
+      "page": 3,
+      "section": null,
+      "start": 0,
+      "end": 1797,
+      "text": "6. Personnel A) The Distributor will employ as a minimum one full-time Lucid dedicated Product Manager sales professional, giving one hundred per cent of their time to the promotion and sale of Lucid products. 7. Demonstration Equipment A) The Distributor agrees to purchase demonstration products as new products are released subject to special pricing. The Distributor agrees to use the demonstration equipment for the duties as noted in 5 A, B, C, D as above and not to re -sell this demonstration equipment to End Users. 8. Training A) The Distributor agrees to have all sales professionals employed on Lucid products undergo sales training at an agreed location and to a level approved by Lucid. B) The Distributor agrees to allow Lucid to accompany the Distributor sales professionals during sales calls within the Territory as required. C) The Distributor agrees to allow Lucid to participate in sales meetings for training purposes, held within the Distributor ’s facility. 9. Information A) The Distributor will supply to Lucid, on a monthly basis, a detailed listing of all sales prospects within the Territory. A sales prospect is considered by Lucid to be any End User who has expressed an interest in purchasing Lucid products. B) The Distributor agrees to supply to Lucid on a monthly basis a detailed sales forecast, highlighting potential order dates of product. C) The Distributor agrees to supply to Lucid, from time to time, with any competitive data emanating from the Territory. D) The Distributor agrees to supply Lucid, on an annual basis, with a detailed sales plan for the Product(s), broken down by sales for each individual country within the Territory. Any country or part of the territory that does not meet the sales expectations as forecasted by the Distributor will",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s9",
+          "label": "6. Personnel",
+          "kind": "clause",
+          "page": 3,
+          "start": 0,
+          "source_heading": "6. Personnel",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s10",
+          "label": "7. Demonstration Equipment",
+          "kind": "clause",
+          "page": 3,
+          "start": 210,
+          "source_heading": "7. Demonstration Equipment",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s11",
+          "label": "8. Training",
+          "kind": "clause",
+          "page": 3,
+          "start": 525,
+          "source_heading": "8. Training",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s12",
+          "label": "C)",
+          "kind": "clause",
+          "page": 3,
+          "start": 844,
+          "source_heading": "C)",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s13",
+          "label": "9. Information",
+          "kind": "clause",
+          "page": 3,
+          "start": 982,
+          "source_heading": "9. Information",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s14",
+          "label": "C)",
+          "kind": "clause",
+          "page": 3,
+          "start": 1379,
+          "source_heading": "C)",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s15",
+          "label": "D)",
+          "kind": "clause",
+          "page": 3,
+          "start": 1500,
+          "source_heading": "D)",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 210,
+          "section": {
+            "section_id": "062938077753:structure:s9",
+            "label": "6. Personnel",
+            "kind": "clause",
+            "page": 3,
+            "start": 0,
+            "source_heading": "6. Personnel",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 210,
+          "end": 525,
+          "section": {
+            "section_id": "062938077753:structure:s10",
+            "label": "7. Demonstration Equipment",
+            "kind": "clause",
+            "page": 3,
+            "start": 210,
+            "source_heading": "7. Demonstration Equipment",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 525,
+          "end": 844,
+          "section": {
+            "section_id": "062938077753:structure:s11",
+            "label": "8. Training",
+            "kind": "clause",
+            "page": 3,
+            "start": 525,
+            "source_heading": "8. Training",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 844,
+          "end": 982,
+          "section": {
+            "section_id": "062938077753:structure:s12",
+            "label": "C)",
+            "kind": "clause",
+            "page": 3,
+            "start": 844,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 982,
+          "end": 1379,
+          "section": {
+            "section_id": "062938077753:structure:s13",
+            "label": "9. Information",
+            "kind": "clause",
+            "page": 3,
+            "start": 982,
+            "source_heading": "9. Information",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1379,
+          "end": 1500,
+          "section": {
+            "section_id": "062938077753:structure:s14",
+            "label": "C)",
+            "kind": "clause",
+            "page": 3,
+            "start": 1379,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1500,
+          "end": 1797,
+          "section": {
+            "section_id": "062938077753:structure:s15",
+            "label": "D)",
+            "kind": "clause",
+            "page": 3,
+            "start": 1500,
+            "source_heading": "D)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p3:c5",
+      "contract_id": "062938077753",
+      "page": 3,
+      "section": null,
+      "start": 1447,
+      "end": 2045,
+      "text": "h any competitive data emanating from the Territory. D) The Distributor agrees to supply Lucid, on an annual basis, with a detailed sales plan for the Product(s), broken down by sales for each individual country within the Territory. Any country or part of the territory that does not meet the sales expectations as forecasted by the Distributor will be subject to review by Lucid and may subsequently be removed from the Territory. The first sales plan will be presented to Lucid within three (3) months of the signing of this agreement and annual sales plans will be due on November 30 each year.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s14",
+          "label": "C)",
+          "kind": "clause",
+          "page": 3,
+          "start": 1379,
+          "source_heading": "C)",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s15",
+          "label": "D)",
+          "kind": "clause",
+          "page": 3,
+          "start": 1500,
+          "source_heading": "D)",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1447,
+          "end": 1500,
+          "section": {
+            "section_id": "062938077753:structure:s14",
+            "label": "C)",
+            "kind": "clause",
+            "page": 3,
+            "start": 1379,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1500,
+          "end": 2045,
+          "section": {
+            "section_id": "062938077753:structure:s15",
+            "label": "D)",
+            "kind": "clause",
+            "page": 3,
+            "start": 1500,
+            "source_heading": "D)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p4:c6",
+      "contract_id": "062938077753",
+      "page": 4,
+      "section": null,
+      "start": 0,
+      "end": 1792,
+      "text": "E) The distributor agrees to keep Lucid informed of details of forthcoming and installed units together with customer details including customer name, address and email details at a level sufficient to fulfil all requirements of US Government Export Administration Regulations and Lucid quality audits. 10. Sub-Distribution The Distributor shall not be entitled to engage sub -distributors or any other third party as his sub -agent for sales of the Product, without having obtained Lucid ’s prior written approval. Such approval shall not be unreasonably withheld. 11. Intellectual Property A) Lucid is the sole owner of all trademark symbols and logos under which the products will be sold. Lucid agrees that the Distributor may use the appropriate trademarks to promote the sale of products in the Territory. Such use is only with Lucid ’s permission and must be related to the sale of Lucid products. The Distributor acquires no rights to Lucid trademarks by selling Lucid products. The Distributor may not use Lucid trademarks, symbols or logos as part of its business or corporate names. B) The Distributor will assist Lucid in protecting Lucid ’s patents, copyright, trademarks and logos. The Distributor will inform Lucid of any known or suspected violations of Lucid ’s patents, copyright, trademarks, symbols and logos. If Lucid requests, the Distributor will assist in protecting such intellectual property from infringement. 12. Duties of Lucid A) Lucid will supply to the Distributor, free of any charge, reasonable quantities of Product datasheets. B) Lucid will supply to the Distributor, free of charge, images of skin in vivo. Lucid will make every reasonable effort to supply images of skin to the Distributor, which are required by the Distributor for a particular End User",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s15",
+          "label": "D)",
+          "kind": "clause",
+          "page": 3,
+          "start": 1500,
+          "source_heading": "D)",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s16",
+          "label": "10. Sub-Distribution",
+          "kind": "clause",
+          "page": 4,
+          "start": 303,
+          "source_heading": "10. Sub-Distribution",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s17",
+          "label": "11. Intellectual Property",
+          "kind": "clause",
+          "page": 4,
+          "start": 566,
+          "source_heading": "11. Intellectual Property",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s18",
+          "label": "12. Duties of Lucid",
+          "kind": "clause",
+          "page": 4,
+          "start": 1437,
+          "source_heading": "12. Duties of Lucid",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 303,
+          "section": {
+            "section_id": "062938077753:structure:s15",
+            "label": "D)",
+            "kind": "clause",
+            "page": 3,
+            "start": 1500,
+            "source_heading": "D)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 303,
+          "end": 566,
+          "section": {
+            "section_id": "062938077753:structure:s16",
+            "label": "10. Sub-Distribution",
+            "kind": "clause",
+            "page": 4,
+            "start": 303,
+            "source_heading": "10. Sub-Distribution",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 566,
+          "end": 1437,
+          "section": {
+            "section_id": "062938077753:structure:s17",
+            "label": "11. Intellectual Property",
+            "kind": "clause",
+            "page": 4,
+            "start": 566,
+            "source_heading": "11. Intellectual Property",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1437,
+          "end": 1792,
+          "section": {
+            "section_id": "062938077753:structure:s18",
+            "label": "12. Duties of Lucid",
+            "kind": "clause",
+            "page": 4,
+            "start": 1437,
+            "source_heading": "12. Duties of Lucid",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p4:c7",
+      "contract_id": "062938077753",
+      "page": 4,
+      "section": null,
+      "start": 1442,
+      "end": 2178,
+      "text": "uties of Lucid A) Lucid will supply to the Distributor, free of any charge, reasonable quantities of Product datasheets. B) Lucid will supply to the Distributor, free of charge, images of skin in vivo. Lucid will make every reasonable effort to supply images of skin to the Distributor, which are required by the Distributor for a particular End User application. C) Lucid will make available free of charge to the Distributor the services of at least one suitable sales professional. D) Lucid will make available free of charge to the Distributor the services of at least one Clinical Research Engineer. This person will normally reside at Lucid’s USA Headquarters but may from time to time assist the Distributor within the Territory.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s18",
+          "label": "12. Duties of Lucid",
+          "kind": "clause",
+          "page": 4,
+          "start": 1437,
+          "source_heading": "12. Duties of Lucid",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s19",
+          "label": "C)",
+          "kind": "clause",
+          "page": 4,
+          "start": 1806,
+          "source_heading": "C)",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s20",
+          "label": "D)",
+          "kind": "clause",
+          "page": 4,
+          "start": 1927,
+          "source_heading": "D)",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1442,
+          "end": 1806,
+          "section": {
+            "section_id": "062938077753:structure:s18",
+            "label": "12. Duties of Lucid",
+            "kind": "clause",
+            "page": 4,
+            "start": 1437,
+            "source_heading": "12. Duties of Lucid",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1806,
+          "end": 1927,
+          "section": {
+            "section_id": "062938077753:structure:s19",
+            "label": "C)",
+            "kind": "clause",
+            "page": 4,
+            "start": 1806,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1927,
+          "end": 2178,
+          "section": {
+            "section_id": "062938077753:structure:s20",
+            "label": "D)",
+            "kind": "clause",
+            "page": 4,
+            "start": 1927,
+            "source_heading": "D)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p5:c8",
+      "contract_id": "062938077753",
+      "page": 5,
+      "section": null,
+      "start": 0,
+      "end": 1796,
+      "text": "E) Lucid will make its facility in the USA available, from time to time, to the Distributor and the Distributor’s sales force for sales training purposes. Lucid will also offer this service to the Distributor for the introduction of potential End Users from the Territory. 13. Prices, Terms & Conditions of Sale A) The Distributor may purchase Products from Lucid at the price published by Lucid, from time to time, in the International Distributor price list (attached). Lucid agrees to allow the Distributor a discount of thirty (30) per cent against the published International Distributor price list. B) All orders from the Distributor to Lucid will be subject to Lucid’s standard terms and conditions of sale. C) All prices are quoted by Lucid in US Dollars and are sold Ex Works, becoming the Distributor ’s property when despatched from the Lucid facility. 14. Minimum Purchase Obligation The Distributor agrees to purchase from Lucid minimum agreed quantity of product in the first, second and third years of the Agreement, excluding demonstration product. These quantities to be agreed by both parties in the initial detailed sales plan noted in clause 9D and amended with further agreement in subsequent annual sales plans 15. PAYMENT TERMS The Distributor agrees to abide by Lucid ’s standard payment terms, which are as follows; One Hundred (100) per cent of order value by sixty ( 90 ) day irrevocable letter of credit when order is placed on Lucid. 16. TERMINATION A) Either party may terminate this agreement by giving written Notice to the other party if: i) The other party fails to perform or satisfy any of the conditions, covenants or obligations of this Agreement. ii) The other party files or has filed against it, a petition seeking relief under any bankruptcy, insolvency,",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s20",
+          "label": "D)",
+          "kind": "clause",
+          "page": 4,
+          "start": 1927,
+          "source_heading": "D)",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s21",
+          "label": "13. Prices, Terms & Conditions of Sale",
+          "kind": "clause",
+          "page": 5,
+          "start": 273,
+          "source_heading": "13. Prices, Terms & Conditions of Sale",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s22",
+          "label": "C)",
+          "kind": "clause",
+          "page": 5,
+          "start": 715,
+          "source_heading": "C)",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s23",
+          "label": "14. Minimum Purchase Obligation",
+          "kind": "clause",
+          "page": 5,
+          "start": 864,
+          "source_heading": "14. Minimum Purchase Obligation",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s24",
+          "label": "15. PAYMENT TERMS",
+          "kind": "clause",
+          "page": 5,
+          "start": 1233,
+          "source_heading": "15. PAYMENT TERMS",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s25",
+          "label": "16. TERMINATION",
+          "kind": "clause",
+          "page": 5,
+          "start": 1463,
+          "source_heading": "16. TERMINATION",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s26",
+          "label": "i)",
+          "kind": "clause",
+          "page": 5,
+          "start": 1572,
+          "source_heading": "i)",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s27",
+          "label": "ii)",
+          "kind": "clause",
+          "page": 5,
+          "start": 1686,
+          "source_heading": "ii)",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 273,
+          "section": {
+            "section_id": "062938077753:structure:s20",
+            "label": "D)",
+            "kind": "clause",
+            "page": 4,
+            "start": 1927,
+            "source_heading": "D)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 273,
+          "end": 715,
+          "section": {
+            "section_id": "062938077753:structure:s21",
+            "label": "13. Prices, Terms & Conditions of Sale",
+            "kind": "clause",
+            "page": 5,
+            "start": 273,
+            "source_heading": "13. Prices, Terms & Conditions of Sale",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 715,
+          "end": 864,
+          "section": {
+            "section_id": "062938077753:structure:s22",
+            "label": "C)",
+            "kind": "clause",
+            "page": 5,
+            "start": 715,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 864,
+          "end": 1233,
+          "section": {
+            "section_id": "062938077753:structure:s23",
+            "label": "14. Minimum Purchase Obligation",
+            "kind": "clause",
+            "page": 5,
+            "start": 864,
+            "source_heading": "14. Minimum Purchase Obligation",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1233,
+          "end": 1463,
+          "section": {
+            "section_id": "062938077753:structure:s24",
+            "label": "15. PAYMENT TERMS",
+            "kind": "clause",
+            "page": 5,
+            "start": 1233,
+            "source_heading": "15. PAYMENT TERMS",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1463,
+          "end": 1572,
+          "section": {
+            "section_id": "062938077753:structure:s25",
+            "label": "16. TERMINATION",
+            "kind": "clause",
+            "page": 5,
+            "start": 1463,
+            "source_heading": "16. TERMINATION",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1572,
+          "end": 1686,
+          "section": {
+            "section_id": "062938077753:structure:s26",
+            "label": "i)",
+            "kind": "clause",
+            "page": 5,
+            "start": 1572,
+            "source_heading": "i)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1686,
+          "end": 1796,
+          "section": {
+            "section_id": "062938077753:structure:s27",
+            "label": "ii)",
+            "kind": "clause",
+            "page": 5,
+            "start": 1686,
+            "source_heading": "ii)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p5:c9",
+      "contract_id": "062938077753",
+      "page": 5,
+      "section": null,
+      "start": 1446,
+      "end": 2050,
+      "text": "placed on Lucid. 16. TERMINATION A) Either party may terminate this agreement by giving written Notice to the other party if: i) The other party fails to perform or satisfy any of the conditions, covenants or obligations of this Agreement. ii) The other party files or has filed against it, a petition seeking relief under any bankruptcy, insolvency, reorganisation, moratorium, liquidation or similar law affecting creditors’ rights B) In addition, Lucid may terminate this agreement by giving the Distributor Written Notice if there is any change of control, ownership or management of the Distributor.",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s24",
+          "label": "15. PAYMENT TERMS",
+          "kind": "clause",
+          "page": 5,
+          "start": 1233,
+          "source_heading": "15. PAYMENT TERMS",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s25",
+          "label": "16. TERMINATION",
+          "kind": "clause",
+          "page": 5,
+          "start": 1463,
+          "source_heading": "16. TERMINATION",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s26",
+          "label": "i)",
+          "kind": "clause",
+          "page": 5,
+          "start": 1572,
+          "source_heading": "i)",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s27",
+          "label": "ii)",
+          "kind": "clause",
+          "page": 5,
+          "start": 1686,
+          "source_heading": "ii)",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1446,
+          "end": 1463,
+          "section": {
+            "section_id": "062938077753:structure:s24",
+            "label": "15. PAYMENT TERMS",
+            "kind": "clause",
+            "page": 5,
+            "start": 1233,
+            "source_heading": "15. PAYMENT TERMS",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1463,
+          "end": 1572,
+          "section": {
+            "section_id": "062938077753:structure:s25",
+            "label": "16. TERMINATION",
+            "kind": "clause",
+            "page": 5,
+            "start": 1463,
+            "source_heading": "16. TERMINATION",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1572,
+          "end": 1686,
+          "section": {
+            "section_id": "062938077753:structure:s26",
+            "label": "i)",
+            "kind": "clause",
+            "page": 5,
+            "start": 1572,
+            "source_heading": "i)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1686,
+          "end": 2050,
+          "section": {
+            "section_id": "062938077753:structure:s27",
+            "label": "ii)",
+            "kind": "clause",
+            "page": 5,
+            "start": 1686,
+            "source_heading": "ii)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p6:c10",
+      "contract_id": "062938077753",
+      "page": 6,
+      "section": null,
+      "start": 0,
+      "end": 1794,
+      "text": "C) Either party may terminate this agreement by providing Ninety days Written Notice. 17. EFFECT OF TERMINATION A) Upon the termination of this Agreement: 1. The Distributor shall terminate any registration it has made as a Lucid Distributor. 2. Distributor will immediately return any samples, sales literature, promotional materials and other documents supplied to the Distributor free of charge from Lucid. 3. Any right to use Lucid patents, copyrights, trademarks, symbols and logos shall immediately cease. B) If this Agreement is terminated Lucid shall not be liable for any incidental, indirect; special punitive of consequential damages of any kind, including any perceived or real market development costs. 18. Incident and Traceability Reporting A) DISTRIBUTOR will IMMEDIATELY report via telephone communication to Lucid any incidents that involve the use of PRODUCTS sold by the DISTRIBUTOR to end users that affect patient safety or well -being (an “INCIDENT”). Such oral incident reporting will be followed immediately by a written incident report that documents the detailed conditions that resulted in the INCIDENT and Distributor shall thereafter co -operate with Lucid in the investigation of any and all conditions that led to, or resulted from the INCIDENT. B) DISTRIBUTOR will routinely, but not less than annually, report in writing to Lucid, documenting the end users to which PRODUCTS have been sold, including the address, telephone number and name of a person who is the primary emergency contact. Lucid will use this information in the event of Lucid issuing a product recall of the PRODUCT for safety or other reasons. If such an event occurs, and upon Lucid ’s request, the DISTRIBUTOR will immediately provide Lucid with the names, addresses, telephone numbers and",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s28",
+          "label": "C)",
+          "kind": "clause",
+          "page": 6,
+          "start": 0,
+          "source_heading": "C)",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s29",
+          "label": "17. EFFECT OF TERMINATION",
+          "kind": "clause",
+          "page": 6,
+          "start": 86,
+          "source_heading": "17. EFFECT OF TERMINATION",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s30",
+          "label": "1.",
+          "kind": "clause",
+          "page": 6,
+          "start": 155,
+          "source_heading": "1.",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s31",
+          "label": "2.",
+          "kind": "clause",
+          "page": 6,
+          "start": 243,
+          "source_heading": "2.",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s32",
+          "label": "3.",
+          "kind": "clause",
+          "page": 6,
+          "start": 410,
+          "source_heading": "3.",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s33",
+          "label": "18. Incident and Traceability Reporting",
+          "kind": "clause",
+          "page": 6,
+          "start": 716,
+          "source_heading": "18. Incident and Traceability Reporting",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 86,
+          "section": {
+            "section_id": "062938077753:structure:s28",
+            "label": "C)",
+            "kind": "clause",
+            "page": 6,
+            "start": 0,
+            "source_heading": "C)",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 86,
+          "end": 155,
+          "section": {
+            "section_id": "062938077753:structure:s29",
+            "label": "17. EFFECT OF TERMINATION",
+            "kind": "clause",
+            "page": 6,
+            "start": 86,
+            "source_heading": "17. EFFECT OF TERMINATION",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 155,
+          "end": 243,
+          "section": {
+            "section_id": "062938077753:structure:s30",
+            "label": "1.",
+            "kind": "clause",
+            "page": 6,
+            "start": 155,
+            "source_heading": "1.",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 243,
+          "end": 410,
+          "section": {
+            "section_id": "062938077753:structure:s31",
+            "label": "2.",
+            "kind": "clause",
+            "page": 6,
+            "start": 243,
+            "source_heading": "2.",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 410,
+          "end": 716,
+          "section": {
+            "section_id": "062938077753:structure:s32",
+            "label": "3.",
+            "kind": "clause",
+            "page": 6,
+            "start": 410,
+            "source_heading": "3.",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 716,
+          "end": 1794,
+          "section": {
+            "section_id": "062938077753:structure:s33",
+            "label": "18. Incident and Traceability Reporting",
+            "kind": "clause",
+            "page": 6,
+            "start": 716,
+            "source_heading": "18. Incident and Traceability Reporting",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p6:c11",
+      "contract_id": "062938077753",
+      "page": 6,
+      "section": null,
+      "start": 1444,
+      "end": 2396,
+      "text": "ss, telephone number and name of a person who is the primary emergency contact. Lucid will use this information in the event of Lucid issuing a product recall of the PRODUCT for safety or other reasons. If such an event occurs, and upon Lucid ’s request, the DISTRIBUTOR will immediately provide Lucid with the names, addresses, telephone numbers and emergency contact personnel of any end user sites not previously reported to Lucid. 19. LIMITATION OF LIABILITY A) Lucid does not guarantee delivery of Product by any particular date. If Lucid accepts Distributor ’s order and fails to deliver ordered products, Distributors sole remedy will be limited to refund of money paid to Lucid for any undelivered products. B) Lucid will not have any liability or responsibility to Distributor or any other person or entity for any consequential, indirect, special, punitive or incidental damages or lost profits, whether foreseeable or unforeseeable, based on",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s33",
+          "label": "18. Incident and Traceability Reporting",
+          "kind": "clause",
+          "page": 6,
+          "start": 716,
+          "source_heading": "18. Incident and Traceability Reporting",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s34",
+          "label": "19. LIMITATION OF LIABILITY",
+          "kind": "clause",
+          "page": 6,
+          "start": 1879,
+          "source_heading": "19. LIMITATION OF LIABILITY",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1444,
+          "end": 1879,
+          "section": {
+            "section_id": "062938077753:structure:s33",
+            "label": "18. Incident and Traceability Reporting",
+            "kind": "clause",
+            "page": 6,
+            "start": 716,
+            "source_heading": "18. Incident and Traceability Reporting",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1879,
+          "end": 2396,
+          "section": {
+            "section_id": "062938077753:structure:s34",
+            "label": "19. LIMITATION OF LIABILITY",
+            "kind": "clause",
+            "page": 6,
+            "start": 1879,
+            "source_heading": "19. LIMITATION OF LIABILITY",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p7:c12",
+      "contract_id": "062938077753",
+      "page": 7,
+      "section": null,
+      "start": 0,
+      "end": 1795,
+      "text": "claims of Distributor or Distributor’s customers (including but not limited to, claims for loss of data, goodwill, profits, use of money or use of product, interruption in use or availability of data stoppage or other work or impairment or assets) arising out of breach or failure of express or implied warranty, breach of contract, misrepresentation, negligence, strict liability in tort or otherwise, except only in the case of death or personal injury where and to the extent that applicable law requires such liability. In no event will the aggregate liability incurred by Lucid in any action or proceeding exceed the total amount actually paid to Lucid by Distributor for the purchase of the products that actually caused the damage or loss. 20. Governing Law A) This Agreement shall be governed by and interpreted in accordance with the laws of the State of New York, USA without regard to conflict of laws principles. 21. NOTICE A) All notices required herein ( “NOTICE”) shall be given in English language. Notices must be sent postage pre -paid, and (a) delivered personally against written receipt (b) transmitted via facsimile or (c) sent by nationally recognised overnight courier service, or (d) sent via first class certified mail, return receipt requested, to the address listed above. Any change of addresser fax number must be designated in writing and served in accordance with this Section. Notice shall be effective (a) upon receipt if personally delivered (b) upon confirmation of transmission if sent via facsimile and (c) two (2) business days after deposit with the courier or an official depository of the US Post Office, if sent via recognised overnight courier of via Certified Mail, as the case may be. 22 ENTIRE AGREEMENT: A) This Agreement, including the Price List",
+      "metadata_version": "source-structure-v1",
+      "section_status": "multiple_sections",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s34",
+          "label": "19. LIMITATION OF LIABILITY",
+          "kind": "clause",
+          "page": 6,
+          "start": 1879,
+          "source_heading": "19. LIMITATION OF LIABILITY",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s35",
+          "label": "20. Governing Law",
+          "kind": "clause",
+          "page": 7,
+          "start": 747,
+          "source_heading": "20. Governing Law",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s36",
+          "label": "21. NOTICE",
+          "kind": "clause",
+          "page": 7,
+          "start": 925,
+          "source_heading": "21. NOTICE",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s37",
+          "label": "22 ENTIRE AGREEMENT:",
+          "kind": "clause",
+          "page": 7,
+          "start": 1731,
+          "source_heading": "22 ENTIRE AGREEMENT:",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 747,
+          "section": {
+            "section_id": "062938077753:structure:s34",
+            "label": "19. LIMITATION OF LIABILITY",
+            "kind": "clause",
+            "page": 6,
+            "start": 1879,
+            "source_heading": "19. LIMITATION OF LIABILITY",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": true
+        },
+        {
+          "start": 747,
+          "end": 925,
+          "section": {
+            "section_id": "062938077753:structure:s35",
+            "label": "20. Governing Law",
+            "kind": "clause",
+            "page": 7,
+            "start": 747,
+            "source_heading": "20. Governing Law",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 925,
+          "end": 1731,
+          "section": {
+            "section_id": "062938077753:structure:s36",
+            "label": "21. NOTICE",
+            "kind": "clause",
+            "page": 7,
+            "start": 925,
+            "source_heading": "21. NOTICE",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1731,
+          "end": 1795,
+          "section": {
+            "section_id": "062938077753:structure:s37",
+            "label": "22 ENTIRE AGREEMENT:",
+            "kind": "clause",
+            "page": 7,
+            "start": 1731,
+            "source_heading": "22 ENTIRE AGREEMENT:",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p7:c13",
+      "contract_id": "062938077753",
+      "page": 7,
+      "section": null,
+      "start": 1445,
+      "end": 2185,
+      "text": "receipt if personally delivered (b) upon confirmation of transmission if sent via facsimile and (c) two (2) business days after deposit with the courier or an official depository of the US Post Office, if sent via recognised overnight courier of via Certified Mail, as the case may be. 22 ENTIRE AGREEMENT: A) This Agreement, including the Price List attached hereto, as amended from time to time, constitutes the entire understanding between the parties with respect to the subject matter of this Agreement and supersedes and replaces all previous proposals, both oral and written, negotiations, representations, commitments, writings, contracts, agreements and all other communications between the two parties. Signatures on the next page",
+      "metadata_version": "source-structure-v1",
+      "section_status": "partial",
+      "section_refs": [
+        {
+          "section_id": "062938077753:structure:s36",
+          "label": "21. NOTICE",
+          "kind": "clause",
+          "page": 7,
+          "start": 925,
+          "source_heading": "21. NOTICE",
+          "parent_section_id": "062938077753:structure:s1"
+        },
+        {
+          "section_id": "062938077753:structure:s37",
+          "label": "22 ENTIRE AGREEMENT:",
+          "kind": "clause",
+          "page": 7,
+          "start": 1731,
+          "source_heading": "22 ENTIRE AGREEMENT:",
+          "parent_section_id": "062938077753:structure:s1"
+        }
+      ],
+      "section_spans": [
+        {
+          "start": 1445,
+          "end": 1731,
+          "section": {
+            "section_id": "062938077753:structure:s36",
+            "label": "21. NOTICE",
+            "kind": "clause",
+            "page": 7,
+            "start": 925,
+            "source_heading": "21. NOTICE",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 1731,
+          "end": 2158,
+          "section": {
+            "section_id": "062938077753:structure:s37",
+            "label": "22 ENTIRE AGREEMENT:",
+            "kind": "clause",
+            "page": 7,
+            "start": 1731,
+            "source_heading": "22 ENTIRE AGREEMENT:",
+            "parent_section_id": "062938077753:structure:s1"
+          },
+          "inherited_from_previous_page": false
+        },
+        {
+          "start": 2158,
+          "end": 2185,
+          "section": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    },
+    {
+      "chunk_id": "062938077753:v2:p8:c14",
+      "contract_id": "062938077753",
+      "page": 8,
+      "section": null,
+      "start": 0,
+      "end": 222,
+      "text": "IN WITNESS WHEREOF, the parties have duly executed this Agreement on the date first above written. LUCID Inc. [*] By By Marcy K. Davis-McHugh [*] TITLE TITLE: Corporate Vice President DATE [*] DATE: [*] SIGNATURE SIGNATURE",
+      "metadata_version": "source-structure-v1",
+      "section_status": "unknown",
+      "section_refs": [],
+      "section_spans": [
+        {
+          "start": 0,
+          "end": 222,
+          "section": null,
+          "inherited_from_previous_page": false
+        }
+      ]
+    }
+  ]
+}
