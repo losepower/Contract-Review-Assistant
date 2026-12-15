@@ -1,0 +1,83 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "30a2bfab7473",
+  "source_pdf": "30a2bfab7473.pdf",
+  "document_sha256": "8f6f507b7b33b05baff66eaeebffc08231813997e1da7e3ef55b0671ef405b26",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "present",
+      "attributes": {
+        "jurisdiction": "New York"
+      },
+      "evidence": [
+        {
+          "chunk_id": "30a2bfab7473:p2:c7",
+          "page": 2,
+          "section": null,
+          "quote": "11 CONTROLLING LAW AND ARBITRATION All questions regarding the validity, interpretation, performance and enforcement of the provisions of this Agreement shall be governed by the laws of the state of New York.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "no_flag",
+      "reason": "Within the fictional company allowlist."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "present",
+      "attributes": {
+        "duration_value": 90.0,
+        "duration_unit": "day",
+        "automatic_renewal": true
+      },
+      "evidence": [
+        {
+          "chunk_id": "30a2bfab7473:p1:c0",
+          "page": 1,
+          "section": null,
+          "quote": "This agreement shall renew automatically each year thereafter, unless either party serves written notice of its intention not to renew, on the other at least 90 days prior to the expiration of the then current term of this agreement.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Day-based renewal needs manual interpretation."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "present",
+      "attributes": {
+        "duration_value": 90.0,
+        "duration_unit": "day"
+      },
+      "evidence": [
+        {
+          "chunk_id": "30a2bfab7473:p1:c0",
+          "page": 1,
+          "section": null,
+          "quote": "This agreement shall renew automatically each year thereafter, unless either party serves written notice of its intention not to renew, on the other at least 90 days prior to the expiration of the then current term of this agreement.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [
+        "NOTICE-01"
+      ],
+      "policy_status": "flagged",
+      "reason": "Exceeds the fictional company threshold."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.02120189999914146,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "22902ede1313",
+  "source_pdf": "22902ede1313.pdf",
+  "document_sha256": "7837df24989af83a369b3f1e8cf7aaf8b2cb38d85faef493496dac19830debde",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "22902ede1313:p14:c39",
+          "page": 14,
+          "section": null,
+          "quote": "6.5 Governing Law; Venue.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.1390812999998161,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

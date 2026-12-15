@@ -1,0 +1,99 @@
+{
+  "origin": "assistant_selected_development_checks",
+  "independent_human_gold": false,
+  "present_notices": 6,
+  "present_notices_missing_duration": 0,
+  "selected_checks": [
+    {
+      "contract_id": "003dad31b238",
+      "expected_selected_attributes": {
+        "duration_value": 60,
+        "duration_unit": "day",
+        "notice_relation": "within",
+        "notice_event": "nonrenewal"
+      },
+      "observed_attributes": {
+        "agreement_scope": "target_agreement",
+        "duration_value": 60.0,
+        "duration_unit": "day",
+        "notice_event": "nonrenewal",
+        "notice_relation": "within",
+        "temporal_qualifier": "within sixty (60) days prior to"
+      },
+      "matched": true
+    },
+    {
+      "contract_id": "05215f08be84",
+      "expected_selected_attributes": {
+        "duration_value": 12,
+        "duration_unit": "month",
+        "notice_relation": "at_least",
+        "notice_event": "renewal_option"
+      },
+      "observed_attributes": {
+        "agreement_scope": "target_agreement",
+        "duration_value": 12.0,
+        "duration_unit": "month",
+        "notice_event": "renewal_option",
+        "notice_relation": "at_least",
+        "temporal_qualifier": "no later than"
+      },
+      "matched": true
+    },
+    {
+      "contract_id": "0554c36e8592",
+      "expected_selected_attributes": {
+        "duration_value": 30,
+        "duration_unit": "day",
+        "notice_relation": "exact",
+        "notice_event": "end_indefinite_continuation"
+      },
+      "observed_attributes": {
+        "agreement_scope": "target_agreement",
+        "duration_value": 30.0,
+        "duration_unit": "day",
+        "notice_event": "end_indefinite_continuation",
+        "notice_relation": "exact",
+        "temporal_qualifier": "prior"
+      },
+      "matched": true
+    },
+    {
+      "contract_id": "08ff77afee05",
+      "expected_selected_attributes": {
+        "duration_value": 90,
+        "duration_unit": "day",
+        "notice_relation": "exact",
+        "notice_event": "nonrenewal"
+      },
+      "observed_attributes": {
+        "agreement_scope": "target_agreement",
+        "duration_value": 90.0,
+        "duration_unit": "day",
+        "notice_event": "nonrenewal",
+        "notice_relation": "exact",
+        "temporal_qualifier": "prior to"
+      },
+      "matched": true
+    },
+    {
+      "contract_id": "0a5565b6c074",
+      "expected_selected_attributes": {
+        "duration_value": 12,
+        "duration_unit": "month",
+        "notice_relation": "at_least",
+        "notice_event": "renewal_option"
+      },
+      "observed_attributes": {
+        "agreement_scope": "target_agreement",
+        "duration_value": 12.0,
+        "duration_unit": "month",
+        "notice_event": "renewal_option",
+        "notice_relation": "at_least",
+        "temporal_qualifier": "not less than"
+      },
+      "matched": true
+    }
+  ],
+  "note": "Checks describe known development defects; they are not an independent semantic-accuracy metric."
+}

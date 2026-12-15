@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "15c6ad275774",
+  "source_pdf": "15c6ad275774.pdf",
+  "document_sha256": "efbc9ae8acbdbba7fb92b6a0c5f561925e08a0e92d6906591b21c39f9935e4aa",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "15c6ad275774:p2:c3",
+          "page": 2,
+          "section": null,
+          "quote": "Nothing contained in this paragraph shall be construed to require Lucent to enforce any rights against third parties or to restrict Lucent's rights to license or consent to such third parties' use of the Lucent Co-Branding Logo or any other Lucent marks.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "present",
+      "attributes": {
+        "duration_value": 1.0,
+        "duration_unit": "year",
+        "automatic_renewal": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "15c6ad275774:p2:c3",
+          "page": 2,
+          "section": null,
+          "quote": "mPhase shall have the right to annually renew this agreement for a period of one year upon each annual expiration with the written consent of Lucent, which written consent shall not be unreasonably withheld.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "no_flag",
+      "reason": "Within the fictional company threshold."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.0193053000002692,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

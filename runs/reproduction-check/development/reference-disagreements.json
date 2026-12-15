@@ -1,0 +1,56 @@
+[
+  {
+    "case_id": "06e0914ded48:Renewal Term",
+    "contract_id": "06e0914ded48",
+    "category": "Renewal Term",
+    "gold_answerable": false,
+    "candidate_detected": true,
+    "presence_correct": false,
+    "normalized_gold_span_contained_at_5": null,
+    "best_span_token_f1": 0.0,
+    "status": "present",
+    "policy_status": "unknown",
+    "citation_pages": [
+      2
+    ],
+    "quote": "The Joint Venture is a fixed term Joint Venture beginning November 27, 2018 and ending November 30th, 2019 or as otherwise provided in this Agreement. Where the Joint Venture is entered for a fixed term and the Joint Venture continues after the expiration of that term then in the absence of an express new agreement, the rights and duties of the Participants remain the same as they were at the expiration of that term so far as those terms are consistent with a Joint Venture at will.",
+    "gold_spans": [],
+    "reference_attribute_text": "",
+    "retrieved_chunk_ids": [
+      "06e0914ded48:v2:p2:c1",
+      "06e0914ded48:v2:p15:c15",
+      "06e0914ded48:v2:p3:c3",
+      "06e0914ded48:v2:p3:c2",
+      "06e0914ded48:v2:p4:c4"
+    ],
+    "error": "",
+    "contract_title": "MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT"
+  },
+  {
+    "case_id": "07dd2aef0b15:Notice Period To Terminate Renewal",
+    "contract_id": "07dd2aef0b15",
+    "category": "Notice Period To Terminate Renewal",
+    "gold_answerable": false,
+    "candidate_detected": true,
+    "presence_correct": false,
+    "normalized_gold_span_contained_at_5": null,
+    "best_span_token_f1": 0.0,
+    "status": "present",
+    "policy_status": "unknown",
+    "citation_pages": [
+      19
+    ],
+    "quote": "15. Duration of Agreement This Agreement shall commence on the Commencement Date and shall continue for an initial period of five years until terminated in the manner described in Clause 16 below. 16. Termination 16.1 Following expiry of the initial period described in Clause 15 above, DCL or SEV giving not less than six months notice in writing may terminate this Agreement.",
+    "gold_spans": [],
+    "reference_attribute_text": "",
+    "retrieved_chunk_ids": [
+      "07dd2aef0b15:v2:p19:c38",
+      "07dd2aef0b15:v2:p22:c46",
+      "07dd2aef0b15:v2:p19:c39",
+      "07dd2aef0b15:v2:p15:c29",
+      "07dd2aef0b15:v2:p21:c42"
+    ],
+    "error": "",
+    "contract_title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT"
+  }
+]

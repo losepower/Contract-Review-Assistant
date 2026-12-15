@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "34b39b0e7b97",
+  "source_pdf": "34b39b0e7b97.pdf",
+  "document_sha256": "b883ac01f43f6d16b3696a131688e55ae134aadc70c54623a89f863b2fb578a2",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "present",
+      "attributes": {
+        "jurisdiction": "New York"
+      },
+      "evidence": [
+        {
+          "chunk_id": "34b39b0e7b97:p9:c22",
+          "page": 9,
+          "section": null,
+          "quote": "(g) This Agreement shall be governed by the laws of the State of New York, without giving effect to its principles of conflicts of laws, other than Section 5-1401 of the New York General Obligations Law.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "no_flag",
+      "reason": "Within the fictional company allowlist."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.06020170000192593,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

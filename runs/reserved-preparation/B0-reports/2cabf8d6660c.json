@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "2cabf8d6660c",
+  "source_pdf": "2cabf8d6660c.pdf",
+  "document_sha256": "b3a8a5429ff36e1373e28f9ea63ad9cb83151b6f10c178d008661b129ead9a8d",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "2cabf8d6660c:p2:c2",
+          "page": 2,
+          "section": null,
+          "quote": "1.5 “Intellectual Property ” shall mean all of the following whether arising under the Laws of the United States or of any other foreign or multinational jurisdiction: (a) patents, patent applications (including patents issued thereon) and statutory invention registrations, including reissues, divisions, continuations, continuations in part, substitutions, renewals, extensions and reexaminations of any of the foregoing, and all rights in any of the foregoing provided by international treaties or conventions, (b) trademarks, service marks, trade names, service names, trade dress, logos and other source or business identifiers, including all goodwill associated with any of the foregoing, and any and all common law rights in and to any o",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.12602659999902244,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

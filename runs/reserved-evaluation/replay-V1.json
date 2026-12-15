@@ -1,0 +1,1751 @@
+[
+    {
+        "contract_id":  "012bdbec22b5",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "State of Delaware"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "012bdbec22b5:p28:c77",
+                                                  "page":  28,
+                                                  "section":  null,
+                                                  "quote":  "Section 10.9 Governing Law. This Agreement shall be governed by, and construed and enforced in accordance with, the substantive laws of the State of Delaware, without regard to any conflicts of law provisions thereof that would result in the application of the laws of any other jurisdiction.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "no_flag",
+                             "reason":  "The contract explicitly states in Section 10.9 that it is governed by the substantive laws of the State of Delaware. No other governing jurisdictions are specified in the provided chunks. Duration and renewal fields are null as per instructions. Within the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  null,
+                                                "renewal_limit":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks discuss intellectual property, trademarks, and general contract provisions (severability, counterparts), but contain no clauses regarding the term of the agreement, renewal periods, or automatic renewal mechanisms."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks do not contain any clauses regarding contract renewal, non-renewal notice periods, or termination for convenience. The text discusses intellectual property rights, trademark usage periods, and litigation cost allocation, but lacks the specific renewal prevention terms requested."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "0442a9b07cd8",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "jurisdiction":  ""
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain definitions and general interpretation clauses but do not include a specific \u0027Governing Law\u0027 clause that explicitly designates a jurisdiction for the agreement. While the definition of \u0027Company\u0027 mentions it will be incorporated in a \u0027Canadian jurisdiction\u0027, this is a place of incorporation, not the governing law. No other governing law provisions are present in the supplied text."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "present",
+                             "attributes":  {
+                                                "duration_value":  5,
+                                                "duration_unit":  "year",
+                                                "automatic_renewal":  false,
+                                                "renewal_limit":  "one_additional"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "0442a9b07cd8:p6:c10",
+                                                  "page":  6,
+                                                  "section":  null,
+                                                  "quote":  "NVOS and HGF may renew the Agreement within two (2) years of the expiry of the initial term upon mutual understanding.",
+                                                  "citation_verified":  true
+                                              },
+                                              {
+                                                  "chunk_id":  "0442a9b07cd8:p6:c10",
+                                                  "page":  6,
+                                                  "section":  null,
+                                                  "quote":  "It is understood that a subsequent renewal of a five (5) year term will be negotiated in good faith and shall carry terms very close to the original Agreement.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "RENEW-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "The contract specifies a renewal term of five (5) years. Renewal is not automatic as it requires \u0027mutual understanding\u0027 and negotiation. The text refers to \u0027a subsequent renewal\u0027 (singular) and the initial term, implying a single additional period rather than unlimited repetition, though the phrasing is slightly open to interpretation regarding multiple future renewals, the immediate context supports a single defined renewal period."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain a clause regarding the renewal window (within two years of expiry) in chunk 0442a9b07cd8:p6:c10, but they do not contain any specific period or notice requirement for preventing contract renewal (e.g., non-renewal notice). Therefore, the specific attributes for preventing renewal are not found in the supplied context."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "074880d3c819",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "Province of British Columbia"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "074880d3c819:p7:c14",
+                                                  "page":  7,
+                                                  "section":  null,
+                                                  "quote":  "This Agreement will be governed exclusively by and construed in accordance with the laws of the Province of British Columbia",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "GOV-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "The contract explicitly states it is governed by the laws of the Province of British Columbia. No federal law qualifications are mentioned in the governing law clause. Duration and renewal fields are null as per instructions. Outside the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  null,
+                                                "renewal_limit":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain general interpretation rules and termination/execution clauses, but do not contain any provisions regarding the term of the agreement, renewal periods, or automatic renewal mechanisms."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain provisions for termination due to insolvency, right of first offer periods, and general notice delivery mechanics, but do not contain any clause regarding the prevention of contract renewal or a specific notice period to stop renewal."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "07cae34d57a1",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "PRC"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "07cae34d57a1:p9:c18",
+                                                  "page":  9,
+                                                  "section":  null,
+                                                  "quote":  "The execution, validity, interpretation, enforcement and dispute resolution of this Agreement shall be governed by the PRC Law.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "GOV-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "The contract explicitly states in Article 11.1 that it is governed by PRC Law. The arbitration venue is Hong Kong, but this is distinguished from the governing law jurisdiction. No duration or renewal terms are present in the provided chunks. Outside the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "present",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  false,
+                                                "renewal_limit":  "one_additional"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "07cae34d57a1:p8:c16",
+                                                  "page":  8,
+                                                  "section":  null,
+                                                  "quote":  "this Agreement may be extended for as long as may be agreed to by both the licensor and licensee through negotiation",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The contract specifies a single extension mechanism requiring mutual agreement and licensor confirmation, rather than automatic renewal. The phrase \u0027may be extended\u0027 implies a singular extension event rather than a repeating cycle, and the duration is undefined (\u0027as long as may be agreed\u0027), so duration_value is null."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain a clause for contract extension (Article 9.2) but do not specify a notice period or deadline for preventing renewal. The 10-day period in Article 8.2.1 is for curing a breach, and the 30-day period in Article 11.2 is for dispute resolution, neither of which applies to renewal prevention."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "09e00324960c",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "State of Florida"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "09e00324960c:p3:c11",
+                                                  "page":  3,
+                                                  "section":  null,
+                                                  "quote":  "This Agreement was entered into in the State of Florida, and its validity, construction, interpretation, and legal effect shall be governed by the laws and judicial decisions of the State of Florida applicable to contracts entered into and performed entirely within the State of Florida.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "GOV-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "The contract explicitly states that its validity, construction, interpretation, and legal effect are governed by the laws and judicial decisions of the State of Florida. No other governing jurisdictions are specified. Duration and renewal fields are null as per instructions. Outside the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "present",
+                             "attributes":  {
+                                                "duration_value":  1,
+                                                "duration_unit":  "month",
+                                                "automatic_renewal":  true,
+                                                "renewal_limit":  "repeating"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "09e00324960c:p3:c8",
+                                                  "page":  3,
+                                                  "section":  null,
+                                                  "quote":  "This Agreement shall automatically be renewed for one (1) or more one (1) month periods unless either the Customer or i-on gives notice to the other party of its intention not to renew the 4 Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial or renewal term.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "no_flag",
+                             "reason":  "The contract specifies an initial term of six months. It then states the agreement \u0027automatically be renewed for one (1) or more one (1) month periods\u0027. This indicates each renewal period is one month long. The phrase \u0027one (1) or more\u0027 implies the renewal can repeat indefinitely (repeating) rather than being limited to a single additional period. The notice requirement is \u0027not less than fifteen (15) days\u0027, which corresponds to \u0027at_least\u0027."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "present",
+                             "attributes":  {
+                                                "duration_value":  15,
+                                                "duration_unit":  "day",
+                                                "notice_relation":  "at_least"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "09e00324960c:p3:c8",
+                                                  "page":  3,
+                                                  "section":  null,
+                                                  "quote":  "notice must be given not less than fifteen (15) days before the end of the respective initial or renewal term",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "no_flag",
+                             "reason":  "The contract specifies that notice of intention not to renew must be given \u0027not less than fifteen (15) days\u0027 before the end of the term. \u0027Not less than\u0027 corresponds to the \u0027at_least\u0027 temporal relation. This is distinct from the 30-day termination notice for cause or without cause."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "15c6ad275774",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "State of New York"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "15c6ad275774:p2:c3",
+                                                  "page":  2,
+                                                  "section":  null,
+                                                  "quote":  "The validity, construction and performance of this Agreement shall be governed by the laws of the State of New York.",
+                                                  "citation_verified":  true
+                                              },
+                                              {
+                                                  "chunk_id":  "15c6ad275774:p2:c4",
+                                                  "page":  2,
+                                                  "section":  null,
+                                                  "quote":  "The validity, construction and performance of this Agreement shall be governed by the laws of the State of New York.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "no_flag",
+                             "reason":  "The contract explicitly states that the validity, construction, and performance are governed by the laws of the State of New York. No federal law qualifications are mentioned in the provided chunks. Duration and renewal fields are set to null as per instructions. Within the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "present",
+                             "attributes":  {
+                                                "duration_value":  1,
+                                                "duration_unit":  "year",
+                                                "automatic_renewal":  false,
+                                                "renewal_limit":  "repeating"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "15c6ad275774:p2:c3",
+                                                  "page":  2,
+                                                  "section":  null,
+                                                  "quote":  "mPhase shall have the right to annually renew this agreement for a period of one year upon each annual expiration with the written consent of Lucent, which written consent shall not be unreasonably withheld.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "no_flag",
+                             "reason":  "The contract specifies a renewal period of one year. Renewal is not automatic as it requires the written consent of Lucent. The phrase \u0027annually renew... upon each annual expiration\u0027 indicates a repeating renewal structure rather than a single one-time extension."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided text contains a general termination notice period of \u0027at least thirty (30) days prior\u0027 (chunk 15c6ad275774:p2:c3), but it does not specify a distinct notice period or window specifically for preventing contract renewal. The renewal clause states that mPhase has the right to renew \u0027upon each annual expiration with the written consent of Lucent,\u0027 but does not define a specific deadline or notice period to block that renewal. Therefore, the specific period for preventing renewal is not found in the supplied chunks."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "1ac0f6a3d6db",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "State of New York"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "1ac0f6a3d6db:p9:c31",
+                                                  "page":  9,
+                                                  "section":  null,
+                                                  "quote":  "b) Governing Law. This Agreement will be governed by and construed in accordance with the laws of the State of New York",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "no_flag",
+                             "reason":  "The contract explicitly states in Section 16(b) that it is governed by the laws of the State of New York. No federal law qualifications are mentioned in the provided text. Duration and renewal fields are null as per instructions. Within the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  null,
+                                                "renewal_limit":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks discuss the right of first refusal and good faith negotiations for renewal, but they do not specify the length of the renewal term, whether the renewal is automatic, or the specific limit on the number of renewals. The redacted text prevents determining these specific attributes."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain redacted values ([****]) for the specific time periods related to renewal negotiations and exclusivity windows (e.g., \u0027until [****] prior to the expiration\u0027). No specific, unredacted duration for preventing contract renewal is present in the text. Other periods mentioned relate to termination, breach cure, or general notice delivery, which are excluded by the instructions."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "1b22f0bbe1ee",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "Commonwealth of Pennsylvania"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "1b22f0bbe1ee:p2:c7",
+                                                  "page":  2,
+                                                  "section":  null,
+                                                  "quote":  "This Limited Power of Attorney shall be governed and construed in accordance with the laws of the Commonwealth of Pennsylvania without reference to principles of conflicts of laws.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "GOV-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "The document explicitly states that the Limited Power of Attorney is governed by the laws of the Commonwealth of Pennsylvania. No duration or renewal terms are specified in the provided chunks. Outside the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  null,
+                                                "renewal_limit":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks discuss revocation, termination, indemnification, and a list of funds, but contain no clauses regarding the term length, renewal periods, or automatic renewal mechanisms."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks discuss the revocation and termination of a Limited Power of Attorney, but contain no clauses regarding contract renewal, non-renewal notice periods, or specific timeframes for preventing renewal."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "1f4f974a5ef1",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "State of California"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "1f4f974a5ef1:p4:c16",
+                                                  "page":  4,
+                                                  "section":  null,
+                                                  "quote":  "This Agreement will be construed in accordance with and governed by the laws of the State of California, without regard to principles of conflicts of law.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "GOV-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "The contract explicitly states in Section 9.6 that it is governed by the laws of the State of California. No federal law qualifications are mentioned in the provided text. Duration and renewal fields are null as per instructions. Outside the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  null,
+                                                "renewal_limit":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks define the initial Term (one year) and termination rights but contain no clauses regarding contract renewal, automatic extension, or renewal periods."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain a termination clause (Section 4) specifying a 30-day notice period for termination and a 30-day cure period for material breach. However, there is no mention of a renewal term, automatic renewal, or a specific notice period for preventing renewal. Therefore, the requested attributes are not found in the supplied context."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "1f92b140775c",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "State of Nevada (USA)"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "1f92b140775c:p8:c16",
+                                                  "page":  8,
+                                                  "section":  null,
+                                                  "quote":  "This Agreement and its application and interpretation will be governed exclusively by its terms and the laws of the State of Nevada (USA), and excluding any conflicts of law provisions which would require the application of any law other than Nevada.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "GOV-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "Section 17 explicitly designates the laws of the State of Nevada (USA) as the governing law, excluding conflicts of law provisions. Arbitration venue in Paris is distinct from governing law. No duration or renewal terms are present in the provided chunks. Outside the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  null,
+                                                "renewal_limit":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain the initial term (1 year) but do not contain any clauses regarding renewal, automatic renewal, or the length of renewal periods."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain a clause for \u0027Early Termination\u0027 (Section 21) and \u0027Notices\u0027 (Section 13), but no clause specifically addressing the prevention of contract renewal or a non-renewal notice period. Therefore, the specific attributes for preventing renewal cannot be extracted from the supplied context."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "21621e4d3777",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "jurisdiction":  ""
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "No contract chunks were provided, so no governing jurisdictions or other attributes could be extracted."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  null,
+                                                "renewal_limit":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided text contains effective dates and a cancellation fee clause but does not specify the initial term length, renewal terms, or automatic renewal mechanisms."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided text does not contain any clauses regarding contract renewal, notice periods for preventing renewal, or governing law. It only details content licensing and a cancellation fee for early termination."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "22828c62db35",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "State of Texas"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "22828c62db35:p6:c18",
+                                                  "page":  6,
+                                                  "section":  null,
+                                                  "quote":  "This AGREEMENT is controlled by the laws of the State of Texas",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "GOV-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "The contract explicitly states that it is controlled by the laws of the State of Texas. While Pecos County, Texas is mentioned as the venue for actions, the governing law is specifically the State of Texas. No federal law qualifications are explicitly stated as governing the contract itself, only compliance with applicable federal laws is required. Outside the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "present",
+                             "attributes":  {
+                                                "duration_value":  1,
+                                                "duration_unit":  "year",
+                                                "automatic_renewal":  true,
+                                                "renewal_limit":  "repeating"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "22828c62db35:p2:c4",
+                                                  "page":  2,
+                                                  "section":  null,
+                                                  "quote":  "automatically renew from year-to-year thereafter",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "no_flag",
+                             "reason":  "The contract states the agreement \u0027shall automatically renew from year-to-year thereafter\u0027, indicating a 1-year renewal period that repeats. The 30-year initial term is distinct from the renewal term."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "present",
+                             "attributes":  {
+                                                "duration_value":  60,
+                                                "duration_unit":  "day",
+                                                "notice_relation":  "exact"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "22828c62db35:p2:c4",
+                                                  "page":  2,
+                                                  "section":  null,
+                                                  "quote":  "unless terminated by a Party upon sixty (60) days’ written notice after the end of the term",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "no_flag",
+                             "reason":  "The contract specifies that the agreement automatically renews unless terminated by a Party upon sixty (60) days\u0027 written notice. This notice period is the specific window to prevent renewal. The phrasing \u0027upon sixty (60) days\u0027 written notice\u0027 indicates an exact period requirement rather than a minimum (\u0027at least\u0027) or a window (\u0027within\u0027)."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "22902ede1313",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "State of Ohio"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "22902ede1313:p14:c39",
+                                                  "page":  14,
+                                                  "section":  null,
+                                                  "quote":  "This Agreement shall be governed by and construed in accordance with the laws of the State of Ohio, without reference to principles of conflicts of law.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "GOV-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "The contract explicitly states it is governed by the laws of the State of Ohio. The reference to the U.S. District Court for the Northern District of Ohio is a venue provision for federal jurisdiction claims, not a separate governing law jurisdiction. No duration or renewal terms are present in the provided chunks. Outside the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  null,
+                                                "renewal_limit":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain the initial term expiration date (December 31, 2028) and provisions for tolling/extension due to Village unavailability, but they do not contain any clauses regarding automatic renewal, the length of renewal periods, or limits on the number of renewals. Therefore, the specific renewal attributes requested are not found in the supplied context."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain provisions regarding termination for default, reputational damage, and failure to recover investment, as well as post-termination obligations. There is no text in the supplied chunks that addresses contract renewal or a specific period for preventing renewal."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "23fc1cf19c70",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "England"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "23fc1cf19c70:p7:c11",
+                                                  "page":  7,
+                                                  "section":  null,
+                                                  "quote":  "This agreement shall be governed by the Laws of England (English common and statutory Law).",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "GOV-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "The contract explicitly states in Section 10 that it is governed by the Laws of England. No other governing jurisdictions are specified in the provided chunks. Duration and renewal fields are null as per instructions. Outside the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "present",
+                             "attributes":  {
+                                                "duration_value":  10,
+                                                "duration_unit":  "year",
+                                                "automatic_renewal":  true,
+                                                "renewal_limit":  "repeating"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "23fc1cf19c70:p2:c1",
+                                                  "page":  2,
+                                                  "section":  null,
+                                                  "quote":  "This agreement will be automatically renewed at the end of every ten (10) year term, with each subsequent term of renewal being for a ten (10) year term.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "RENEW-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "Clause 1.3 explicitly states the agreement is automatically renewed for subsequent ten-year terms, indicating a repeating renewal structure rather than a single extension."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "present",
+                             "attributes":  {
+                                                "duration_value":  6,
+                                                "duration_unit":  "month",
+                                                "notice_relation":  "at_least"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "23fc1cf19c70:p2:c1",
+                                                  "page":  2,
+                                                  "section":  null,
+                                                  "quote":  "A six (6) months notice must be given by either party of their intention to terminate relations due to any reason other than breach of this agreement.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The clause in Section 1.3 states that a six (6) months notice must be given to terminate relations for reasons other than breach. In the context of an automatically renewing agreement, this notice period serves to prevent renewal. The phrasing \u0027must be given\u0027 implies a minimum requirement, corresponding to \u0027at_least\u0027. The unit is months and the value is 6."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "282540b418bc",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "California"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "282540b418bc:p9:c25",
+                                                  "page":  9,
+                                                  "section":  null,
+                                                  "quote":  "This Agreement shall be governed by, and its provisions enforced in accordance with, the laws of California without regard to its principles of conflicts of laws.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "GOV-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "The contract explicitly states in Section Twenty that it is governed by the laws of California. Other jurisdictions mentioned (Florida, Nevada) relate to the place of incorporation of the parties, not the governing law. Duration and renewal fields are null as per instructions. Outside the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "present",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  true,
+                                                "renewal_limit":  "unspecified"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "282540b418bc:p8:c23",
+                                                  "page":  8,
+                                                  "section":  null,
+                                                  "quote":  "All terms of this Agreement will automatically commence on November 1 st, 2017, and expire on November 2nd, 2020.",
+                                                  "citation_verified":  true
+                                              },
+                                              {
+                                                  "chunk_id":  "282540b418bc:p8:c23",
+                                                  "page":  8,
+                                                  "section":  null,
+                                                  "quote":  "Company and NFLA-NC agree to begin discussions for the renewal of this Agreement by no later than June 1 st, 2020.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The contract defines the initial term as three years (Nov 1, 2017 to Nov 2, 2020). Section Fifteen requires parties to begin renewal discussions by June 1, 2020. The text states terms will \u0027automatically commence\u0027 and \u0027expire\u0027 on the initial dates, but does not explicitly state that the agreement automatically renews for a specific period after expiration, nor does it define the length of any renewal period. The phrase \u0027automatically commence\u0027 refers to the start of the initial term, not a renewal mechanism. Therefore, while renewal discussions are mandated, the specific length of a renewal period is not found, and the nature of the renewal (automatic vs. manual) is ambiguous regarding the post-expiration state, though the prompt asks to extract if automatic. Given the lack of explicit \u0027auto-renewal\u0027 clause for a *new* term and the specific instruction to distinguish initial term, the \u0027automatic_renewal\u0027 field is tricky. However, often \u0027automatically commence\u0027 in this context is just the start date. Let\u0027s look closer. \u0027All terms... will automatically commence... and expire...\u0027. This describes the initial term. It does not say \u0027automatically renew\u0027. It says \u0027begin discussions for the renewal\u0027. This implies the renewal is not automatic, but requires discussion/agreement. Thus, automatic_renewal should likely be false or null. However, the prompt asks to extract \u0027whether automatic\u0027. If the contract doesn\u0027t say it auto-renews, and requires discussions, it is not automatic. But wait, is there a clause I missed? No. The text says \u0027agree to begin discussions for the renewal\u0027. This suggests the renewal is not automatic. Therefore automatic_renewal is false. Duration of renewal is not specified. Renewal limit is unspecified. Notice relation is null as per instructions."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain clauses regarding general termination for default (10 business days for payment, 30 days for other defaults) and a special right of termination (90 days for dismissal of charges). However, there is no clause specifying a notice period specifically for preventing contract renewal. The \u0027Contract Extension\u0027 section mentions a date to begin discussions but does not define a notice window to prevent renewal."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "2cabf8d6660c",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "jurisdiction":  ""
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain definitions of Intellectual Property and references to the U.S. Bankruptcy Code, but do not contain a Governing Law clause specifying the jurisdiction that governs the contract. Therefore, no governing jurisdictions can be extracted."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  null,
+                                                "renewal_limit":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks discuss IP licensing, confidentiality periods, and information delivery deadlines, but do not contain a Renewal Term clause or specify the length, automatic nature, or limit of any contract renewal."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain provisions regarding IP enforcement deadlines, mutual releases, and general termination rights, but do not contain any clauses related to contract renewal or notice periods specifically for preventing renewal."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "30a2bfab7473",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "New York"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "30a2bfab7473:p2:c7",
+                                                  "page":  2,
+                                                  "section":  null,
+                                                  "quote":  "governed by the laws of the state of New York",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "no_flag",
+                             "reason":  "The contract explicitly states that it is governed by the laws of the state of New York. Other references to New York relate to arbitration location and court jurisdiction for enforcement, which are distinct from the governing law but confirm the jurisdiction. No duration or renewal terms are present in the provided chunks. Within the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "present",
+                             "attributes":  {
+                                                "duration_value":  1,
+                                                "duration_unit":  "year",
+                                                "automatic_renewal":  true,
+                                                "renewal_limit":  "repeating"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "30a2bfab7473:p1:c0",
+                                                  "page":  1,
+                                                  "section":  null,
+                                                  "quote":  "This agreement shall renew automatically each year thereafter, unless either party serves written notice of its intention not to renew, on the other at least 90 days prior to the expiration of the then current term of this agreement.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "no_flag",
+                             "reason":  "The contract specifies an initial term of five years, followed by automatic renewal for one year at a time (\u0027each year thereafter\u0027). The phrase \u0027thereafter\u0027 and the lack of a cap on the number of renewals indicate a repeating renewal structure rather than a single additional period. The notice requirement is \u0027at least 90 days\u0027."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "present",
+                             "attributes":  {
+                                                "duration_value":  90,
+                                                "duration_unit":  "day",
+                                                "notice_relation":  "at_least"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "30a2bfab7473:p1:c0",
+                                                  "page":  1,
+                                                  "section":  null,
+                                                  "quote":  "unless either party serves written notice of its intention not to renew, on the other at least 90 days prior to the expiration of the then current term of this agreement.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "NOTICE-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "The contract specifies that to prevent automatic renewal, a party must serve written notice \u0027at least 90 days prior to the expiration\u0027. This establishes a 90-day period with an \u0027at_least\u0027 temporal relation."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "34b39b0e7b97",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "State of New York"
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "34b39b0e7b97:p9:c22",
+                                                  "page":  9,
+                                                  "section":  null,
+                                                  "quote":  "This Agreement shall be governed by the laws of the State of New York, without giving effect to its principles of conflicts of laws, other than Section 5-1401 of the New York General Obligations Law.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "no_flag",
+                             "reason":  "The contract explicitly states it is governed by the laws of the State of New York. The reference to Section 5-1401 of the New York General Obligations Law is a specific statutory qualification within that jurisdiction, not a separate governing jurisdiction. Court venue and jurisdiction clauses are distinct from governing law and are excluded. Within the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  null,
+                                                "renewal_limit":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain a definition of the initial term (3 years) in Section 5(a) but do not contain any clauses regarding renewal terms, automatic renewal, or renewal limits. Therefore, no evidence supports the requested renewal attributes."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain provisions regarding breach cure periods (30 days) and notice delivery timelines, but do not contain any clauses related to contract renewal or periods for preventing renewal."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "373157f04fea",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "present",
+                             "attributes":  {
+                                                "jurisdiction":  "State of Connecticut, U.S.A."
+                                            },
+                             "evidence":  [
+                                              {
+                                                  "chunk_id":  "373157f04fea:p5:c14",
+                                                  "page":  5,
+                                                  "section":  "12.0 General Provisions",
+                                                  "quote":  "This Agreement shall be governed by the laws of the State of Connecticut, U.S.A. without regard to conflict of law principles.",
+                                                  "citation_verified":  true
+                                              }
+                                          ],
+                             "triggered_rules":  [
+                                                     "GOV-01"
+                                                 ],
+                             "policy_status":  "flagged",
+                             "reason":  "The contract explicitly states in Section 12.7 that it is governed by the laws of the State of Connecticut, U.S.A. No duration or renewal terms are present in the provided chunks. Outside the fictional company allowlist."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  null,
+                                                "renewal_limit":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain clauses regarding liability, inventions, independent contractor status, conflicts of interest, and notices. There is no text describing the term of the agreement, renewal periods, or automatic renewal mechanisms. The \u0027three years\u0027 mentioned in chunk 373157f04fea:p3:c8 refers to a survival period for IP assignment, not a renewal term."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "The provided chunks contain clauses regarding termination for breach, termination without cause, and general notice delivery, but do not contain any provisions regarding contract renewal or a specific period to prevent renewal."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    },
+    {
+        "contract_id":  "3859c8aefc70",
+        "findings":  [
+                         {
+                             "category":  "Governing Law",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "jurisdiction":  ""
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "No contract chunks were provided, so no governing jurisdictions or other attributes could be extracted."
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "automatic_renewal":  null,
+                                                "renewal_limit":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "No contract chunks were provided, so no renewal terms, duration, or automatic renewal details could be extracted."
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "status":  "not_found",
+                             "attributes":  {
+                                                "duration_value":  null,
+                                                "duration_unit":  null,
+                                                "notice_relation":  null
+                                            },
+                             "evidence":  [
+
+                                          ],
+                             "triggered_rules":  [
+
+                                                 ],
+                             "policy_status":  "unknown",
+                             "reason":  "No contract chunks were provided, so no evidence exists to extract the renewal prevention period."
+                         }
+                     ],
+        "attempts":  [
+                         {
+                             "category":  "Governing Law",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Renewal Term",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         },
+                         {
+                             "category":  "Notice Period To Terminate Renewal",
+                             "attempt":  1,
+                             "accepted":  true,
+                             "error":  ""
+                         }
+                     ],
+        "tools":  [
+
+                  ]
+    }
+]

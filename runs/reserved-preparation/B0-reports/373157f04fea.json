@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "373157f04fea",
+  "source_pdf": "373157f04fea.pdf",
+  "document_sha256": "516be27966758251b1b6850cfb0bae2f22b3974185f96c047bd8a8e1070c7ad1",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "present",
+      "attributes": {
+        "jurisdiction": "Connecticut"
+      },
+      "evidence": [
+        {
+          "chunk_id": "373157f04fea:p5:c14",
+          "page": 5,
+          "section": "12.0 General Provisions",
+          "quote": "12.7 This Agreement shall be governed by the laws of the State of Connecticut, U.S.A.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [
+        "GOV-01"
+      ],
+      "policy_status": "flagged",
+      "reason": "Outside the fictional company allowlist."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.04789380000147503,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

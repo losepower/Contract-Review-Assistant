@@ -1,0 +1,505 @@
+{
+  "scope": "Twenty official-test reserved contracts, sixty cases per version. Configuration frozen before reserved preprocessing/live inference; no heldout retuning.",
+  "archive_sha256": "93dc9c65c574fe18fae42fef787c7777a1c76e1a9ea4f21107e93fbef26c6414",
+  "freeze_sha256": "ca5bd8d06a5fa164afe78f902b46cf869c044cfcd0a6e8e95bbdb7ef25122a94",
+  "freeze_time_utc": "2026-12-05T21:25:46.390482+00:00",
+  "primary_metric": "Agreement with CUAD expert clause-presence labels based on returned evidence; not legal/risk-decision accuracy.",
+  "versions": {
+    "B0": {
+      "cases": 60,
+      "answerable": 26,
+      "unanswerable": 34,
+      "candidate_presence_accuracy": 0.8833333333333333,
+      "candidate_precision": 0.8064516129032258,
+      "candidate_recall": 0.9615384615384616,
+      "correct_no_candidate_rate": 0.8235294117647058,
+      "normalized_gold_span_containment_at_5": 1.0,
+      "mean_best_span_token_f1_answerable": 0.7398376728559338,
+      "processing_errors": 0
+    },
+    "V1": {
+      "cases": 60,
+      "answerable": 26,
+      "unanswerable": 34,
+      "candidate_presence_accuracy": 0.9666666666666667,
+      "candidate_precision": 0.9285714285714286,
+      "candidate_recall": 1.0,
+      "correct_no_candidate_rate": 0.9411764705882353,
+      "normalized_gold_span_containment_at_5": 1.0,
+      "mean_best_span_token_f1_answerable": 0.8482498739675732,
+      "processing_errors": 0
+    },
+    "V2.1": {
+      "cases": 60,
+      "answerable": 26,
+      "unanswerable": 34,
+      "candidate_presence_accuracy": 0.9833333333333333,
+      "candidate_precision": 0.9629629629629629,
+      "candidate_recall": 1.0,
+      "correct_no_candidate_rate": 0.9705882352941176,
+      "normalized_gold_span_containment_at_5": 1.0,
+      "mean_best_span_token_f1_answerable": 0.9317914324821062,
+      "processing_errors": 0
+    }
+  },
+  "by_category": {
+    "Governing Law": {
+      "B0": {
+        "cases": 20,
+        "answerable": 16,
+        "unanswerable": 4,
+        "candidate_presence_accuracy": 0.95,
+        "candidate_precision": 0.9411764705882353,
+        "candidate_recall": 1.0,
+        "correct_no_candidate_rate": 0.75,
+        "normalized_gold_span_containment_at_5": 1.0,
+        "mean_best_span_token_f1_answerable": 0.6810956048476762,
+        "processing_errors": 0
+      },
+      "V1": {
+        "cases": 20,
+        "answerable": 16,
+        "unanswerable": 4,
+        "candidate_presence_accuracy": 1.0,
+        "candidate_precision": 1.0,
+        "candidate_recall": 1.0,
+        "correct_no_candidate_rate": 1.0,
+        "normalized_gold_span_containment_at_5": 1.0,
+        "mean_best_span_token_f1_answerable": 0.8933360709275343,
+        "processing_errors": 0
+      },
+      "V2.1": {
+        "cases": 20,
+        "answerable": 16,
+        "unanswerable": 4,
+        "candidate_presence_accuracy": 1.0,
+        "candidate_precision": 1.0,
+        "candidate_recall": 1.0,
+        "correct_no_candidate_rate": 1.0,
+        "normalized_gold_span_containment_at_5": 1.0,
+        "mean_best_span_token_f1_answerable": 0.9368271084226298,
+        "processing_errors": 0
+      }
+    },
+    "Renewal Term": {
+      "B0": {
+        "cases": 20,
+        "answerable": 6,
+        "unanswerable": 14,
+        "candidate_presence_accuracy": 0.85,
+        "candidate_precision": 0.6666666666666666,
+        "candidate_recall": 1.0,
+        "correct_no_candidate_rate": 0.7857142857142857,
+        "normalized_gold_span_containment_at_5": 1.0,
+        "mean_best_span_token_f1_answerable": 0.950306785735982,
+        "processing_errors": 0
+      },
+      "V1": {
+        "cases": 20,
+        "answerable": 6,
+        "unanswerable": 14,
+        "candidate_presence_accuracy": 0.9,
+        "candidate_precision": 0.75,
+        "candidate_recall": 1.0,
+        "correct_no_candidate_rate": 0.8571428571428571,
+        "normalized_gold_span_containment_at_5": 1.0,
+        "mean_best_span_token_f1_answerable": 0.7902351402963897,
+        "processing_errors": 0
+      },
+      "V2.1": {
+        "cases": 20,
+        "answerable": 6,
+        "unanswerable": 14,
+        "candidate_presence_accuracy": 1.0,
+        "candidate_precision": 1.0,
+        "candidate_recall": 1.0,
+        "correct_no_candidate_rate": 1.0,
+        "normalized_gold_span_containment_at_5": 1.0,
+        "mean_best_span_token_f1_answerable": 0.9316426159482167,
+        "processing_errors": 0
+      }
+    },
+    "Notice Period To Terminate Renewal": {
+      "B0": {
+        "cases": 20,
+        "answerable": 4,
+        "unanswerable": 16,
+        "candidate_presence_accuracy": 0.85,
+        "candidate_precision": 0.6,
+        "candidate_recall": 0.75,
+        "correct_no_candidate_rate": 0.875,
+        "normalized_gold_span_containment_at_5": 1.0,
+        "mean_best_span_token_f1_answerable": 0.6591022755688922,
+        "processing_errors": 0
+      },
+      "V1": {
+        "cases": 20,
+        "answerable": 4,
+        "unanswerable": 16,
+        "candidate_presence_accuracy": 1.0,
+        "candidate_precision": 1.0,
+        "candidate_recall": 1.0,
+        "correct_no_candidate_rate": 1.0,
+        "normalized_gold_span_containment_at_5": 1.0,
+        "mean_best_span_token_f1_answerable": 0.7549271866345038,
+        "processing_errors": 0
+      },
+      "V2.1": {
+        "cases": 20,
+        "answerable": 4,
+        "unanswerable": 16,
+        "candidate_presence_accuracy": 0.95,
+        "candidate_precision": 0.8,
+        "candidate_recall": 1.0,
+        "correct_no_candidate_rate": 0.9375,
+        "normalized_gold_span_containment_at_5": 1.0,
+        "mean_best_span_token_f1_answerable": 0.9118719535208452,
+        "processing_errors": 0
+      }
+    }
+  },
+  "comparisons": {
+    "B0_to_V1": {
+      "changes": {
+        "improved": 6,
+        "regressed": 1,
+        "cases": [
+          {
+            "case_id": "012bdbec22b5:Renewal Term",
+            "before_correct": false,
+            "after_correct": true
+          },
+          {
+            "case_id": "07cae34d57a1:Notice Period To Terminate Renewal",
+            "before_correct": false,
+            "after_correct": true
+          },
+          {
+            "case_id": "07cae34d57a1:Renewal Term",
+            "before_correct": true,
+            "after_correct": false
+          },
+          {
+            "case_id": "1ac0f6a3d6db:Notice Period To Terminate Renewal",
+            "before_correct": false,
+            "after_correct": true
+          },
+          {
+            "case_id": "1ac0f6a3d6db:Renewal Term",
+            "before_correct": false,
+            "after_correct": true
+          },
+          {
+            "case_id": "23fc1cf19c70:Notice Period To Terminate Renewal",
+            "before_correct": false,
+            "after_correct": true
+          },
+          {
+            "case_id": "2cabf8d6660c:Governing Law",
+            "before_correct": false,
+            "after_correct": true
+          }
+        ]
+      },
+      "bootstrap": {
+        "metric": "V1 minus B0 reserved clause-presence agreement",
+        "resampling_unit": "contract",
+        "iterations": 10000,
+        "seed": 20261204,
+        "delta": 0.08333333333333333,
+        "percentile_95_interval": [
+          0.016666666666666666,
+          0.16666666666666666
+        ],
+        "note": "Contract-level uncertainty for the frozen twenty-contract reserved sample; not a broad generalization claim."
+      }
+    },
+    "B0_to_V2.1": {
+      "changes": {
+        "improved": 7,
+        "regressed": 1,
+        "cases": [
+          {
+            "case_id": "012bdbec22b5:Renewal Term",
+            "before_correct": false,
+            "after_correct": true
+          },
+          {
+            "case_id": "07cae34d57a1:Notice Period To Terminate Renewal",
+            "before_correct": false,
+            "after_correct": true
+          },
+          {
+            "case_id": "15c6ad275774:Notice Period To Terminate Renewal",
+            "before_correct": true,
+            "after_correct": false
+          },
+          {
+            "case_id": "1ac0f6a3d6db:Notice Period To Terminate Renewal",
+            "before_correct": false,
+            "after_correct": true
+          },
+          {
+            "case_id": "1ac0f6a3d6db:Renewal Term",
+            "before_correct": false,
+            "after_correct": true
+          },
+          {
+            "case_id": "23fc1cf19c70:Notice Period To Terminate Renewal",
+            "before_correct": false,
+            "after_correct": true
+          },
+          {
+            "case_id": "282540b418bc:Renewal Term",
+            "before_correct": false,
+            "after_correct": true
+          },
+          {
+            "case_id": "2cabf8d6660c:Governing Law",
+            "before_correct": false,
+            "after_correct": true
+          }
+        ]
+      },
+      "bootstrap": {
+        "metric": "V2.1 minus B0 reserved clause-presence agreement",
+        "resampling_unit": "contract",
+        "iterations": 10000,
+        "seed": 20261204,
+        "delta": 0.09999999999999999,
+        "percentile_95_interval": [
+          0.016666666666666666,
+          0.2
+        ],
+        "note": "Contract-level uncertainty for the frozen twenty-contract reserved sample; not a broad generalization claim."
+      }
+    },
+    "V1_to_V2.1": {
+      "changes": {
+        "improved": 2,
+        "regressed": 1,
+        "cases": [
+          {
+            "case_id": "07cae34d57a1:Renewal Term",
+            "before_correct": false,
+            "after_correct": true
+          },
+          {
+            "case_id": "15c6ad275774:Notice Period To Terminate Renewal",
+            "before_correct": true,
+            "after_correct": false
+          },
+          {
+            "case_id": "282540b418bc:Renewal Term",
+            "before_correct": false,
+            "after_correct": true
+          }
+        ]
+      },
+      "bootstrap": {
+        "metric": "V2.1 minus V1 reserved clause-presence agreement",
+        "resampling_unit": "contract",
+        "iterations": 10000,
+        "seed": 20261204,
+        "delta": 0.016666666666666666,
+        "percentile_95_interval": [
+          -0.03333333333333333,
+          0.06666666666666667
+        ],
+        "note": "Contract-level uncertainty for the frozen twenty-contract reserved sample; not a broad generalization claim."
+      }
+    }
+  },
+  "runtime": {
+    "B0": {
+      "contracts_audited": 20,
+      "calls": 0,
+      "repairs": 0,
+      "usage": {},
+      "literal_citations_verified": 31,
+      "latency_p50_s": 0.0609082999999373,
+      "timing_scope": "PDF parsing, retrieval, regex extraction and validation; end-to-end local baseline.",
+      "api_fee_usd": 0
+    },
+    "V1": {
+      "contracts_audited": 20,
+      "calls": 60,
+      "repairs": 0,
+      "http_failures": 0,
+      "usage": {
+        "prompt_tokens": 108640,
+        "completion_tokens": 10449,
+        "total_tokens": 119089
+      },
+      "literal_citations_verified": 31,
+      "latency_p50_s": 4.367,
+      "batch_wall_time_s": 98.702,
+      "timing_scope": "Model requests, validation and bounded repair; PDF parsing/retrieval precomputed.",
+      "prior_partial_attempts": 0,
+      "prior_calls": 0,
+      "prior_usage": {},
+      "api_fee_usd": 0.0,
+      "recommendations": {
+        "manual_review": 17,
+        "negotiate": 3
+      }
+    },
+    "V2.1": {
+      "contracts_audited": 20,
+      "calls": 65,
+      "repairs": 5,
+      "http_failures": 0,
+      "usage": {
+        "prompt_tokens": 197701,
+        "completion_tokens": 14454,
+        "total_tokens": 212155
+      },
+      "literal_citations_verified": 27,
+      "latency_p50_s": 5.9785,
+      "batch_wall_time_s": 132.685,
+      "timing_scope": "Model requests, validation and bounded repair; PDF parsing/retrieval precomputed.",
+      "prior_partial_attempts": 0,
+      "prior_calls": 0,
+      "prior_usage": {},
+      "api_fee_usd": 0.0,
+      "recommendations": {
+        "manual_review": 18,
+        "negotiate": 1,
+        "no_flag_within_scope": 1
+      }
+    }
+  },
+  "parsing_quality": [
+    {
+      "contract_id": "012bdbec22b5",
+      "physical_pages": 39,
+      "empty_extracted_pages": [],
+      "extracted_characters": 111421
+    },
+    {
+      "contract_id": "0442a9b07cd8",
+      "physical_pages": 13,
+      "empty_extracted_pages": [
+        13
+      ],
+      "extracted_characters": 21889
+    },
+    {
+      "contract_id": "074880d3c819",
+      "physical_pages": 8,
+      "empty_extracted_pages": [],
+      "extracted_characters": 16118
+    },
+    {
+      "contract_id": "07cae34d57a1",
+      "physical_pages": 14,
+      "empty_extracted_pages": [],
+      "extracted_characters": 24236
+    },
+    {
+      "contract_id": "09e00324960c",
+      "physical_pages": 4,
+      "empty_extracted_pages": [],
+      "extracted_characters": 14385
+    },
+    {
+      "contract_id": "15c6ad275774",
+      "physical_pages": 3,
+      "empty_extracted_pages": [],
+      "extracted_characters": 7362
+    },
+    {
+      "contract_id": "1ac0f6a3d6db",
+      "physical_pages": 10,
+      "empty_extracted_pages": [],
+      "extracted_characters": 35487
+    },
+    {
+      "contract_id": "1b22f0bbe1ee",
+      "physical_pages": 5,
+      "empty_extracted_pages": [],
+      "extracted_characters": 14347
+    },
+    {
+      "contract_id": "1f4f974a5ef1",
+      "physical_pages": 5,
+      "empty_extracted_pages": [],
+      "extracted_characters": 21867
+    },
+    {
+      "contract_id": "1f92b140775c",
+      "physical_pages": 9,
+      "empty_extracted_pages": [],
+      "extracted_characters": 19693
+    },
+    {
+      "contract_id": "21621e4d3777",
+      "physical_pages": 1,
+      "empty_extracted_pages": [],
+      "extracted_characters": 2074
+    },
+    {
+      "contract_id": "22828c62db35",
+      "physical_pages": 10,
+      "empty_extracted_pages": [],
+      "extracted_characters": 26968
+    },
+    {
+      "contract_id": "22902ede1313",
+      "physical_pages": 25,
+      "empty_extracted_pages": [],
+      "extracted_characters": 54916
+    },
+    {
+      "contract_id": "23fc1cf19c70",
+      "physical_pages": 13,
+      "empty_extracted_pages": [],
+      "extracted_characters": 20607
+    },
+    {
+      "contract_id": "282540b418bc",
+      "physical_pages": 12,
+      "empty_extracted_pages": [],
+      "extracted_characters": 28787
+    },
+    {
+      "contract_id": "2cabf8d6660c",
+      "physical_pages": 20,
+      "empty_extracted_pages": [],
+      "extracted_characters": 62926
+    },
+    {
+      "contract_id": "30a2bfab7473",
+      "physical_pages": 3,
+      "empty_extracted_pages": [],
+      "extracted_characters": 11219
+    },
+    {
+      "contract_id": "34b39b0e7b97",
+      "physical_pages": 11,
+      "empty_extracted_pages": [],
+      "extracted_characters": 27580
+    },
+    {
+      "contract_id": "373157f04fea",
+      "physical_pages": 7,
+      "empty_extracted_pages": [],
+      "extracted_characters": 16755
+    },
+    {
+      "contract_id": "3859c8aefc70",
+      "physical_pages": 4,
+      "empty_extracted_pages": [],
+      "extracted_characters": 3577
+    }
+  ],
+  "limitations": [
+    "Only twenty reserved contracts; one-case differences are not a reliable generalization claim.",
+    "Presence agreement and evidence token F1 do not establish correct attributes, notice events or company-policy decisions.",
+    "Public expert annotations are unchanged even when a source/category interpretation is debatable.",
+    "B0 timing includes parsing/retrieval; model-version timing does not. Do not compare them as the same boundary.",
+    "Policy applicability/attribute schemas differ across versions; fine-grained policy accuracy is unmeasured.",
+    "Foundation-model pretraining overlap with the public corpus is unknown.",
+    "Synthetic judge calibration and security results have separate scopes; no independent student annotation agreement is claimed."
+  ]
+}

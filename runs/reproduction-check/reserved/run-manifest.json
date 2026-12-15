@@ -1,0 +1,8 @@
+{
+  "archive_sha256": "93dc9c65c574fe18fae42fef787c7777a1c76e1a9ea4f21107e93fbef26c6414",
+  "evaluation_manifest_sha256": "34227bac3271f30fe5d4bb3b47faa6bf94a38abaf5cd9bcaabaefadb6b667dd8",
+  "freeze_sha256": "ca5bd8d06a5fa164afe78f902b46cf869c044cfcd0a6e8e95bbdb7ef25122a94",
+  "gold_sha256": "2d7ed4ac673e74983b7288df0d839d96a570846a354557d14e75f96071122363",
+  "audit_code_sha256": "56380a61f61fb5c4cfc807a431d6fbc1c3b9ee2ab94cf3a3a3509c03c20b34bf",
+  "replay_code_sha256": "f0d9737f83730d2ddd8d21a0860502e41481e80af299b4d2db43087ff0bb25e6"
+}

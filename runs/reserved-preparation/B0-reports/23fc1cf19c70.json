@@ -1,0 +1,72 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "23fc1cf19c70",
+  "source_pdf": "23fc1cf19c70.pdf",
+  "document_sha256": "623d1896671b5e948c55988edc44cdd74d0a3e0056e54aa3a266ff4b1480bfb0",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "23fc1cf19c70:p7:c11",
+          "page": 7,
+          "section": "10. GOVERNING LAW",
+          "quote": "GOVERNING LAW This agreement shall be governed by the Laws of England (English common and statutory Law).",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "present",
+      "attributes": {
+        "duration_value": 10.0,
+        "duration_unit": "year",
+        "automatic_renewal": true
+      },
+      "evidence": [
+        {
+          "chunk_id": "23fc1cf19c70:p2:c1",
+          "page": 2,
+          "section": "1.3 Renewal",
+          "quote": "1.3 Renewal This agreement will be automatically renewed at the end of every ten (10) year term, with each subsequent term of renewal being for a ten (10) year term.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [
+        "RENEW-01"
+      ],
+      "policy_status": "flagged",
+      "reason": "Exceeds the fictional company threshold."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.076138099997479,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

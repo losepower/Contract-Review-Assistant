@@ -1,0 +1,20 @@
+{
+    "test_type":  "live_course_model_connectivity",
+    "timestamp_utc":  "2026-12-04T18:18:21.6225889Z",
+    "base_url":  "http://10.32.2.11:35000/v1",
+    "model_requested":  "qwen3.8-27b",
+    "model_returned":  "qwen3.8-27b",
+    "status":  "passed",
+    "tcp_reachable":  true,
+    "http_status":  200,
+    "response_text":  "CONNECTION_OK",
+    "usage":  {
+                  "completion_tokens":  4,
+                  "prompt_tokens":  18,
+                  "total_tokens":  22
+              },
+    "elapsed_s":  12.001,
+    "error":  "",
+    "credentials_source":  "secure_interactive_prompt",
+    "note":  "Run on the VPN-connected computer. This checks connectivity only and is not a contract evaluation."
+}

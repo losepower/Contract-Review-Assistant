@@ -1,0 +1,81 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "09e00324960c",
+  "source_pdf": "09e00324960c.pdf",
+  "document_sha256": "89d9d3d6f25d254b1a2ef8c82dd9627c34db76a1206311fa74523378d70835a9",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "09e00324960c:p3:c11",
+          "page": 3,
+          "section": null,
+          "quote": "This Agreement was entered into in the State of Florida, and its validity, construction, interpretation, and legal effect shall be governed by the laws and judicial decisions of the State of Florida applicable to contracts entered into and performed entirely within the State of Florida.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "ambiguous",
+      "attributes": {
+        "duration_value": null,
+        "duration_unit": null,
+        "automatic_renewal": true
+      },
+      "evidence": [
+        {
+          "chunk_id": "09e00324960c:p3:c8",
+          "page": 3,
+          "section": null,
+          "quote": "This Agreement shall automatically be renewed for one (1) or more one (1) month periods unless either the Customer or i-on gives notice to the other party of its intention not to renew the 4 Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial or renewal term.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "A single unambiguous duration was not extracted."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "ambiguous",
+      "attributes": {
+        "duration_value": null,
+        "duration_unit": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "09e00324960c:p3:c8",
+          "page": 3,
+          "section": null,
+          "quote": "This Agreement shall automatically be renewed for one (1) or more one (1) month periods unless either the Customer or i-on gives notice to the other party of its intention not to renew the 4 Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial or renewal term.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "A single unambiguous duration was not extracted."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.027122899999085348,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

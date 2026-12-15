@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "012bdbec22b5",
+  "source_pdf": "012bdbec22b5.pdf",
+  "document_sha256": "349b3461bc79cdd2b0850cf43151efe9ae16123bc96971734468cce77c49db5a",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "012bdbec22b5:p28:c77",
+          "page": 28,
+          "section": null,
+          "quote": "Section 10.9 Governing Law.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "ambiguous",
+      "attributes": {
+        "duration_value": null,
+        "duration_unit": null,
+        "automatic_renewal": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "012bdbec22b5:p11:c22",
+          "page": 11,
+          "section": null,
+          "quote": "the SpinCo Group, to take all actions necessary to discontinue the maintenance and prosecution of the Intellectual Property set forth on Schedule 2.6 as of the date any applicable renewal fees are due in the future.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "A single unambiguous duration was not extracted."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.23427490000176476,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

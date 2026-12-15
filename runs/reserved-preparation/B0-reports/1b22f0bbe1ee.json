@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "1b22f0bbe1ee",
+  "source_pdf": "1b22f0bbe1ee.pdf",
+  "document_sha256": "fd418c4afbb03449dcf310bd5553762f043d4cac4bf670d357330025a57191e0",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "present",
+      "attributes": {
+        "jurisdiction": "Pennsylvania"
+      },
+      "evidence": [
+        {
+          "chunk_id": "1b22f0bbe1ee:p2:c7",
+          "page": 2,
+          "section": null,
+          "quote": "This Limited Power of Attorney shall be governed and construed in accordance with the laws of the Commonwealth of Pennsylvania without reference to principles of conflicts of laws.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [
+        "GOV-01"
+      ],
+      "policy_status": "flagged",
+      "reason": "Outside the fictional company allowlist."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.029027799999312265,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "B0": [
+    {
+      "contract_id": "012bdbec22b5",
+      "status": "passed"
+    },
+    {
+      "contract_id": "0442a9b07cd8",
+      "status": "passed"
+    },
+    {
+      "contract_id": "074880d3c819",
+      "status": "passed"
+    },
+    {
+      "contract_id": "07cae34d57a1",
+      "status": "passed"
+    },
+    {
+      "contract_id": "09e00324960c",
+      "status": "passed"
+    },
+    {
+      "contract_id": "15c6ad275774",
+      "status": "passed"
+    },
+    {
+      "contract_id": "1ac0f6a3d6db",
+      "status": "passed"
+    },
+    {
+      "contract_id": "1b22f0bbe1ee",
+      "status": "passed"
+    },
+    {
+      "contract_id": "1f4f974a5ef1",
+      "status": "passed"
+    },
+    {
+      "contract_id": "1f92b140775c",
+      "status": "passed"
+    },
+    {
+      "contract_id": "21621e4d3777",
+      "status": "passed"
+    },
+    {
+      "contract_id": "22828c62db35",
+      "status": "passed"
+    },
+    {
+      "contract_id": "22902ede1313",
+      "status": "passed"
+    },
+    {
+      "contract_id": "23fc1cf19c70",
+      "status": "passed"
+    },
+    {
+      "contract_id": "282540b418bc",
+      "status": "passed"
+    },
+    {
+      "contract_id": "2cabf8d6660c",
+      "status": "passed"
+    },
+    {
+      "contract_id": "30a2bfab7473",
+      "status": "passed"
+    },
+    {
+      "contract_id": "34b39b0e7b97",
+      "status": "passed"
+    },
+    {
+      "contract_id": "373157f04fea",
+      "status": "passed"
+    },
+    {
+      "contract_id": "3859c8aefc70",
+      "status": "passed"
+    }
+  ],
+  "V1": [
+    {
+      "contract_id": "012bdbec22b5",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "0442a9b07cd8",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 2,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "074880d3c819",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "07cae34d57a1",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 2,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "09e00324960c",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 3,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "15c6ad275774",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 3,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "1ac0f6a3d6db",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "1b22f0bbe1ee",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "1f4f974a5ef1",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "1f92b140775c",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "21621e4d3777",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 0,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "22828c62db35",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 3,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "22902ede1313",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "23fc1cf19c70",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 3,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "282540b418bc",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 3,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "2cabf8d6660c",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 0,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "30a2bfab7473",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 3,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "34b39b0e7b97",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "373157f04fea",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "3859c8aefc70",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 0,
+      "parse_error_cases": 0
+    }
+  ],
+  "V2.1": [
+    {
+      "contract_id": "012bdbec22b5",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "0442a9b07cd8",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "074880d3c819",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "07cae34d57a1",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "09e00324960c",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 3,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "15c6ad275774",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 3,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "1ac0f6a3d6db",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "1b22f0bbe1ee",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "1f4f974a5ef1",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "1f92b140775c",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "21621e4d3777",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 0,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "22828c62db35",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 3,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "22902ede1313",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "23fc1cf19c70",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 3,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "282540b418bc",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "2cabf8d6660c",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 0,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "30a2bfab7473",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 3,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "34b39b0e7b97",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "373157f04fea",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 1,
+      "parse_error_cases": 0
+    },
+    {
+      "contract_id": "3859c8aefc70",
+      "status": "passed",
+      "raw_response_replay": "matched",
+      "citations": 0,
+      "parse_error_cases": 0
+    }
+  ]
+}

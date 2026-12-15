@@ -1,0 +1,270 @@
+{
+  "B0": [
+    {
+      "case_id": "012bdbec22b5:Renewal Term",
+      "contract_id": "012bdbec22b5",
+      "category": "Renewal Term",
+      "gold_answerable": false,
+      "candidate_detected": true,
+      "presence_correct": false,
+      "normalized_gold_span_contained_at_5": null,
+      "best_span_token_f1": 0.0,
+      "status": "ambiguous",
+      "policy_status": "unknown",
+      "citation_pages": [
+        11
+      ],
+      "quote": "the SpinCo Group, to take all actions necessary to discontinue the maintenance and prosecution of the Intellectual Property set forth on Schedule 2.6 as of the date any applicable renewal fees are due in the future.",
+      "gold_spans": [],
+      "reference_attribute_text": "",
+      "retrieved_chunk_ids": [
+        "012bdbec22b5:p11:c22",
+        "012bdbec22b5:p27:c76",
+        "012bdbec22b5:p8:c14",
+        "012bdbec22b5:p12:c26"
+      ],
+      "error": ""
+    },
+    {
+      "case_id": "07cae34d57a1:Notice Period To Terminate Renewal",
+      "contract_id": "07cae34d57a1",
+      "category": "Notice Period To Terminate Renewal",
+      "gold_answerable": false,
+      "candidate_detected": true,
+      "presence_correct": false,
+      "normalized_gold_span_contained_at_5": null,
+      "best_span_token_f1": 0.0,
+      "status": "present",
+      "policy_status": "no_flag",
+      "citation_pages": [
+        9
+      ],
+      "quote": "In the event that such dispute is not resolved within thirty (30) Business Days following such notice, either Party may upon the expiration of the such 30 -day notice period submit such dispute to arbitration by the Hong Kong International Arbitration Centre in accordance with the arbitration rules of such centre then in effect.",
+      "gold_spans": [],
+      "reference_attribute_text": "",
+      "retrieved_chunk_ids": [
+        "07cae34d57a1:p8:c16",
+        "07cae34d57a1:p8:c15",
+        "07cae34d57a1:p9:c18",
+        "07cae34d57a1:p8:c14",
+        "07cae34d57a1:p8:c17"
+      ],
+      "error": ""
+    },
+    {
+      "case_id": "1ac0f6a3d6db:Renewal Term",
+      "contract_id": "1ac0f6a3d6db",
+      "category": "Renewal Term",
+      "gold_answerable": false,
+      "candidate_detected": true,
+      "presence_correct": false,
+      "normalized_gold_span_contained_at_5": null,
+      "best_span_token_f1": 0.0,
+      "status": "ambiguous",
+      "policy_status": "unknown",
+      "citation_pages": [
+        2
+      ],
+      "quote": "d) Excite will offer Sponsor the right of first refusal to negotiate with Excite for renewal of this sponsorship.",
+      "gold_spans": [],
+      "reference_attribute_text": "",
+      "retrieved_chunk_ids": [
+        "1ac0f6a3d6db:p2:c4",
+        "1ac0f6a3d6db:p5:c15",
+        "1ac0f6a3d6db:p6:c21",
+        "1ac0f6a3d6db:p4:c13",
+        "1ac0f6a3d6db:p5:c16"
+      ],
+      "error": ""
+    },
+    {
+      "case_id": "1ac0f6a3d6db:Notice Period To Terminate Renewal",
+      "contract_id": "1ac0f6a3d6db",
+      "category": "Notice Period To Terminate Renewal",
+      "gold_answerable": false,
+      "candidate_detected": true,
+      "presence_correct": false,
+      "normalized_gold_span_contained_at_5": null,
+      "best_span_token_f1": 0.0,
+      "status": "present",
+      "policy_status": "no_flag",
+      "citation_pages": [
+        7
+      ],
+      "quote": "expiration of the fifteen (15) day notice period that the cause(s) of the errors, failures or outages have been corrected; or ii) Sponsor will ensure that the Content will at all times be at least substantially similar to any other source of comparable topical content available on the Internet in terms of the following factors, taken as a whole: (i) breadth and depth of coverage, (ii) timeliness of content updates and (iii) reputation and ranking based on a cross-section of third party reviewers in terms of features, functionality, quality and other qualitative factors.",
+      "gold_spans": [],
+      "reference_attribute_text": "",
+      "retrieved_chunk_ids": [
+        "1ac0f6a3d6db:p2:c4",
+        "1ac0f6a3d6db:p7:c23",
+        "1ac0f6a3d6db:p6:c22",
+        "1ac0f6a3d6db:p3:c11",
+        "1ac0f6a3d6db:p2:c5"
+      ],
+      "error": ""
+    },
+    {
+      "case_id": "23fc1cf19c70:Notice Period To Terminate Renewal",
+      "contract_id": "23fc1cf19c70",
+      "category": "Notice Period To Terminate Renewal",
+      "gold_answerable": true,
+      "candidate_detected": false,
+      "presence_correct": false,
+      "normalized_gold_span_contained_at_5": true,
+      "best_span_token_f1": 0.0,
+      "status": "not_found",
+      "policy_status": "unknown",
+      "citation_pages": [],
+      "quote": "",
+      "gold_spans": [
+        "This agreement will be automatically renewed at the end of every ten (10) year term, with each subsequent term of renewal being for a ten (10) year term. A six (6) months notice must be given by either party of their intention to terminate relations due to any reason other than breach of this agreement."
+      ],
+      "reference_attribute_text": "6 months",
+      "retrieved_chunk_ids": [
+        "23fc1cf19c70:p2:c1",
+        "23fc1cf19c70:p6:c9",
+        "23fc1cf19c70:p6:c8",
+        "23fc1cf19c70:p8:c12",
+        "23fc1cf19c70:p5:c7"
+      ],
+      "error": ""
+    },
+    {
+      "case_id": "282540b418bc:Renewal Term",
+      "contract_id": "282540b418bc",
+      "category": "Renewal Term",
+      "gold_answerable": false,
+      "candidate_detected": true,
+      "presence_correct": false,
+      "normalized_gold_span_contained_at_5": null,
+      "best_span_token_f1": 0.0,
+      "status": "ambiguous",
+      "policy_status": "unknown",
+      "citation_pages": [
+        8
+      ],
+      "quote": "CONTRACT EXTENSION Due to long product development lead times, Company and NFLA-NC agree to begin discussions for the renewal of this Agreement by no later than June 1 st, 2020.",
+      "gold_spans": [],
+      "reference_attribute_text": "",
+      "retrieved_chunk_ids": [
+        "282540b418bc:p8:c23",
+        "282540b418bc:p4:c9",
+        "282540b418bc:p1:c1",
+        "282540b418bc:p12:c29",
+        "282540b418bc:p8:c22"
+      ],
+      "error": ""
+    },
+    {
+      "case_id": "2cabf8d6660c:Governing Law",
+      "contract_id": "2cabf8d6660c",
+      "category": "Governing Law",
+      "gold_answerable": false,
+      "candidate_detected": true,
+      "presence_correct": false,
+      "normalized_gold_span_contained_at_5": null,
+      "best_span_token_f1": 0.0,
+      "status": "ambiguous",
+      "policy_status": "unknown",
+      "citation_pages": [
+        2
+      ],
+      "quote": "1.5 “Intellectual Property ” shall mean all of the following whether arising under the Laws of the United States or of any other foreign or multinational jurisdiction: (a) patents, patent applications (including patents issued thereon) and statutory invention registrations, including reissues, divisions, continuations, continuations in part, substitutions, renewals, extensions and reexaminations of any of the foregoing, and all rights in any of the foregoing provided by international treaties or conventions, (b) trademarks, service marks, trade names, service names, trade dress, logos and other source or business identifiers, including all goodwill associated with any of the foregoing, and any and all common law rights in and to any o",
+      "gold_spans": [],
+      "reference_attribute_text": "",
+      "retrieved_chunk_ids": [
+        "2cabf8d6660c:p2:c2",
+        "2cabf8d6660c:p12:c37",
+        "2cabf8d6660c:p5:c14",
+        "2cabf8d6660c:p10:c29",
+        "2cabf8d6660c:p14:c42"
+      ],
+      "error": ""
+    }
+  ],
+  "V1": [
+    {
+      "case_id": "07cae34d57a1:Renewal Term",
+      "contract_id": "07cae34d57a1",
+      "category": "Renewal Term",
+      "gold_answerable": false,
+      "candidate_detected": true,
+      "presence_correct": false,
+      "normalized_gold_span_contained_at_5": null,
+      "best_span_token_f1": 0.0,
+      "status": "present",
+      "policy_status": "unknown",
+      "citation_pages": [
+        8
+      ],
+      "quote": "this Agreement may be extended for as long as may be agreed to by both the licensor and licensee through negotiation",
+      "gold_spans": [],
+      "reference_attribute_text": "",
+      "retrieved_chunk_ids": [
+        "07cae34d57a1:p8:c16",
+        "07cae34d57a1:p5:c8",
+        "07cae34d57a1:p8:c17",
+        "07cae34d57a1:p4:c5",
+        "07cae34d57a1:p5:c7"
+      ],
+      "error": "",
+      "contract_title": "PhoenixNewMediaLtd_20110421_F-1_EX-10.17_6958322_EX-10.17_Content License Agreement"
+    },
+    {
+      "case_id": "282540b418bc:Renewal Term",
+      "contract_id": "282540b418bc",
+      "category": "Renewal Term",
+      "gold_answerable": false,
+      "candidate_detected": true,
+      "presence_correct": false,
+      "normalized_gold_span_contained_at_5": null,
+      "best_span_token_f1": 0.0,
+      "status": "present",
+      "policy_status": "unknown",
+      "citation_pages": [
+        8,
+        8
+      ],
+      "quote": "All terms of this Agreement will automatically commence on November 1 st, 2017, and expire on November 2nd, 2020. Company and NFLA-NC agree to begin discussions for the renewal of this Agreement by no later than June 1 st, 2020.",
+      "gold_spans": [],
+      "reference_attribute_text": "",
+      "retrieved_chunk_ids": [
+        "282540b418bc:p8:c23",
+        "282540b418bc:p4:c9",
+        "282540b418bc:p1:c1",
+        "282540b418bc:p12:c29",
+        "282540b418bc:p8:c22"
+      ],
+      "error": "",
+      "contract_title": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement"
+    }
+  ],
+  "V2.1": [
+    {
+      "case_id": "15c6ad275774:Notice Period To Terminate Renewal",
+      "contract_id": "15c6ad275774",
+      "category": "Notice Period To Terminate Renewal",
+      "gold_answerable": false,
+      "candidate_detected": true,
+      "presence_correct": false,
+      "normalized_gold_span_contained_at_5": null,
+      "best_span_token_f1": 0.0,
+      "status": "present",
+      "policy_status": "no_flag",
+      "citation_pages": [
+        2
+      ],
+      "quote": "mPhase shall have the right to annually renew this agreement for a period of one year upon each annual expiration with the written consent of Lucent, which written consent shall not be unreasonably withheld. Either party wishing to terminate the Agreement must give written notice to the other party at least thirty (30) days prior to the desired date of termination.",
+      "gold_spans": [],
+      "reference_attribute_text": "",
+      "retrieved_chunk_ids": [
+        "15c6ad275774:v2:p2:c3",
+        "15c6ad275774:v2:p1:c1",
+        "15c6ad275774:v2:p1:c2",
+        "15c6ad275774:v2:p3:c5"
+      ],
+      "error": "",
+      "contract_title": "MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement"
+    }
+  ]
+}

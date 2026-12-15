@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "07cae34d57a1",
+  "source_pdf": "07cae34d57a1.pdf",
+  "document_sha256": "c522442608e1e5cef9c2707c3d156e40ce8dc95cd00265801474fbc048eb461b",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "07cae34d57a1:p9:c18",
+          "page": 9,
+          "section": null,
+          "quote": "ARTICLE ELEVEN APPLICABLE LAW; DISPUTE RESOLUTION 11.1 The execution, validity, interpretation, enforcement and dispute resolution of this Agreement shall be governed by the PRC Law.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "not_found",
+      "attributes": {},
+      "evidence": [],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "B0 found no supported candidate. This does not establish clause absence."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "present",
+      "attributes": {
+        "duration_value": 30.0,
+        "duration_unit": "day"
+      },
+      "evidence": [
+        {
+          "chunk_id": "07cae34d57a1:p9:c18",
+          "page": 9,
+          "section": null,
+          "quote": "In the event that such dispute is not resolved within thirty (30) Business Days following such notice, either Party may upon the expiration of the such 30 -day notice period submit such dispute to arbitration by the Hong Kong International Arbitration Centre in accordance with the arbitration rules of such centre then in effect.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "no_flag",
+      "reason": "Within the fictional company threshold."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.17697010000119917,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}

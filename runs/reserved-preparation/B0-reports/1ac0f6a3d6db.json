@@ -1,0 +1,81 @@
+{
+  "schema_version": "0.1",
+  "version": "B0",
+  "contract_id": "1ac0f6a3d6db",
+  "source_pdf": "1ac0f6a3d6db.pdf",
+  "document_sha256": "3953c584128911fc482f27450a7f8d6078cf170605d23ebb14b559a8af5a338e",
+  "policy_version": "synthetic-company-v0.1",
+  "findings": [
+    {
+      "category": "Governing Law",
+      "status": "ambiguous",
+      "attributes": {
+        "jurisdiction": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "1ac0f6a3d6db:p9:c31",
+          "page": 9,
+          "section": "16. GENERAL",
+          "quote": "b) Governing Law.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "Jurisdiction could not be extracted unambiguously."
+    },
+    {
+      "category": "Renewal Term",
+      "status": "ambiguous",
+      "attributes": {
+        "duration_value": null,
+        "duration_unit": null,
+        "automatic_renewal": null
+      },
+      "evidence": [
+        {
+          "chunk_id": "1ac0f6a3d6db:p2:c4",
+          "page": 2,
+          "section": null,
+          "quote": "d) Excite will offer Sponsor the right of first refusal to negotiate with Excite for renewal of this sponsorship.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "unknown",
+      "reason": "A single unambiguous duration was not extracted."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "status": "present",
+      "attributes": {
+        "duration_value": 15.0,
+        "duration_unit": "day"
+      },
+      "evidence": [
+        {
+          "chunk_id": "1ac0f6a3d6db:p7:c23",
+          "page": 7,
+          "section": null,
+          "quote": "expiration of the fifteen (15) day notice period that the cause(s) of the errors, failures or outages have been corrected; or ii) Sponsor will ensure that the Content will at all times be at least substantially similar to any other source of comparable topical content available on the Internet in terms of the following factors, taken as a whole: (i) breadth and depth of coverage, (ii) timeliness of content updates and (iii) reputation and ranking based on a cross-section of third party reviewers in terms of features, functionality, quality and other qualitative factors.",
+          "citation_verified": true
+        }
+      ],
+      "triggered_rules": [],
+      "policy_status": "no_flag",
+      "reason": "Within the fictional company threshold."
+    }
+  ],
+  "review_status": "incomplete",
+  "recommendation": "manual_review",
+  "latency_s": 0.07855009999912,
+  "model_calls": 0,
+  "model_cost_usd": 0.0,
+  "limitations": [
+    "B0 regex baseline, not an LLM system.",
+    "Three categories only; no determination of enforceability.",
+    "Citation existence is checked; semantic support needs evaluation.",
+    "Unknown, missing or conflicting values require human review."
+  ]
+}
