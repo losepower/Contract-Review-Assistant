@@ -1,0 +1,7 @@
+{
+  "result_sha256": "46a683fe11555f94c92ab43610f56cb9bec5cd6c6ffdde72f3a32489e12e5928",
+  "input_manifest_sha256": "d69bbba10d0534d55118aa175ce1aff83f650bc2b0033d46e48a1f157ac5741b",
+  "references_sha256": "1ce2910e6f36ecc01685cdd41367716b0d1a0562651cdfcc68962f7b6e35893c",
+  "audit_code_sha256": "13e164f6611af1ee55b801d9b5bf80adbec3b3ce47eecaba266145b610465dc1",
+  "replay_code_sha256": "f216c4820f19df829b54d61f5ab7f1c022f13413e973c64c744edd2b6e4d2a91"
+}

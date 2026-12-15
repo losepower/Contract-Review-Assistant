@@ -1,0 +1,48 @@
+{
+  "scope": "One assisted development pilot, not a heldout quality estimate.",
+  "contract_id": "08ff77afee05",
+  "schema_valid": true,
+  "input_hash_matches": true,
+  "document_hash_matches": true,
+  "literal_citations_verified": 3,
+  "calls": 3,
+  "repair_calls": 0,
+  "usage": {
+    "prompt_tokens": 4614,
+    "completion_tokens": 566,
+    "total_tokens": 5180
+  },
+  "model_and_validation_latency_s": 4.966,
+  "v1_recommendation": "negotiate",
+  "b0_recommendation": "negotiate",
+  "semantic_review": [
+    {
+      "category": "Governing Law",
+      "reference": "Texas",
+      "v1": "State of Texas",
+      "match_after_jurisdiction_normalization": true,
+      "b0_also_matched": true
+    },
+    {
+      "category": "Renewal Term",
+      "reference": "One additional period of 12 months, automatic",
+      "v1": "12 months, automatic, one_additional",
+      "match": true,
+      "b0_core_duration_also_matched": true
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "reference": "90 days prior to expiry, exact under the pilot annotation convention",
+      "v1": "90 day, exact",
+      "match": true,
+      "b0_core_duration_also_matched": true
+    }
+  ],
+  "limits": [
+    "The three checks match the assisted pilot reference; this is not a general accuracy estimate.",
+    "B0 already got the same three core values right on this contract.",
+    "V1 model/validation time excludes precomputed parsing and retrieval, so it cannot be compared directly with end-to-end B0 latency.",
+    "The notice quote uses Such notice; V2 should evaluate citation support with the preceding context.",
+    "An unused retrieved chunk has an address line misidentified as a section heading; parsing-metadata cleanup remains for V2."
+  ]
+}

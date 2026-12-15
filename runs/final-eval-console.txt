@@ -1,0 +1,126 @@
+[1/20] B0 0029a30d7dda
+[2/20] B0 003dad31b238
+[3/20] B0 02b6afb6c1ee
+[4/20] B0 02c103718431
+[5/20] B0 046d08e9d871
+[6/20] B0 04908d9cea57
+[7/20] B0 05215f08be84
+[8/20] B0 0554c36e8592
+[9/20] B0 062938077753
+[10/20] B0 06e0914ded48
+[11/20] B0 070cb091873f
+[12/20] B0 07dd2aef0b15
+[13/20] B0 08515c970cc7
+[14/20] B0 085a3e496d4a
+[15/20] B0 08ff77afee05
+[16/20] B0 0a0011b2742c
+[17/20] B0 0a5565b6c074
+[18/20] B0 0b22a51c79e8
+[19/20] B0 0bae3e623a69
+[20/20] B0 0bec5c58e9e0
+{
+  "milestone": "1: PDF + B0, not the final course deliverable",
+  "version": "B0",
+  "split": "dev",
+  "created_at": "2026-12-03T21:24:28.152656+00:00",
+  "validation": {
+    "contracts_verified": 40,
+    "splits_disjoint": true
+  },
+  "contracts_selected": 20,
+  "contracts_completed": 20,
+  "manual_review_contracts": 19,
+  "fully_resolved_contracts": 1,
+  "schema_valid_reports_over_selected": 1.0,
+  "citation_literal_match_rate": 1.0,
+  "citation_count": 33,
+  "overall": {
+    "cases": 60,
+    "answerable": 30,
+    "unanswerable": 30,
+    "candidate_presence_accuracy": 0.85,
+    "candidate_precision": 0.8181818181818182,
+    "candidate_recall": 0.9,
+    "correct_no_candidate_rate": 0.8,
+    "normalized_gold_span_containment_at_5": 0.9,
+    "mean_best_span_token_f1_answerable": 0.5161729562853892,
+    "processing_errors": 0
+  },
+  "by_category": {
+    "Governing Law": {
+      "cases": 20,
+      "answerable": 18,
+      "unanswerable": 2,
+      "candidate_presence_accuracy": 1.0,
+      "candidate_precision": 1.0,
+      "candidate_recall": 1.0,
+      "correct_no_candidate_rate": 1.0,
+      "normalized_gold_span_containment_at_5": 1.0,
+      "mean_best_span_token_f1_answerable": 0.46961225409705754,
+      "processing_errors": 0
+    },
+    "Renewal Term": {
+      "cases": 20,
+      "answerable": 7,
+      "unanswerable": 13,
+      "candidate_presence_accuracy": 0.75,
+      "candidate_precision": 0.625,
+      "candidate_recall": 0.7142857142857143,
+      "correct_no_candidate_rate": 0.7692307692307693,
+      "normalized_gold_span_containment_at_5": 0.8571428571428571,
+      "mean_best_span_token_f1_answerable": 0.6122905587687899,
+      "processing_errors": 0
+    },
+    "Notice Period To Terminate Renewal": {
+      "cases": 20,
+      "answerable": 5,
+      "unanswerable": 15,
+      "candidate_presence_accuracy": 0.8,
+      "candidate_precision": 0.5714285714285714,
+      "candidate_recall": 0.8,
+      "correct_no_candidate_rate": 0.8,
+      "normalized_gold_span_containment_at_5": 0.6,
+      "mean_best_span_token_f1_answerable": 0.5492268406866222,
+      "processing_errors": 0
+    }
+  },
+  "latency_p50_s": 0.12216880000050878,
+  "latency_p95_s": 0.5967777000041679,
+  "wall_time_s": 4.267333700001473,
+  "model_calls": 0,
+  "model_cost_usd": 0,
+  "run_manifest": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "dependencies": {
+      "pypdf": "6.21.4",
+      "pydantic": "2.14.3"
+    },
+    "gold_sha256": "2002489d7af000e90f3637d2c2662f1b32b73b102502e077d62f74479449bd20",
+    "policy_sha256": "27f02b141dd0706e567ece402744a74408e10dd66b8dbedfa432793627640c2a",
+    "source_sha256": {
+      "__init__.py": "ab0b024ca429e645862fc466f458e46ed9f4e9a1749737bb1b3565142118d7a5",
+      "__main__.py": "36b38acbf01d2ccf784b2478030634b0e26a9ab01bce6c4bf69a8a980af47017",
+      "baseline.py": "ce6eada9237415d7a2d5a5aa75cc1a5709e59edf540286ea77d0e73df03f0b80",
+      "dataset.py": "03716473cfc731c0d7948e15d0f35bf6adaa7405547bdc28b7059bca6473cfc4",
+      "documents.py": "1163ad06b724ca972cfe9990179ac611c0885170424809d612aea7ac897d184a",
+      "evaluation.py": "c4b2e0a822568c8b61f0d6dc10d7e05587ddc66905e46c96f1fce3bee59e3709",
+      "retrieval.py": "6a63ddcbc17372804c1b438d838d07785cc90a0ee89e58df9ebe1d8e309dcf01",
+      "schema.py": "32a26cd6f419e2d69e72249395acd5a66efd8aff1c59cbe6afb96e15b5d68589"
+    }
+  },
+  "not_yet_evaluated": [
+    "Attribute accuracy",
+    "Company-policy flags against human gold",
+    "V1 and V2",
+    "LLM judge",
+    "Security before/after"
+  ],
+  "notes": [
+    "Development results, not heldout claims. No model was called.",
+    "Containment@5 means any normalized expert span is a substring of a retrieved chunk; it is not gold-page Recall@5.",
+    "Literal citation validity does not imply semantic support.",
+    "CUAD clause labels are expert references; our company-policy labels still require human annotation.",
+    "All failures remain in the denominator. Empty metric denominators are null."
+  ]
+}
