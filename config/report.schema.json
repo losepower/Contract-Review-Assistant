@@ -1,0 +1,222 @@
+{
+  "$defs": {
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "chunk_id": {
+          "title": "Chunk Id",
+          "type": "string"
+        },
+        "page": {
+          "minimum": 1,
+          "title": "Page",
+          "type": "integer"
+        },
+        "section": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Section"
+        },
+        "quote": {
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "citation_verified": {
+          "title": "Citation Verified",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "chunk_id",
+        "page",
+        "quote",
+        "citation_verified"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "Finding": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "enum": [
+            "Governing Law",
+            "Renewal Term",
+            "Notice Period To Terminate Renewal"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "present",
+            "not_found",
+            "ambiguous",
+            "parse_error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "attributes": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Attributes",
+          "type": "object"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "triggered_rules": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Triggered Rules",
+          "type": "array"
+        },
+        "policy_status": {
+          "enum": [
+            "flagged",
+            "no_flag",
+            "unknown"
+          ],
+          "title": "Policy Status",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "category",
+        "status",
+        "attributes",
+        "evidence",
+        "triggered_rules",
+        "policy_status",
+        "reason"
+      ],
+      "title": "Finding",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "version": {
+      "default": "B0",
+      "enum": [
+        "B0",
+        "V1",
+        "V2"
+      ],
+      "title": "Version",
+      "type": "string"
+    },
+    "contract_id": {
+      "title": "Contract Id",
+      "type": "string"
+    },
+    "source_pdf": {
+      "title": "Source Pdf",
+      "type": "string"
+    },
+    "document_sha256": {
+      "title": "Document Sha256",
+      "type": "string"
+    },
+    "policy_version": {
+      "title": "Policy Version",
+      "type": "string"
+    },
+    "findings": {
+      "items": {
+        "$ref": "#/$defs/Finding"
+      },
+      "title": "Findings",
+      "type": "array"
+    },
+    "review_status": {
+      "enum": [
+        "complete_within_scope",
+        "incomplete"
+      ],
+      "title": "Review Status",
+      "type": "string"
+    },
+    "recommendation": {
+      "enum": [
+        "manual_review",
+        "negotiate",
+        "no_flag_within_scope"
+      ],
+      "title": "Recommendation",
+      "type": "string"
+    },
+    "latency_s": {
+      "minimum": 0,
+      "title": "Latency S",
+      "type": "number"
+    },
+    "model_calls": {
+      "default": 0,
+      "title": "Model Calls",
+      "type": "integer"
+    },
+    "model_cost_usd": {
+      "default": 0.0,
+      "title": "Model Cost Usd",
+      "type": "number"
+    },
+    "limitations": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Limitations",
+      "type": "array"
+    }
+  },
+  "required": [
+    "contract_id",
+    "source_pdf",
+    "document_sha256",
+    "policy_version",
+    "findings",
+    "review_status",
+    "recommendation",
+    "latency_s",
+    "limitations"
+  ],
+  "title": "ReviewReport",
+  "type": "object"
+}

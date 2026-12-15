@@ -1,0 +1,7 @@
+{
+  "version": "synthetic-company-v0.1",
+  "description": "Fictional company preferences for a course experiment; not legal requirements.",
+  "allowed_jurisdictions": ["New York", "Delaware"],
+  "max_renewal_months": 12,
+  "max_nonrenewal_notice_days": 60
+}

@@ -1,0 +1,40 @@
+{
+  "freeze_version": "reserved-evaluation-v1",
+  "frozen_at_utc": "2026-12-05T21:25:46.390482+00:00",
+  "versions": [
+    "B0",
+    "V1",
+    "V2.1"
+  ],
+  "model": "qwen3.8-27b",
+  "temperature": 0,
+  "thinking": false,
+  "maximum_model_attempts_per_category": 2,
+  "reference_file_sha256": "2d7ed4ac673e74983b7288df0d839d96a570846a354557d14e75f96071122363",
+  "dataset_manifest_sha256": "e7dddbbb3b05eeeffc7cd045e642399f5357467d81c50d17f9f0d38ef99ad5ec",
+  "source_code_sha256": {
+    "contract_review/baseline.py": "ce6eada9237415d7a2d5a5aa75cc1a5709e59edf540286ea77d0e73df03f0b80",
+    "contract_review/documents.py": "1163ad06b724ca972cfe9990179ac611c0885170424809d612aea7ac897d184a",
+    "contract_review/retrieval.py": "6a63ddcbc17372804c1b438d838d07785cc90a0ee89e58df9ebe1d8e309dcf01",
+    "contract_review/retrieval_v2.py": "08797f770300729d329ea23af520e83158216b1e018ca1464090a5270c1157b7",
+    "contract_review/schema.py": "5f366f45fa27610b784755da593ac7d0e5dcf2e81631d6b96eef00d1828b8338",
+    "scripts/build_v21_batch.py": "f8aec72b1c8ab93e2628865f5096160898a26a25ff639c4de9b5cce005b7f1aa",
+    "scripts/build_v2_batch.py": "5ab56449f827193baef1ad0d632c8157baae3f0115f1ef36eff385294e9cd029",
+    "scripts/build_reserved_inputs.py": "5a634c4936aba4b7620c6a3def708e04ae7059fb288b9292a2d5ce28e4a6c01a",
+    "requirements.txt": "0988a64587415a904d5490967253f65371bd03fedd3dbf92f5a69827ee53ce8a",
+    "config/policy.json": "27f02b141dd0706e567ece402744a74408e10dd66b8dbedfa432793627640c2a"
+  },
+  "V1_prompt_template_sha256": "8a6836f3de461164b5be83fb4afaa6594ffb906610088633fdaab1f73781b6d9",
+  "V1_validator_sha256": "8d4d6be70c3a1af1a6007f5d9d02b37bc7f5e79da42cf504bceaf8ea599967ae",
+  "V21_validator_sha256": "a79d65132d7e1a3a33d4ae573f3952b1accdbbeda982e8097a69b6b299cd61ca",
+  "V21_policy_sha256": "1e50f01b82a5d265dcaba02821d895abcd2d77e976fb6a9c856e28f0aea5ea5a",
+  "boundary": "Created before reserved PDF preprocessing and B0 execution. No reserved reference values are read by this builder. No inference tuning after test results; retain failures.",
+  "comparison_scope": "Same twenty reserved official-test contracts, sixty categories per version. B0 local reports; fresh V1 and V2.1 model calls.",
+  "evaluation_protocol_finalized_at_utc": "2026-12-05T21:29:33.196459+00:00",
+  "evaluation_wrapper_sha256": {
+    "Run-Reserved.ps1": "f301cce78dd250965ec440a20210cd2a5700eb956a8b1952855396a088270f67",
+    "V1/Run-Batch.ps1": "5833dd47d9cd7768f2985d4d1ad13af83f7ce09504b10b70faaabfb771f3fa3a",
+    "V21/Run-Batch.ps1": "4a82a89a0f8070b2bec5bc5f8c441047dd8ab91677f85155afc3e106642eb094"
+  },
+  "resume_protocol": "Keep the first completed bounded review, including validation failure. Retry transport-incomplete reviews only; preserve earlier partial traces."
+}

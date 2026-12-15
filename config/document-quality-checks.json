@@ -1,0 +1,13 @@
+{
+  "version": "source-structure-quality-v1",
+  "reference_origin": "assistant visual inspection of six purposively selected development PDF pages; not independent human annotations or a heldout parsing benchmark",
+  "used_for_development": true,
+  "checks": [
+    {"contract_id":"003dad31b238","page":1,"image":"dev-reseller-p1.png","page_kind":"text_page","headings":["1. Appointment","2. Ownership and Representations","3. Term and Renewal","4. Termination"],"body_phrases":["five (5) years","one (1) year periods","sixty (60) days prior"]},
+    {"contract_id":"04908d9cea57","page":1,"image":"dev-collaboration-p1.png","page_kind":"text_page","headings":["SECTION 1 DEFINITIONS","1.1","1.2","1.3","1.4"],"body_phrases":["18th day of August 2014","Active Ingredient","Adjusted Net Sales"]},
+    {"contract_id":"046d08e9d871","page":3,"image":"dev-manufacturing-p3.png","page_kind":"text_page","headings":["2.2 Specifications","2.2.1 Specification","2.2.2","2.2.3"],"body_phrases":["2D drawing","3D drawing","EMV's prior written consent"]},
+    {"contract_id":"0554c36e8592","page":5,"image":"dev-transport-p5.png","page_kind":"text_page","headings":["ARTICLE II TERM","2.1 Term","2.2 Commencement Date"],"body_phrases":["fifteenth (15th)","thirty (30) calendar days","Effective Date"]},
+    {"contract_id":"05215f08be84","page":2,"image":"dev-toc-p2.png","page_kind":"table_of_contents","headings":[],"body_phrases":["TABLE OF CONTENTS","Scope of Agreement 5"]},
+    {"contract_id":"05215f08be84","page":3,"image":"dev-toc-p3.png","page_kind":"table_of_contents","headings":[],"body_phrases":["Late Payments 20","Compliance with Law 21"]}
+  ]
+}

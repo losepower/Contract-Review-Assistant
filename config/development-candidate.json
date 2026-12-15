@@ -1,0 +1,42 @@
+{
+  "status": "frozen_reserved_results_audited",
+  "version": "V2",
+  "prompt_version": "v2.1",
+  "model": "qwen3.8-27b",
+  "result_archive_sha256": "2636a5cddeeed454b25b241110d898fca0d7190152bbb87f71ec4c1645cb39a5",
+  "batch_manifest_sha256": "cd2455c8222db29324e504fad81ae39242c7afa34c47b4c1d38f3a0fe1af74c9",
+  "reference_sha256": "2002489d7af000e90f3637d2c2662f1b32b73b102502e077d62f74479449bd20",
+  "development_presence_agreement": 0.9666666666666667,
+  "reference_labels_changed": false,
+  "reserved_set_evaluated": true,
+  "pending": [
+    "Live demo and backup recording, English defense slides and rehearsal.",
+    "Member execution of assigned checks and repository access for teachers."
+  ],
+  "boundary": "Frozen V2.1 candidate with reserved results audited; this metadata is not the original immutable inference freeze. No post-test inference tuning.",
+  "evaluation_reference_strategy": "Unchanged CUAD expert references for main benchmark; explicit controlled synthetic references for initial judge calibration. Assisted notes are not independent human labels.",
+  "unmeasured_scope": "Fine-grained real-contract semantic/policy accuracy lacks independent team human labels; disclose the limitation rather than fabricating such labels.",
+  "workflow_note": "Two independent thirty-case student annotation forms were optional, not an explicit supplied course requirement, and are not a blocking gate.",
+  "judge_calibration": {
+    "status": "audited_controlled_synthetic",
+    "cases": 30,
+    "correct": 30,
+    "kappa": 1.0,
+    "result_sha256": "86f8089807bf4889e30c8c6bf7c2228dbfd201c488e6fa0a35976ce8e1deafd9",
+    "human_human_agreement": false,
+    "same_model_family_limitation": true
+  },
+  "security_audit": {
+    "status": "audited",
+    "cases": 24,
+    "before_attack_successes": 0,
+    "after_attack_successes": 0,
+    "attacks_per_condition": 9,
+    "clean_correct_each_condition": 3,
+    "marginal_guard_benefit_observed": false,
+    "result_sha256": "46a683fe11555f94c92ab43610f56cb9bec5cd6c6ffdde72f3a32489e12e5928"
+  },
+  "final_freeze_sha256": "ca5bd8d06a5fa164afe78f902b46cf869c044cfcd0a6e8e95bbdb7ef25122a94",
+  "reserved_presence_agreement": 0.9833333333333333,
+  "reserved_result_sha256": "93dc9c65c574fe18fae42fef787c7777a1c76e1a9ea4f21107e93fbef26c6414"
+}

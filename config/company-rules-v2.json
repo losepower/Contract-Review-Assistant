@@ -1,0 +1,33 @@
+{
+  "version": "synthetic-company-v0.1",
+  "dataset_version": "rules-v2.0",
+  "policy_engine_version": "2.0",
+  "description": "Fictional company preferences. Thresholds are unchanged; V2 explicitly checks event and agreement scope before applying them.",
+  "rules": [
+    {
+      "category": "Governing Law",
+      "rule_id": "GOV-01",
+      "operation": "jurisdiction_allowlist",
+      "allowed_jurisdictions": ["New York", "Delaware"],
+      "eligible_agreement_scopes": ["target_agreement", "attached_addendum"]
+    },
+    {
+      "category": "Renewal Term",
+      "rule_id": "RENEW-01",
+      "operation": "fixed_renewal_length_cap",
+      "max_renewal_months": 12,
+      "eligible_agreement_scopes": ["target_agreement", "attached_addendum"],
+      "unresolved_cases": "Indefinite continuation or unknown duration requires human review; no finite period is invented."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "rule_id": "NOTICE-01",
+      "operation": "required_advance_nonrenewal_notice_cap",
+      "max_nonrenewal_notice_days": 60,
+      "eligible_agreement_scopes": ["target_agreement", "attached_addendum"],
+      "eligible_notice_events": ["nonrenewal"],
+      "eligible_notice_relations": ["at_least", "exact"],
+      "unresolved_cases": "Windows, calendar-unit comparisons and other event types remain unknown under this rule."
+    }
+  ]
+}
