@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contract Review Assistant - Annotation Pilot</title>
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#18304a;font:16px/1.65 'Segoe UI',Arial,sans-serif}.wrap{max-width:1100px;margin:auto;padding:30px 22px 70px}h1{font-size:32px;line-height:1.25;margin:0 0 14px}h2{font-size:23px;overflow-wrap:anywhere}h3{margin:0 0 12px;font-size:19px}p{margin:8px 0 14px}a{color:#195dad}.box,.case{background:#fff;border:1px solid #cfdae6;border-radius:10px;padding:20px;margin:18px 0}.case{border-left:4px solid #2d6ba4}blockquote{background:#f2f5f9;margin:10px 0;padding:12px 16px;border-left:3px solid #98b5d1;white-space:pre-wrap}label{display:block;font-weight:600;margin:12px 0 5px}input,select,textarea,button{font:inherit}input,select,textarea{width:100%;padding:9px;border:1px solid #9badbd;border-radius:5px;color:inherit;background:#fff}textarea{min-height:85px;resize:vertical}button{border:0;border-radius:5px;padding:10px 16px;background:#205b91;color:#fff;cursor:pointer;margin:6px 6px 6px 0}button.secondary{background:#e9eff6;color:#18304a}.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}.hint{font-size:14px;color:#53667b}.notice{background:#fff5d7;border:1px solid #dfc476;padding:12px 16px;border-radius:6px}.controls{position:sticky;top:0;background:#f4f7fbf5;padding:10px 0;z-index:3;border-bottom:1px solid #ccd7e2}.controls input{max-width:240px;display:inline-block;margin-right:14px}details{margin:12px 0}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;background:#f2f5f9;padding:12px}.complete{display:flex;align-items:center;gap:8px}.complete input{width:auto}.preview{max-width:100%;max-height:750px;border:1px solid #ccd7e2}.status{font-size:14px}.error{color:#a22520}.ok{color:#216240}@media(max-width:650px){.row{grid-template-columns:1fr}.wrap{padding:20px 14px}.controls{position:static}h1{font-size:27px}}@media print{.controls,button,.entry{display:none}details{display:block}.box,.case{break-inside:avoid}.wrap{max-width:none}body{background:white}}
+</style>
+</head>
+<body><main class="wrap">
+<h1>Contract Review Assistant<br>Independent Annotation Pilot</h1>
+<p>Five development contracts. Fifteen review cases. All human annotation fields start blank.</p>
+<div class="notice"><b>Work independently before discussing labels.</b> CUAD references and automatically located pages are navigation aids. Inspect the source before confirming a label. Baseline predictions are hidden below each form to reduce anchoring.</div>
+<div class="box"><b>Experimental company rules</b><p>Governing law: New York/Delaware allowlist. Renewal length: no more than 12 months per renewal. Required advance nonrenewal notice: no more than 60 days. These are fictional company preferences.</p><p>Distinguish renewal from the initial term or confidentiality survival. A notice window such as "within 60 days prior" is not automatically a minimum advance-notice requirement. Preserve the temporal relation and use <code>unknown</code> when applicability is unresolved.</p><a href="../docs/annotation-guide.md">Read the full annotation guide</a></div>
+<div class="controls"><label for="reviewer">Reviewer ID</label><input id="reviewer" autocomplete="off" placeholder="e.g. reviewer-a"><label for="annotation-mode">Annotation method</label><select id="annotation-mode"><option value="assisted_training">Assisted training example</option><option value="independent_review">Independent human review</option></select><button id="export">Export progress (JSON)</button><button class="secondary" id="import">Import saved progress</button><input type="file" id="import-file" accept=".json,application/json" hidden><span class="status" id="progress"></span><div id="storage" class="status"></div><div id="message" class="status" aria-live="polite"></div></div>
+<section id="contracts"></section>
+<p class="hint">Data: The Atticus Project, CUAD v1, CC BY 4.0. Source: <a href="https://zenodo.org/records/4595826">CUAD v1</a>. Physical page numbers start at 1 and can differ from printed page numbers.</p>
+</main>
+<script>
+'use strict';
+const PILOT = __PILOT_DATA__;
+const fields = ['clause_status','extracted_value','notice_relation','physical_pages','evidence_quote','policy_status','notes'];
+const key = 'contract-review-pilot-0.1';
+const esc = x => String(x ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const cases = PILOT.contracts.flatMap(c => c.cases.map(r => ({...r, contract:c})));
+let activeReviewer = '';
+function provenance(mode, completed){
+ if(!['assisted_training','independent_review'].includes(mode)) throw new Error('Unknown annotation method.');
+ const assisted=mode==='assisted_training';
+ return {annotation_mode:mode,annotation_origin:assisted?'human_entered_with_assistant_guidance':'human_entered_independent',annotation_state:completed?(assisted?'assisted_completed_unadjudicated':'independently_completed'):'in_progress',eligible_for_independent_agreement:!assisted&&completed,eligible_for_heldout_evaluation:false};
+}
+function options(values){return '<option value="">Select...</option>'+values.map(v=>`<option value="${v}">${v}</option>`).join('');}
+function render(){
+ document.getElementById('contracts').innerHTML = PILOT.contracts.map((c,i)=>`<article class="box"><h2>${i+1}. ${esc(c.title)}</h2><p>${esc(c.purpose)}</p><p><a href="${esc(c.pdf_url)}" target="_blank" rel="noopener">Open full contract PDF (${c.page_count} pages)</a></p>${c.cases.map(r=>{
+ const id = cases.findIndex(x=>x.case_id===r.case_id);
+ const pages = r.reference_page_matches;
+ const spanHtml = r.reference_spans.length ? r.reference_spans.map(s=>`<blockquote>${esc(s)}</blockquote>`).join('') : '<p>No CUAD span is supplied for this category. Inspect the contract before marking it absent.</p>';
+ return `<section class="case" data-case="${id}"><h3>${esc(r.category)}</h3><p class="hint">Case ID: ${esc(r.case_id)}</p><details><summary>CUAD expert reference and page navigation</summary><p>Reference attribute text: <b>${esc(r.reference_value || 'Not supplied')}</b></p>${spanHtml}<p>Automatically matched physical pages: ${pages.length ? pages.map(p=>`<a href="${esc(c.pdf_url)}#page=${p}" target="_blank" rel="noopener">${p}</a>`).join(', ') : 'None. This does not establish absence.'}</p><p class="hint">${esc(r.page_match_method)}</p>${pages.map(p=>`<details><summary>Source page preview: ${p}</summary><a href="${esc(c.pdf_url)}#page=${p}" target="_blank" rel="noopener"><img class="preview" src="assets/${c.contract_id}-p${p}.png" alt="Physical page ${p} of contract ${esc(c.contract_id)}" loading="lazy"></a></details>`).join('')}</details>
+ <div class="entry"><div class="row"><div><label for="status-${id}">Clause status</label><select id="status-${id}" data-field="clause_status">${options(['present','absent','ambiguous','unreadable'])}</select></div><div><label for="policy-${id}">Company-rule outcome</label><select id="policy-${id}" data-field="policy_status">${options(['flag','no_flag','unknown','not_applicable'])}</select></div></div>
+ <label for="value-${id}">Extracted value and relevant qualifiers (English)</label><textarea id="value-${id}" data-field="extracted_value" placeholder="Record jurisdiction(s), renewal length and repetition, or notice period and its meaning."></textarea>
+ <div class="row"><div><label for="pages-${id}">Checked physical page numbers</label><input id="pages-${id}" data-field="physical_pages" placeholder="e.g. 3, 4"></div><div><label for="relation-${id}">Notice relation</label><select id="relation-${id}" data-field="notice_relation">${options(['at_least','exact','within','other','not_applicable'])}</select></div></div>
+ <label for="quote-${id}">Exact supporting source quote</label><textarea id="quote-${id}" data-field="evidence_quote" placeholder="Include relevant conditions and exceptions. Leave blank only with an explanation."></textarea>
+ <label for="notes-${id}">Reason, uncertainty, or search notes</label><textarea id="notes-${id}" data-field="notes" placeholder="Explain the policy outcome and any ambiguity. For absent clauses, describe the search performed."></textarea>
+ <label class="complete"><input type="checkbox" data-field="review_complete">I have reviewed this case.</label><div class="status error" data-validation></div></div>
+ <details><summary>B0 prediction (inspect after recording your annotation)</summary><p class="hint">This is a system prediction, not ground truth.</p><pre>${esc(JSON.stringify(r.baseline,null,2))}</pre></details></section>`;
+ }).join('')}</article>`).join('');
+}
+function collect(){
+ return {pilot_version:PILOT.pilot_version, policy_version:PILOT.policy_version, reviewer_id:document.getElementById('reviewer').value.trim(), exported_at:new Date().toISOString(), ...provenance(document.getElementById('annotation-mode').value,false), annotations:cases.map((r,i)=>{
+  const section=document.querySelector(`[data-case="${i}"]`);
+  const values=Object.fromEntries(fields.map(f=>[f,section.querySelector(`[data-field="${f}"]`).value.trim()]));
+  return {case_id:r.case_id,contract_id:r.contract.contract_id,document_sha256:r.contract.pdf_sha256,...values,review_complete:section.querySelector('[data-field="review_complete"]').checked};
+ })};
+}
+function validate(row){
+ const errors=[];
+ if(!row.clause_status) errors.push('Choose a clause status.');
+ if(!row.policy_status) errors.push('Choose a company-rule outcome.');
+ const source=cases.find(c=>c.case_id===row.case_id);
+ const pageText=row.physical_pages;
+ const pages=pageText ? pageText.split(',').map(x=>Number(x.trim())) : [];
+ if(pageText && (!/^\d+(\s*,\s*\d+)*$/.test(pageText) || pages.some(p=>!Number.isInteger(p)||p<1||p>source.contract.page_count))) errors.push('Enter valid physical pages separated by commas.');
+ if(row.clause_status==='present' && (!row.extracted_value||!row.evidence_quote||!pages.length)) errors.push('Present clauses require a value, exact quote, and checked page.');
+ if(!row.notes) errors.push('Explain the outcome or search performed.');
+ if(['ambiguous','unreadable'].includes(row.clause_status) && row.policy_status!=='unknown') errors.push('Ambiguous/unreadable cases require an unknown rule outcome.');
+ if(row.clause_status==='absent' && !['not_applicable','unknown'].includes(row.policy_status)) errors.push('An absent clause requires not_applicable or unknown, with a reason.');
+ if(source.category==='Notice Period To Terminate Renewal' && row.clause_status==='present' && !['at_least','exact','within','other'].includes(row.notice_relation)) errors.push('Preserve the notice relation.');
+ return errors;
+}
+function update(){
+ const data=collect(); let complete=0;
+ data.annotations.forEach((r,i)=>{
+  const errors=r.review_complete ? validate(r) : [];
+  const box=document.querySelector(`[data-case="${i}"] [data-validation]`);
+  box.textContent=errors.join(' ');
+  if(r.review_complete&&!errors.length) complete++;
+ });
+ document.getElementById('progress').textContent=`${complete}/${cases.length} cases complete`;
+ if(data.reviewer_id){
+  try{localStorage.setItem(key+':'+data.reviewer_id,JSON.stringify(data));document.getElementById('storage').textContent='Progress saved in this browser. Export a JSON backup regularly.';}
+  catch(e){document.getElementById('storage').textContent='Browser storage is unavailable. Use Export progress to keep your work.';}
+ }
+ return data;
+}
+function restore(data){
+ if(data.pilot_version!==PILOT.pilot_version||data.policy_version!==PILOT.policy_version||!Array.isArray(data.annotations)||data.annotations.length!==cases.length) throw new Error('This file does not match the pilot version or case set.');
+ const map=new Map(data.annotations.map(r=>[r.case_id,r]));
+ if(map.size!==cases.length || cases.some(r=>!map.has(r.case_id)||map.get(r.case_id).document_sha256!==r.contract.pdf_sha256)) throw new Error('Case IDs or document checksums do not match.');
+ document.getElementById('reviewer').value=String(data.reviewer_id||'');activeReviewer=String(data.reviewer_id||'');
+ const assisted=data.annotation_mode==='assisted_training'||/assist/i.test(data.annotation_origin||'')||data.annotations.some(r=>/assisted training|not an independent annotation/i.test(r.notes||''));
+ document.getElementById('annotation-mode').value=assisted?'assisted_training':data.annotation_mode==='independent_review'||data.annotation_state==='independently_completed'?'independent_review':'assisted_training';
+ cases.forEach((r,i)=>{const a=map.get(r.case_id);const section=document.querySelector(`[data-case="${i}"]`);fields.forEach(f=>section.querySelector(`[data-field="${f}"]`).value=String(a[f]||''));section.querySelector('[data-field="review_complete"]').checked=a.review_complete===true;});
+ update();
+}
+render();
+document.getElementById('contracts').addEventListener('input',update);
+document.getElementById('contracts').addEventListener('change',update);
+document.getElementById('annotation-mode').addEventListener('change',update);
+document.getElementById('reviewer').addEventListener('change',()=>{
+ const reviewer=document.getElementById('reviewer').value.trim();
+ if(activeReviewer && reviewer!==activeReviewer){document.getElementById('reviewer').value=activeReviewer;document.getElementById('message').textContent='To keep independent reviews separate, use a fresh tab for another reviewer or import that reviewer\'s own JSON file.';return;}
+ activeReviewer=reviewer;
+ try{const saved=localStorage.getItem(key+':'+reviewer);if(saved){restore(JSON.parse(saved));return;}}catch(e){}
+ update();
+});
+document.getElementById('export').addEventListener('click',()=>{
+ const data=update();const message=document.getElementById('message');
+ if(!data.reviewer_id){message.textContent='Enter your reviewer ID before exporting.';return;}
+ if(data.annotations.some(r=>r.review_complete&&validate(r).length)){message.textContent='Resolve errors in cases marked complete, or uncheck their completion boxes before exporting.';return;}
+ if(data.annotation_mode==='independent_review'&&data.annotations.some(r=>/assisted training|not an independent annotation/i.test(r.notes))){message.textContent='These notes identify assisted examples. Select Assisted training example before exporting.';return;}
+ Object.assign(data,provenance(data.annotation_mode,data.annotations.every(r=>r.review_complete)));
+ const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='pilot-'+data.reviewer_id.replace(/[^a-zA-Z0-9_-]/g,'_')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);message.textContent='JSON exported. Keep it for comparison and adjudication.';
+});
+document.getElementById('import').addEventListener('click',()=>document.getElementById('import-file').click());
+document.getElementById('import-file').addEventListener('change',async e=>{try{const file=e.target.files[0];if(file){restore(JSON.parse(await file.text()));document.getElementById('message').textContent='Progress imported.';}}catch(error){document.getElementById('message').textContent='Import failed: '+error.message;}finally{e.target.value='';}});
+update();
+</script>
+</body></html>
