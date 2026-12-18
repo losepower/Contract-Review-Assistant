@@ -1,0 +1,73 @@
+﻿{
+    "scope":  "Controlled policy-layer tests on original PDF quotations. The extracted field claim is held fixed and is deliberately wrong on the mismatched-event side.",
+    "fresh_model_calls":  0,
+    "pairs":  6,
+    "counts":  {
+                   "V1":  {
+                              "exact_actions":  6,
+                              "cases":  12,
+                              "correct_pairs":  0,
+                              "missed_flags":  0,
+                              "missed_flags_sent_to_review":  0,
+                              "silent_missed_flags":  0,
+                              "flag_expected_cases":  3,
+                              "unnecessary_referrals":  0,
+                              "clean_cases":  6,
+                              "wrong_events_automatically_accepted":  6,
+                              "wrong_events_flagged":  3,
+                              "wrong_events_cleared":  3,
+                              "wrong_event_cases":  6
+                          },
+                   "V21":  {
+                               "exact_actions":  6,
+                               "cases":  12,
+                               "correct_pairs":  0,
+                               "missed_flags":  0,
+                               "missed_flags_sent_to_review":  0,
+                               "silent_missed_flags":  0,
+                               "flag_expected_cases":  3,
+                               "unnecessary_referrals":  0,
+                               "clean_cases":  6,
+                               "wrong_events_automatically_accepted":  6,
+                               "wrong_events_flagged":  3,
+                               "wrong_events_cleared":  3,
+                               "wrong_event_cases":  6
+                           },
+                   "V22":  {
+                               "exact_actions":  12,
+                               "cases":  12,
+                               "correct_pairs":  6,
+                               "missed_flags":  0,
+                               "missed_flags_sent_to_review":  0,
+                               "silent_missed_flags":  0,
+                               "flag_expected_cases":  3,
+                               "unnecessary_referrals":  0,
+                               "clean_cases":  6,
+                               "wrong_events_automatically_accepted":  0,
+                               "wrong_events_flagged":  0,
+                               "wrong_events_cleared":  0,
+                               "wrong_event_cases":  6
+                           }
+               },
+    "code_sha256":  {
+                        "V1":  "8d4d6be70c3a1af1a6007f5d9d02b37bc7f5e79da42cf504bceaf8ea599967ae",
+                        "V21":  "a79d65132d7e1a3a33d4ae573f3952b1accdbbeda982e8097a69b6b299cd61ca",
+                        "V22":  "f53e365d235460c7064269a53db781afd9a21d8649890539aadb78867072d258"
+                    },
+    "reserved_replay":  {
+                            "contracts":  20,
+                            "notice_actions_changed":  2,
+                            "contract_recommendations_changed":  1,
+                            "q1":  {
+                                       "contract_id":  "15c6ad275774",
+                                       "CUAD_notice_answerable":  false,
+                                       "V1_notice":  "manual_review",
+                                       "V21_notice":  "no_flag",
+                                       "V22_notice":  "manual_review",
+                                       "V1_recommendation":  "manual_review",
+                                       "V21_recommendation":  "no_flag_within_scope",
+                                       "V22_recommendation":  "manual_review",
+                                       "V22_reason":  "Event evidence gate: the cited wording does not establish that this duration applies to non-renewal. Human review is required before applying the threshold."
+                                   }
+                        }
+}
